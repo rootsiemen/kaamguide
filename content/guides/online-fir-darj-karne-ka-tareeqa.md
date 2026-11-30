@@ -58,7 +58,7 @@ FIR darj karwana Pakistan me **bilkul muft** hai — is ki koi sarkari fee nahi 
 
 Punjab ka system sab se zyada taraqqi-yafta hai — soobay ke **700 se zyada police stations** par FIR electronic tor par darj hoti hai. Tareeqa ye hai:
 
-**Step 1 — Portal kholein.** Apne browser me **fir.punjabpolice.gov.pk** kholein. Ye Punjab Police ka official e-FIR portal hai. Sirf isi official address se form bharein — Google par milne wale ghair-sarkari links se parhez karein.
+**Step 1 — Portal kholein.** Apne browser me **fir.punjabpolice.gov.pk** kholein. Ye Punjab Police ka official e-FIR portal hai. Sirf isi official address se form bharein — Google par milne wale ghair-sarkari links se parhez karein. Agar ye portal kisi waqt na khule to Punjab Police ki official website **punjabpolice.gov.pk** par **LODGE E-COMPLAINT** se bhi shikayat darj hoti hai (igp-8787-center.psca.gop.pk).
 
 **Step 2 — Account banayein ya log in karein.** Apna email address, mobile number aur CNIC number de kar account banayein. Agar pehle se account hai to usi se log in karein.
 
@@ -141,4 +141,4 @@ Tasdeeq ke baad FIR ki copy Punjab Police portal ya app se download ki ja sakti 
 
 ---
 
-*Is guide ki maloomat Punjab Police ke official e-FIR portal (**fir.punjabpolice.gov.pk**), IGP Complaint Center **8787** aur Punjab Police ki public advisories se 30 November 2026 ko check ki gayi hain. Portal aur app ki sahulat waqt ke sath tabdeel ho sakti hai — darkhwast se pehle official website se hatmi tafseel confirm karein. Police se mutaliqa hamari [police character certificate guide](/guides/police-character-certificate), [gumshuda CNIC dobara banwane ki guide](/guides/gumshuda-cnic-dobara-banane-ka-tareeqa), [khoya hua passport dobara banwane ki guide](/guides/khoya-hua-passport-dobara-banwana) aur [CNIC banane ki guide](/guides/nadra-cnic-banane-ka-tareeqa) bhi dekh lein.*
+*Is guide ki maloomat Punjab Police ki official website (**punjabpolice.gov.pk**), IGP Complaint Center **8787** aur Punjab Police ki public advisories se 30 November 2026 ko check ki gayi hain. E-FIR portal (**fir.punjabpolice.gov.pk**) is din live check ke waqt nahi khul raha tha — agar woh na khule to upar bataya gaya LODGE E-COMPLAINT wala rasta istemal karein aur darkhwast se pehle official website se hatmi tafseel confirm karein. Police se mutaliqa hamari [police character certificate guide](/guides/police-character-certificate), [gumshuda CNIC dobara banwane ki guide](/guides/gumshuda-cnic-dobara-banane-ka-tareeqa), [khoya hua passport dobara banwane ki guide](/guides/khoya-hua-passport-dobara-banwana) aur [CNIC banane ki guide](/guides/nadra-cnic-banane-ka-tareeqa) bhi dekh lein.*
