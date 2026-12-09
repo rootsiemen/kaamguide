@@ -60,7 +60,7 @@ Ye woh rasta hai jo aksar logon ke kaam aata hai — jab aap ka registered email
 6. **Naya password banayein:** "Create your Password and PIN" wali screen par naya password **do dafa** darj karein. Portal aap se is ke sath **4-hinson ka PIN** bhi mang sakta hai — ye bhi set kar lein aur mehfooz jagah likh lein.
 7. **Tasdeeq:** Kaam mukammal hone par portal par ye paigham aaye ga: *"You have successfully updated the password of your IRIS account."* Ab apne CNIC aur naye password se login karein.
 
-![FBR IRIS password reset ke liye mobile aur email par aane wale verification codes](/images/fbr-iris-password-reset-verification-codes.jpg)
+![FBR IRIS password reset ke liye mobile aur email par aane wale verification codes](https://igaf.me/images/fbr-iris-password-reset-verification-codes.jpg)
 
 **Code na aaye to kya karein?** Pehle 2 minute intezar karein. Agar mobile par code na aaye to IRIS ki screen par di gayi hidayat ke mutabiq apne mobile se **"msg" likh kar 9966 par SMS** bhejein. Email ka code na mile to **spam ya junk folder** zaroor check karein — FBR ke emails aksar wahan chale jate hain. Phir bhi code na aaye to page refresh karke dobara koshish karein, lekin bar bar "resend" dabane se gurez karein — har nayi koshish purana code khatam kar deti hai, is liye hamesha **sab se aakhri aane wala code** istemal karein.
 
@@ -78,7 +78,7 @@ Purani SIM band ho gayi ho, ya registered email ka password hi bhool gaye hon �
 
 Aik aur aam surat: FBR ne aap ki registration khud-ba-khud kar di ho (misal: bank ya employer ke record ki bunyad par) aur aap ki profile me email ya mobile ki jagah **"********"** nazar aata ho. Is ka matlab hai ke aap ka mobile ya email FBR ke record me kabhi darj hi nahi hua — pehle apna record update karwayein, phir reset ki koshish karein.
 
-![FBR IRIS account recovery ke liye tax office (RTO) me madad lene ka tareeqa](/images/fbr-iris-password-reset-rto-visit.jpg)
+![FBR IRIS account recovery ke liye tax office (RTO) me madad lene ka tareeqa](https://igaf.me/images/fbr-iris-password-reset-rto-visit.jpg)
 
 ## E-Enrollment: NTN Hai Lekin Password Kabhi Mila Hi Nahi
 
