@@ -68,6 +68,7 @@ const orgLd = {
 function Header() {
   const links = [
     { href: "/guides", label: "Sari Guides" },
+    { href: "/tools", label: "Tools" },
     { href: "/guides/pakistan-passport-banane-ka-tareeqa", label: "Passport" },
     { href: "/guides/nadra-cnic-banane-ka-tareeqa", label: "CNIC" },
     { href: "/guides/driving-license-banane-ka-tareeqa", label: "License" },
@@ -109,6 +110,7 @@ function Footer() {
         </p>
         <div className="mt-4 flex flex-wrap gap-4">
           <a href="/guides" className="hover:text-green-700">Sari Guides</a>
+          <a href="/tools" className="hover:text-green-700">Free Tools</a>
           <a href="/about" className="hover:text-green-700">Hamare Baare Me</a>
           <a href="/contact" className="hover:text-green-700">Rabta</a>
           <a href="/privacy-policy" className="hover:text-green-700">Privacy Policy</a>

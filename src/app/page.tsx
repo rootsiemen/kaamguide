@@ -119,6 +119,30 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Tools */}
+      <section className="mx-auto max-w-5xl px-4 pb-12">
+        <div className="flex items-center justify-between">
+          <h2 className="text-xl font-extrabold text-zinc-900">Free Tools</h2>
+          <a href="/tools" className="text-sm font-semibold text-green-700 hover:underline">
+            Sare tools dekhein →
+          </a>
+        </div>
+        <div className="mt-4 grid md:grid-cols-3 gap-4">
+          <a href="/tools/cod-profit-calculator" className="rounded-2xl border border-zinc-200 bg-white p-5 hover:border-green-500 hover:shadow-md transition">
+            <h3 className="font-bold text-zinc-900">COD Profit Calculator</h3>
+            <p className="mt-2 text-sm text-zinc-500 leading-relaxed">Online sellers ke liye asal profit per order, returns mila kar.</p>
+          </a>
+          <a href="/tools/solar-quote-checker" className="rounded-2xl border border-zinc-200 bg-white p-5 hover:border-green-500 hover:shadow-md transition">
+            <h3 className="font-bold text-zinc-900">Solar Quote Checker</h3>
+            <p className="mt-2 text-sm text-zinc-500 leading-relaxed">Installer ki quote mehngi hai ya theek — per watt compare karein.</p>
+          </a>
+          <a href="/tools/mdcat-ecat-aggregate-calculator" className="rounded-2xl border border-zinc-200 bg-white p-5 hover:border-green-500 hover:shadow-md transition">
+            <h3 className="font-bold text-zinc-900">MDCAT / ECAT Aggregate Calculator</h3>
+            <p className="mt-2 text-sm text-zinc-500 leading-relaxed">Official formula se apna aggregate nikalein.</p>
+          </a>
+        </div>
+      </section>
+
       {/* Latest guides */}
       <section className="mx-auto max-w-5xl px-4 pb-12">
         <div className="flex items-center justify-between">

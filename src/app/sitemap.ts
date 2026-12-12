@@ -6,6 +6,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
     "",
     "/guides",
+    "/tools",
+    "/tools/cod-profit-calculator",
+    "/tools/solar-quote-checker",
+    "/tools/mdcat-ecat-aggregate-calculator",
     "/about",
     "/contact",
     "/privacy-policy",
