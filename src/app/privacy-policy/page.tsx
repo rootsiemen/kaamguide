@@ -16,7 +16,7 @@ export default function PrivacyPolicyPage() {
       </h1>
       <div className="prose-article">
         <p>
-          <strong>Last updated: October 20, 2026</strong>
+          <strong>Last updated: December 21, 2026</strong>
         </p>
         <p>
           This Privacy Policy explains how KaamGuide (igaf.me) handles
@@ -40,15 +40,50 @@ export default function PrivacyPolicyPage() {
           and time of your visit. This data is used only to operate, secure,
           and improve the website.
         </p>
-        <h2>Cookies</h2>
+        <h2>Cookies and your consent choice</h2>
         <p>
-          This website does not set its own tracking cookies. However, third
-          parties whose services are used on this site — in particular Google,
-          for advertising — may use cookies, web beacons, and similar
-          technologies as described in the next section. Most web browsers
-          allow you to refuse or delete cookies through their settings.
+          When you first visit KaamGuide, a cookie banner asks whether you
+          accept or reject optional cookies. Google Analytics and Google
+          AdSense scripts are <strong>not loaded</strong> until you choose
+          &ldquo;Accept&rdquo;. If you choose &ldquo;Reject&rdquo;, neither
+          script is loaded and no analytics or advertising cookies are set by
+          those services during your visit.
+        </p>
+        <p>
+          Your choice is remembered in your browser&apos;s local storage (a
+          small value named <code>kaamguide-cookie-consent</code>) so the
+          banner does not appear on every page. This stored choice is not
+          used to track you across websites. You can change your mind at any
+          time using the &ldquo;Cookie Settings&rdquo; link in the footer of
+          every page, or by clearing your browser&apos;s site data for
+          igaf.me.
+        </p>
+        <h2>Google Analytics</h2>
+        <p>
+          If you accept cookies, we use Google Analytics to understand, in
+          aggregate, which guides are read and how visitors reach the site.
+          Google Analytics sets first-party cookies (such as{" "}
+          <code>_ga</code>) that distinguish visitors and sessions, and it
+          processes technical data such as pages viewed, approximate
+          location, device and browser information, and referring site. We
+          use these statistics only to improve our guides; we do not use
+          them to identify individual visitors. You can also opt out of
+          Google Analytics across websites with Google&apos;s{" "}
+          <a
+            href="https://tools.google.com/dlpage/gaoptout"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Analytics opt-out browser add-on
+          </a>
+          .
         </p>
         <h2>Google AdSense and advertising cookies</h2>
+        <p>
+          Advertising is shown only after you accept cookies, and the
+          advertising script is not loaded on our About, Contact, Privacy
+          Policy, Terms, Disclaimer, or Editorial Policy pages.
+        </p>
         <ul>
           <li>
             Third-party vendors, including Google, use cookies to serve ads

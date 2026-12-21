@@ -22,11 +22,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" as const,
     priority: p === "" ? 1 : 0.8,
   }));
+  const editorialPolicyUrl = {
+    url: `${SITE_URL}/editorial-policy`,
+    lastModified: new Date("2026-12-21"),
+    changeFrequency: "monthly" as const,
+    priority: 0.5,
+  };
   const guideUrls = getAllGuides().map((g) => ({
     url: `${SITE_URL}/guides/${g.slug}`,
     lastModified: new Date(g.date),
     changeFrequency: "monthly" as const,
     priority: 0.9,
   }));
-  return [...staticUrls, ...guideUrls];
+  return [...staticUrls, editorialPolicyUrl, ...guideUrls];
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import ConsentManager, { CookieSettingsButton } from "./consent-manager";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -57,7 +58,7 @@ const orgLd = {
   logo: `${SITE_URL}/logo.png`,
   description:
     "Roman Urdu me sarkari kaamon ki guides — official sources se verified fees, documents aur process.",
-  founder: { "@type": "Person", name: "Muhamad Raza Haider" },
+  founder: { "@type": "Person", name: "Muhammad Raza Haider" },
   contactPoint: {
     "@type": "ContactPoint",
     email: "neilsonsmarry@gmail.com",
@@ -116,6 +117,8 @@ function Footer() {
           <a href="/privacy-policy" className="hover:text-green-700">Privacy Policy</a>
           <a href="/terms" className="hover:text-green-700">Terms of Use</a>
           <a href="/disclaimer" className="hover:text-green-700">Disclaimer</a>
+          <a href="/editorial-policy" className="hover:text-green-700">Editorial Policy</a>
+          <CookieSettingsButton />
         </div>
         <p className="mt-4 text-xs">© 2026 KaamGuide. Jami haqooq mehfooz hain.</p>
       </div>
@@ -135,23 +138,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }}
         />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9075805757065172"
-          crossOrigin="anonymous"
-        />
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-1RP6FM2MJQ" />
-        <script
-          dangerouslySetInnerHTML={{
-            __html:
-              "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1RP6FM2MJQ');",
-          }}
-        />
       </head>
       <body className="min-h-full flex flex-col">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <ConsentManager />
       </body>
     </html>
   );
