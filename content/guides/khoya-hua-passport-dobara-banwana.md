@@ -122,6 +122,10 @@ Status track karne ke liye apna 11-digit token number sambhal kar rakhein aur SM
 
 ![Passport documents — gumshuda passport ki report pehle darj karwayein](https://images.pexels.com/photos/29402988/pexels-photo-29402988.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Directorate General of Immigration and Passports, Government of Pakistan** ka official source ye hai: [Online MRP official portal](https://onlinemrp.dgip.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Khoya hua passport dobara banwane me kul kitna kharcha aata hai?**

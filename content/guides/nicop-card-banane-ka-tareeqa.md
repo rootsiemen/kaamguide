@@ -60,7 +60,7 @@ Bahir mulk se apply karne par aap ko **do witnesses** darkar hote hain jo khud v
 
 > Mashwara: apne tamam kagzaat par naam, walid ka naam aur date of birth **aik jaisi spelling** me rakhein. Aksar applications sirf is liye ruk jati hain ke passport par naam kuch aur hai aur purane CNIC par kuch aur. Farq ho to pehle [CNIC banane ya modification](/guides/nadra-cnic-banane-ka-tareeqa) wali guide ke mutabiq record durust karwayen, phir NICOP ke liye apply karein.
 
-![Pak ID app par NICOP ki online application ke doran tasveer aur fingerprint verification karte hue aik shakhs](/images/nicop-card-banane-ka-tareeqa-2.jpg)
+![Pak ID app par NICOP ki online application ke doran tasveer aur fingerprint verification karte hue aik shakhs](/images/nicop-card-banane-ka-tareeqa-2.webp)
 
 ## NICOP Fees 2026: Zone A, Zone B Aur Pakistan Me
 
@@ -123,7 +123,7 @@ Status check karne ke tareeqe:
 
 Agar status lambi muddat tak aik hi marhale par ruka rahe to pehle ye check karein ke NADRA ne aap se koi mazeed kagaz ya tasdeeq to nahi maangi — aisi darkhwast aam tor par portal/app par ya email/SMS ke zariye aati hai. Jawab na dene par application "on hold" ho sakti hai. Phir bhi masla hal na ho to helpline par tracking ID ke sath rabta karein, dobara application mat bhar dein — duplicate application se mamla mazeed ulajh sakta hai.
 
-![Courier ke zariye bahir mulk ke address par NICOP card ki delivery wasool karte hue aik family](/images/nicop-card-banane-ka-tareeqa-3.jpg)
+![Courier ke zariye bahir mulk ke address par NICOP card ki delivery wasool karte hue aik family](/images/nicop-card-banane-ka-tareeqa-3.webp)
 
 ## Aam Ghaltiyan Jin Se Application Ruk Jati Hai
 
@@ -134,6 +134,10 @@ Agar status lambi muddat tak aik hi marhale par ruka rahe to pehle ye check kare
 - **Purana address likhna:** Delivery usi address par hogi jo form me darj hai. Agar aap makan tabdeel kar chuke hain to naya address aur us ka saboot dein.
 - **Ghalat zone ki fee:** Kisi doosre mulk ki fee dekh kar adaigi mat karein — portal par apne mulk ke mutabiq zahir hone wali rakam hi hatmi hai.
 - **Agenton ke hathon account dena:** Koi agent aap ka NICOP "jaldi" banwane ka wada kare to ehtiyat karein. NADRA ki koi fast-track agent service nahi hai — sirf official categories (Normal/Urgent/Executive) hain.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Digital ID services](https://www.nadra.gov.pk/digitalId). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

@@ -34,7 +34,7 @@ Phase 2 ka safar ab kis marhale par hai, ye samajhna zaroori hai taake aap ko pa
 
 **Aap ne Phase 2 me apply kiya tha?** Agar haan, to apna status official portal par zaroor check karein — ho sakta hai aap muntakhib hue hon aur taqseem ki taqreeb ka intezar kar rahe hon. Agar aap eligible the lekin is marhale me muntakhib nahi hue, to neeche di gayi tayyari agle marhale ke liye kaam aaye gi.
 
-![Laptop taqseem ki taqreeb me graduation cap pehne students ko laptop diye ja rahe hain](/images/cm-punjab-laptop-scheme-apply-online-3.jpg)
+![Laptop taqseem ki taqreeb me graduation cap pehne students ko laptop diye ja rahe hain](/images/cm-punjab-laptop-scheme-apply-online-3.webp)
 
 ## Kaun Apply Kar Sakta Hai: Ehliyaat
 
@@ -79,7 +79,7 @@ Agle marhale ki window khulne se pehle ye kagzaat tayyar rakhein taake aakhri wa
 
 Kagzaat ki **saaf scan ya photo** tayyar rakhein — portal par har file ki size ki hadd hoti hai (aam tor par 200KB se kam), is liye bari files ko pehle chhota kar lein. Ghalat ya na-mukammal kagaz darkhwast reject karwa sakta hai.
 
-![CNIC, domicile aur result card ke sath laptop scheme ki darkhwast ki tayyari](/images/cm-punjab-laptop-scheme-apply-online-2.jpg)
+![CNIC, domicile aur result card ke sath laptop scheme ki darkhwast ki tayyari](/images/cm-punjab-laptop-scheme-apply-online-2.webp)
 
 ## Laptop Kaisa Milta Hai: Selection Aur Specs
 
@@ -146,6 +146,10 @@ Naya marhala kab khule ga, is ka koi sarkari elaan abhi nahi hai. Lekin jo stude
 **3. Sirf sarkari zariye par nazar rakhein:** Naye marhale ka elaan **cmlaptophed.punjab.gov.pk**, **hed.punjab.gov.pk** aur bare akhbaron par aaye ga. Kisi private website ke "apply now" button par click na karein.
 
 **4. Doosri schemes bhi dekhein:** Agar aap laptop ke muntazir hain to [Honhaar Scholarship](/guides/honhaar-scholarship-apply-online) aur [PM Youth Chromebook Scheme](/guides/pm-youth-chromebook-scheme-apply-online) bhi check karein — ye taleemi madad ki doosri sarkari schemes hain jin se aap ko faida ho sakta hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Department, Government of Punjab** ka official source ye hai: [CM Punjab Laptop Scheme official portal](https://cmlaptophed.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

@@ -43,7 +43,7 @@ Ye sab se purana aur sab se asan tareeqa hai — is ke liye **internet ki zaroor
 - CNIC **baghair dash aur baghair space** ke likhna lazmi hai — dash ke sath likha number ghalat samjha ja sakta hai.
 - Agar jawab na aaye to dobara bhej dein ya **cnic.sims.pk** wala tareeqa azmayein — kabhi kabhi network ki takheer hoti hai.
 
-![Sade mobile phone par SMS type karte hue haath, sath SIM card aur message bubble](/images/apne-naam-par-kitni-sim-hain-check-karne-ka-tareeqa-2.jpg)
+![Sade mobile phone par SMS type karte hue haath, sath SIM card aur message bubble](/images/apne-naam-par-kitni-sim-hain-check-karne-ka-tareeqa-2.webp)
 
 ## Tareeqa 2: cnic.sims.pk Portal Se Online Check Karein
 
@@ -109,7 +109,7 @@ Agar check karne par koi aisi SIM nazar aaye jo aap ne **kabhi li hi nahi**, ya 
 
 **Nayi SIM lete waqt ehtiyat:** SIM hamesha **authorised franchise ya service centre** se lein, sadak kinare lage stall se nahi. SIM lete waqt **biometric tasdeeq** lazmi hoti hai — agar koi dukaan baghair biometric ke SIM de raha ho to woh ghair-qanooni hai, wahan se SIM na lein. Aur SIM lene ke **chand din baad** 668 par check kar lein ke aap ke naam par sirf wahi SIMs hain jo aap ne li hain.
 
-![Laptop screen par shield aur checkmark, sath SIM card par warning ka nishan jo block ho raha hai](/images/apne-naam-par-kitni-sim-hain-check-karne-ka-tareeqa-3.jpg)
+![Laptop screen par shield aur checkmark, sath SIM card par warning ka nishan jo block ho raha hai](/images/apne-naam-par-kitni-sim-hain-check-karne-ka-tareeqa-3.webp)
 
 ## Aam Ghaltiyan Aur Dhoke
 
@@ -124,6 +124,10 @@ Agar check karne par koi aisi SIM nazar aaye jo aap ne **kabhi li hi nahi**, ya 
 **5. Second-hand mobile baghair check ke khareedna:** Mobile khareedne se pehle us ki SIM par **MNP 667** par bhej kar malik check karein, aur mobile ki registration ke liye hamari [PTA mobile registration (DIRBS) guide](/guides/pta-mobile-registration-dirbs) bhi parh lein — bahir se aaya mobile baghair registration ke band ho jata hai.
 
 **6. Apna CNIC dobara banwana ho to:** Agar aap ka CNIC gum ho gaya ho to pehle [gumshuda CNIC dobara banane ka tareeqa](/guides/gumshuda-cnic-dobara-banane-ka-tareeqa) parh lein — gumshuda CNIC par SIM nikalna fraud ka sab se aam tareeqa hai. Naya CNIC banwane ke liye [NADRA CNIC banane ka tareeqa](/guides/nadra-cnic-banane-ka-tareeqa) aur status jan'ne ke liye [CNIC status tracking](/guides/cnic-status-tracking-ka-tareeqa) guides kaam ayengi.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Pakistan Telecommunication Authority (PTA) SIM Information System** ka official source ye hai: [PTA SIM Information System](https://cnic.sims.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

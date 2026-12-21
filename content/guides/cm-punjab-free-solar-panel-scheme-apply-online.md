@@ -67,7 +67,7 @@ Form bharne se pehle ye cheezein apne paas rakh lein — in ke baghair registrat
 - **Active mobile number** — is par verification aur balloting ki khabar SMS se aayegi
 - **June 2024 ka bijli ka bill** — ehliyaat isi bill se check hoti hai, is liye bill sambhal kar rakhein
 
-![Bijli ka bill aur CNIC haath me liye shakhs mobile par solar scheme ki eligibility check kar raha hai](/images/cm-punjab-free-solar-panel-scheme-apply-online-2.jpg)
+![Bijli ka bill aur CNIC haath me liye shakhs mobile par solar scheme ki eligibility check kar raha hai](/images/cm-punjab-free-solar-panel-scheme-apply-online-2.webp)
 
 **Tayyari ka mashwara:** Bill ka reference number ghalat likhna sab se aam ghalti hai. Bill uthayein, reference number ko aik aik hinsa mila kar likhein, aur phir CNIC number bhi isi tarah check karein. Dono numbers durust hon to system aap ka record foran nikal leta hai aur aap ko form bharne me aik minute bhi nahi lagta.
 
@@ -110,7 +110,7 @@ Form submit karne ke baad aap ki application is process se guzarti hai — offic
 5. **Physical verification of qualified consumers:** Selected sarfeen ki **physical verification** hoti hai — team aap ke ghar aa kar meter, connection aur chhat ki jagah check karti hai.
 6. **Successful installation:** Verification mukammal hone ke baad aap ke ghar par **solar system install** kar diya jata hai.
 
-![Chhat par solar panel install karte hue technicians — balloting aur verification ke baad installation ka marhala](/images/cm-punjab-free-solar-panel-scheme-apply-online-3.jpg)
+![Chhat par solar panel install karte hue technicians — balloting aur verification ke baad installation ka marhala](/images/cm-punjab-free-solar-panel-scheme-apply-online-3.webp)
 
 **Kitna waqt lagta hai:** Is ka koi aik hatmi waqt nahi bataya gaya, kyun ke process phases me chalta hai — balloting zila-wah-zila hoti hai aur installation bhi batches me hoti hai. Aam tor par registration se installation tak **kuch hafte se kuch mahine** lag sakte hain. Aap ki bari kab aayegi, ye aap ke zila aur phase par munhasir hai — is liye Tracking ID se portal par status check karte rahein aur kisi bhi "foran installation" ke dawe par yaqeen na karein.
 
@@ -125,6 +125,10 @@ Form submit karne ke baad aap ki application is process se guzarti hai — offic
 - **DISCO office ke chakkar lagana:** Registration sirf portal ya SMS se hoti hai — DISCO office jane se application tez nahi hoti. Verification team khud aap se rabta karegi.
 
 **Ye guides bhi dekhein:** [Bijli Ka Bill Online Check Karne Ka Tareeqa](/guides/bijli-ka-bill-online-check) — apna bill aur reference number check karein · [Bijli Naya Connection Meter Lagwana](/guides/bijli-naya-connection-meter-lagwana) — naya meter ya load se mutaliqa maloomat · [Sui Gas Naya Connection Ka Tareeqa](/guides/sui-gas-naya-connection-ka-tareeqa) — ghar ki aik aur utility ki sahoolat · [BISP 8171 Registration Check](/guides/bisp-8171-registration-check) — gharelu sahoolat ke liye aik aur sarkari scheme · [Honhaar Scholarship Apply Online](/guides/honhaar-scholarship-apply-online) — Punjab ki aik aur bari scheme · [Sehat Sahulat Card Banane Ka Tareeqa](/guides/sehat-sahulat-card-banane-ka-tareeqa) — sehat ki sahoolat ke liye card
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Energy Department, Government of Punjab** ka official source ye hai: [CM Punjab Solar Scheme official portal](https://cmsolarscheme.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

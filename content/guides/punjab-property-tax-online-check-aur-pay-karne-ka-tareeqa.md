@@ -21,7 +21,7 @@ Department har saal aap ke naam **PT-10 challan** jaari karta hai. Is challan pa
 
 Ek zaroori farq samajh lein: ye Punjab ka **saalaana property tax** hai, jo zameen ki khareed-o-farokht par lagne walay FBR taxes se alag hai. Agar aap filer banne ya return file karne ka tareeqa dhoond rahe hain to hamari [FBR filer banne ki guide](/guides/fbr-filer-banne-ka-tareeqa) aur [income tax return file karne ki guide](/guides/income-tax-return-file-karne-ka-tareeqa) alag se parh lein.
 
-![Punjab property tax challan aur mobile par online check ki illustration](/images/punjab-property-tax-online-check-aur-pay-karne-ka-tareeqa-check.jpg)
+![Punjab property tax challan aur mobile par online check ki illustration](/images/punjab-property-tax-online-check-aur-pay-karne-ka-tareeqa-check.webp)
 
 **Shuru karne se pehle zaroori cheezein tayyar rakhain.**
 
@@ -61,7 +61,7 @@ PSID milne ke baad aap ko ePay par hi payment karna lazmi nahi; PSID Punjab bhar
 
 Payment ke baad **receipt lazmi sambhal kar rakhain**. ePay app me History ke section me apni pichli payments aur receipt dobara mil jati hai, aur website par bhi apne account me payment ka record dekha ja sakta hai. Ye receipt aagay chal kar property bechne, transfer karwane ya department se koi record nikalwane me kaam aati hai. Zameen ke record aur transfer ke kaam ke liye hamari [fard malkiat aur property transfer ki guide](/guides/fard-malkiat-property-transfer-ka-tareeqa) bhi parh lein.
 
-![ATM se PSID ke zariye property tax payment ki illustration](/images/punjab-property-tax-online-check-aur-pay-karne-ka-tareeqa-pay.jpg)
+![ATM se PSID ke zariye property tax payment ki illustration](/images/punjab-property-tax-online-check-aur-pay-karne-ka-tareeqa-pay.webp)
 
 ## Fees, Rebate Aur Surcharge: Kitna Aur Kab Tak?
 
@@ -114,6 +114,10 @@ Agar PIN haath me hai to poora amal — ePay par search, PT-10 check, PSID banan
 - **September ki deadline bhool jana:** 5% rebate sirf 30 September tak poora saal ka tax ek saath dene par milta hai, aur us ke baad har mahine 1% surcharge barhta hai.
 
 Sarkari kagzaat ke doosray kaamon ke liye hamari guides bhi dekh lein, masalan [Punjab e-stamp paper online banane ka tareeqa](/guides/punjab-e-stamp-paper-online-banane-ka-tareeqa), jo registry aur agreement ke kaamon me aksar darkaar hota hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Excise and Taxation Department Punjab / ePay Punjab** ka official source ye hai: [ePay Punjab official portal](https://epay.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

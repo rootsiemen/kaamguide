@@ -47,7 +47,7 @@ M-Tag ke liye kagzaat ki list ab bohat chhoti kar di gayi hai. Pehle driving lic
 
 **Aik ahem baat:** Agar gaari aap ke walid, bhai ya kisi aur rishtedar ke naam par hai to us shakhs ka asal CNIC sath le jayein — centre par CNIC malik ka hi manga jata hai. Aik aur baat: jin gaariyon ki registration abhi "Applied For" hai, un ko M-Tag nahi milta — pehle gaari ki registration mukammal karwayein, phir M-Tag ke liye jayein.
 
-![Registration centre par gaari ki windscreen ke andar M-Tag RFID sticker lagaya ja raha hai](/images/m-tag-banwane-ka-tareeqa-2.jpg)
+![Registration centre par gaari ki windscreen ke andar M-Tag RFID sticker lagaya ja raha hai](/images/m-tag-banwane-ka-tareeqa-2.webp)
 
 ## Fees: Kitna Kharcha Aata Hai
 
@@ -105,7 +105,7 @@ Sticker lagne ke baad tamam kaam app se hota hai — balance dekhna, recharge ka
 
 **Kitna balance rakhna chahiye?** Safar se pehle hamesha itna balance rakhein ke aane-jane dono taraf ka toll nikal aaye. Balance khatam ho jaye to toll plaza par scanner sticker parh to le ga, lekin payment nahi ho gi — aur is surat me aap ko pareshani ho sakti hai. Aik aadat bana lein ke har safar se pehle app me balance check kar lein; ye 30 second ka kaam hai.
 
-![Mobile par M-TAG One Network app khuli hai, balance aur recharge ka manzar motorway ke sath hai](/images/m-tag-banwane-ka-tareeqa-3.jpg)
+![Mobile par M-TAG One Network app khuli hai, balance aur recharge ka manzar motorway ke sath hai](/images/m-tag-banwane-ka-tareeqa-3.webp)
 
 ## Aam Ghaltiyan Jo Log Karte Hain
 
@@ -122,6 +122,10 @@ Sticker lagne ke baad tamam kaam app se hota hai — balance dekhna, recharge ka
 **6. Social media se M-Tag khareedna:** Koi bhi shakhs jo Facebook ya WhatsApp par "ghar baithe M-Tag" bech raha ho, woh dhoka de raha hai — asal sticker sirf One Network aur NHA ke authorized centres se milta hai. Sirf official fee dein, kisi agent ko zyada paisa na dein.
 
 **7. Purana sticker tabdeel na karwana:** Sticker 5 saal ke baad expire ho jata hai — agar aap ka sticker purana hai to waqt par naya lagwa lein, warna scanner is ko parh nahi paye ga.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **One Network — M-Tag service for National Highway Authority (NHA)** ka official source ye hai: [M-Tag official service page](https://onenetwork.pk/m-tag/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

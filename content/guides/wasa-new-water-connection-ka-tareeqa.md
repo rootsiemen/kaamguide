@@ -31,7 +31,7 @@ Aik baat zehen me rakhein: connection **us pate par** lagta hai jis ki malkiyat 
 
 WASA Lahore ki official website par naye connection ke liye ye kagzaat darj hain. Apply karne se pehle in sab ki saaf copies tayyar rakhein — aik kagaz kam ho to file ruk jati hai ya wapas ho jati hai:
 
-![WASA naye water connection ke liye zaroori kagzaat: CNIC card, property registry, site plan aur padosi ka bill aik desk par rakhe hue](/images/wasa-new-water-connection-ka-tareeqa-2.jpg)
+![WASA naye water connection ke liye zaroori kagzaat: CNIC card, property registry, site plan aur padosi ka bill aik desk par rakhe hue](/images/wasa-new-water-connection-ka-tareeqa-2.webp)
 
 - **CNIC ki copy** — darkhwast guzar ke CNIC ki saaf copy. Kuch guides ke mutabiq attested copy darkar hoti hai, is liye Grade 17 ya is se upar ke gazetted officer se attestation karwa lena behtar hai. Overseas Pakistani NICOP aur passport ki tafseel de sakte hain.
 - **Malkiyat ka saboot** — registered sale deed (registry ya intiqal), LDA, Punjab Housing Authority ya Metropolitan Corporation Lahore ka allotment letter, ya Revenue Department se haasil shuda fard (teen mahine ke andar ki).
@@ -65,7 +65,7 @@ Fee ko mutasir karne wale ahem awamil ye hain: **plot ka size** (5 marla se upar
 
 Lahore me WASA ka naya connection online lene ka tareeqa ye hai:
 
-![WASA Lahore portal se naye water connection ke liye online apply karne ka tareeqa: shakhs laptop par form bhar raha hai aur nalke se pani beh raha hai](/images/wasa-new-water-connection-ka-tareeqa-3.jpg)
+![WASA Lahore portal se naye water connection ke liye online apply karne ka tareeqa: shakhs laptop par form bhar raha hai aur nalke se pani beh raha hai](/images/wasa-new-water-connection-ka-tareeqa-3.webp)
 
 **Step 1 — Official portal kholein.** Apne browser me WASA Lahore ki official portal **cms.wasalhr.pk** kholein aur **NewConnection/Register** page par jayein. Isi portal se WASA Lahore ka duplicate bill bhi nikala ja sakta hai.
 
@@ -121,6 +121,10 @@ Naya WASA connection lete waqt ye ghaltiyan aam hain — in se bachein:
 - **Padosi ka bill sath na lagana** — Ye ikhtiyari hai lekin inspector ke liye bohat madadgar hai; is se aap ki gali ki sub-division aur main line ki jagah foran pata chal jati hai.
 - **Commercial aur domestic connection ki ghalat qisam chunna** — Dukaan ya plaza ke liye domestic connection na lein; ghalat category par baad me bill aur jurmana dono barh sakte hain. Construction ke doran pani ke liye alag construction connection hota hai.
 - **Meter lagne ke baad bill check na karna** — Connection lagte hi apna WASA account number note kar lein aur pehla bill aate hi usay check karein ke category aur naam durust hai ya nahi. Ghalti ho to foran complaint centre par darj karayein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Water and Sanitation Agency (WASA) Lahore** ka official source ye hai: [WASA Lahore official website](https://wasa.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

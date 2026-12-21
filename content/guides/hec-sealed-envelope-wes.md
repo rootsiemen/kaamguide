@@ -98,6 +98,10 @@ Sealed envelope asal attestation ke **baad** banta hai: pehle asal documents att
 5. **Galat ya purana address:** ECA idaron ke address badalte rehte hain; bhejne se pehle official website se **usi din** address confirm karein.
 6. **Deadlines ka hisab na rakhna:** University verification + attestation + courier — kul mila kar **4-6 hafte** ka buffer rakhein. Aakhri dinon me shuru karna Express Entry ki deadline miss karwa sakta hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Commission (HEC)** ka official source ye hai: [HEC sealed envelope requirement](https://www.hec.gov.pk/Urdu/services/students/Degree%20Attestation%20System/Pages/sealed-envelops.aspx) aur [HEC e-Services portal](https://eservices.hec.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya HEC khud envelope WES ko bhejta hai?**

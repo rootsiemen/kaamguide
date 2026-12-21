@@ -119,6 +119,10 @@ FRC me der ki sab se bari wajah record ki kami hoti hai — is liye apply karne 
 
 Ye tayyari ghar par 15-20 minute me ho jati hai, aur center par ja kar wapas ane ke chakkar se bacha leti hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Digital ID services](https://www.nadra.gov.pk/digitalId). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **FRC aur B-Form me kya farq hai?**

@@ -116,6 +116,10 @@ Ye teenon kaam jitni jaldi ho jayen, warasat aur bank ke muamlat utni hi asani s
 
 Aik mashwara aur: tamam documents (death certificate, CNIC cancellation slip, FRC) aik hi file me tarteeb se rakhein. Waraasat ke kaam mahino chalte hain aur har daftar me yehi file pesh karni parti hai — alag-alag kagaz dhoondhne me sab se zyada waqt zaya hota hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Local Government and Community Development Department, Punjab / Union Council** ka official source ye hai: [LGCD Punjab official FAQ](https://lgcd.punjab.gov.pk/FAQ). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Death certificate banane me kitni fee lagti hai?**

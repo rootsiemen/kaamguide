@@ -103,6 +103,10 @@ Character certificate ka process waise to seedha hai, lekin aadha waqt wahi zaya
 
 Ye 15 minute ki tayyari center ka chakkar aik hi dafa me mukammal karwa deti hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Police — Police Khidmat Markaz** ka official source ye hai: [Police Khidmat Markaz services](https://pkm.punjab.gov.pk/public/home/services?id=a). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Character certificate kitne din valid hota hai?**

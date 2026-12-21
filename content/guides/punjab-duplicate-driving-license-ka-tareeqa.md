@@ -21,7 +21,7 @@ Dosra aur sab se ahem qadam ye hai ke qareebi thane me gumshuda license ki repor
 
 Teesra qadam ye hai ke apne license ki maloomat aik jagah likh lein: license number, category (motorcycle, car ya dono) aur expiry ki tareekh. Agar ye maloomat yaad nahi to Dastak ya DLIMS par apne CNIC se apna license record check kiya ja sakta hai. Aakhri baat ye ke license gum hone ke baad bina license gaari chalane se gurez karein — traffic police ke rokne par valid license na dikha pana jurmane aur mazeed pareshani ka sabab ban sakta hai, is liye duplicate milne tak gaari chalana behtar nahi.
 
-![Thane me gumshuda driving license ki report (FIR) darj karwate hue aik shakhs, police officer report likh raha hai](/images/punjab-duplicate-driving-license-2.jpg)
+![Thane me gumshuda driving license ki report (FIR) darj karwate hue aik shakhs, police officer report likh raha hai](/images/punjab-duplicate-driving-license-2.webp)
 
 ## Duplicate License Ke Liye Zaroori Kagzaat
 
@@ -89,7 +89,7 @@ Card usi address par bheja jata hai jo aap ne application form me likha ho, is l
 
 Card milne tak aap apne license ka record DLIMS ke dashboard par dekh sakte hain. Agar purana license duplicate milne ke baad mil jaye to use istemal na karein — aik shakhs ka aik hi valid license hota hai, aur purana card milne par use zaya kar dena ya licensing office ko wapas kar dena behtar hai. Naye card ki hifazat ke liye us ki aik tasveer apne mobile me mehfooz rakh lein, taake dobara gum hone ki surat me license number aur maloomat foran dastiyab hon.
 
-![Courier ke zariye ghar ke darwaze par naya duplicate driving license wasool karte hue aik shakhs](/images/punjab-duplicate-driving-license-3.jpg)
+![Courier ke zariye ghar ke darwaze par naya duplicate driving license wasool karte hue aik shakhs](/images/punjab-duplicate-driving-license-3.webp)
 
 ## Aam Ghaltiyan Jin Se Application Atak Jati Hai
 
@@ -103,6 +103,10 @@ Card milne tak aap apne license ka record DLIMS ke dashboard par dekh sakte hain
 - **Purana card milne par dono rakhna:** Duplicate milne ke baad purana license mil jaye to use istemal na karein. Aik waqt me sirf aik hi valid license hota hai.
 
 Agar aap ko naya license bhi banwana hai to [driving license banane ka tareeqa](/guides/driving-license-banane-ka-tareeqa) alag guide me tafseel se diya gaya hai, aur mulk se bahar gaari chalane ke liye [international driving permit](/guides/international-driving-permit-pakistan) ki maloomat bhi site par maujood hai. Gaari se mutaliq deegar kaam, jaise [gaari verification MTMIS](/guides/gaari-verification-mtmis) aur [Punjab e-challan check aur pay karne ka tareeqa](/guides/punjab-e-challan-check-aur-pay-karne-ka-tareeqa), bhi inhi guides me diye gaye hain.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Government of Punjab — Dastak / DLIMS** ka official source ye hai: [Dastak Punjab official portal](https://dastak.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

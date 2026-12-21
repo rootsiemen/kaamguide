@@ -57,7 +57,7 @@ Online renewal ka tareeqa seedha hai, bas har step ko tawajjo se poora karein:
 6. **Application submit karein aur tracking number mehfooz karein:** Submit karne ke baad milne wala tracking number aur receipt download kar ke rakh lein. Isi number se aap application ka status check kar sakenge.
 7. **Delivery ka intezar karein:** Normal category me passport tayyar hone par aap ko SMS ya email par ittila mil jati hai. Overseas Pakistanis ke liye courier delivery ki sahulat bhi maujood hai.
 
-![Online passport renewal ke liye mobile se kagzaat aur tasveer ki tasdeeq karte hue aik shakhs](/images/passport-renewal-online-ka-tareeqa-2.jpg)
+![Online passport renewal ke liye mobile se kagzaat aur tasveer ki tasdeeq karte hue aik shakhs](/images/passport-renewal-online-ka-tareeqa-2.webp)
 
 ## Passport Office Se Renewal (RPO Aur Executive Office)
 
@@ -79,7 +79,7 @@ Renewal ka waqt service ki category par munhasir hai. DGIP ki shaya shuda muddat
 
 Ye muddat working days me hai — chhuttiyan aur hafte ke akhir is me shamil nahi hote. Overseas applications me courier ka waqt is ke ilawa lag sakta hai, is liye bahar rehne wale logon ko safar se kam az kam aik mahina pehle apply karna chahiye. Agar application me koi kami nikal aaye to waqt aur bhi barh sakta hai, is liye pehle hi din se file mukammal rakhna behtar hai.
 
-![Naye passport ki courier delivery ghar ke darwaze par wasool karte hue aik shakhs](/images/passport-renewal-online-ka-tareeqa-3.jpg)
+![Naye passport ki courier delivery ghar ke darwaze par wasool karte hue aik shakhs](/images/passport-renewal-online-ka-tareeqa-3.webp)
 
 ## Overseas Pakistanis Ke Liye Renewal
 
@@ -95,6 +95,10 @@ Overseas renewal me sab se aam rukawat expired NICOP ya CNIC hai. Apply karne se
 - **Fee ki raseed gum karna:** PSID ya payment receipt ke baghair status check karna aur shikayat darj karwana mushkil ho jata hai.
 - **Aakhri waqt par apply karna:** Normal service me 21 working days lag sakte hain. Safar se chand din pehle Normal apply karna ghalti hai — aisi surat me Urgent ya Fast Track muntakhib karein.
 - **Ghalat portal ya agent par bharosa:** Sirf DGIP ke official portal onlinemrp.dgip.gov.pk aur Passport Fee Asaan app istemal karein. Kisi agent ko apna CNIC, password ya OTP kabhi na dein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Directorate General of Immigration and Passports, Government of Pakistan** ka official source ye hai: [Online MRP official portal](https://onlinemrp.dgip.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

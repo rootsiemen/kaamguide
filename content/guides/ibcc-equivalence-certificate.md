@@ -154,6 +154,10 @@ Is liye asal certificate milte hi is ki 2-3 attested copies banwa kar mehfooz ra
 
 ![Students ki graduation — O/A level ke baad IBCC equivalence lazmi hai](https://images.pexels.com/photos/38369407/pexels-photo-38369407.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Inter Boards Coordination Commission (IBCC)** ka official source ye hai: [IBCC equivalence portal](https://equivalence.ibcc.edu.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **IBCC equivalence ki fee kitni hai?**

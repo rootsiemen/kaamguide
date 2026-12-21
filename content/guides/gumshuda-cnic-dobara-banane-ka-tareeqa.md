@@ -51,7 +51,7 @@ Overseas Pakistanis ke liye NICOP ki reprint ki fee dollar me aur zone ke mutabi
 
 NADRA ne khud elan kiya hai ke gumshuda CNIC ya NICOP ki reprint ghar baithe Pak ID mobile app se ki ja sakti hai. Online tareeqa sab se aasan hai aur is me centre jane ki zaroorat nahi parti, bas ye steps follow karein:
 
-![Pak ID app par gumshuda CNIC ki reprint ke liye mobile se tasveer aur fingerprint verification karte hue aik shakhs](/images/gumshuda-cnic-dobara-banane-ka-tareeqa-2.jpg)
+![Pak ID app par gumshuda CNIC ki reprint ke liye mobile se tasveer aur fingerprint verification karte hue aik shakhs](/images/gumshuda-cnic-dobara-banane-ka-tareeqa-2.webp)
 
 1. **Pak ID app download karein:** Google Play Store ya Apple App Store se official "Pak Identity" app install karein. Jaali apps se bachein — sirf NADRA ki official app istemal karein.
 2. **Account banayein ya login karein:** Apne email aur active mobile number se account banayein, OTP se tasdeeq karein. Agar account pehle se hai to seedha login karein.
@@ -87,7 +87,7 @@ Reprint ki delivery ka waqt card ki qism aur chuni hui category par munhasir hai
 
 Ye muddat fee ki adayegi ke baad shuru hoti hai, application jama karne ke din se nahi. Is liye fee waqt par ada karna zaroori hai — warna application ruki rehti hai aur card ki tayyari shuru nahi hoti. Delivery courier ke zariye muntakhib shuda address par hoti hai, is liye address durust likhna aur delivery ke din kisi ka ghar par maujood hona zaroori hai.
 
-![Courier ke zariye naya CNIC ghar ke darwaze par wasool karte hue aik shakhs](/images/gumshuda-cnic-dobara-banane-ka-tareeqa-3.jpg)
+![Courier ke zariye naya CNIC ghar ke darwaze par wasool karte hue aik shakhs](/images/gumshuda-cnic-dobara-banane-ka-tareeqa-3.webp)
 
 Status check karne ke do aasan tareeqe hain. Pehla, Pak ID app ya portal (id.nadra.gov.pk) par apni tracking ID se application ka status dekhein. Dosra, apni tracking ID SMS ke zariye **8400** par bhej kar status maloom karein — ye wohi number hai jo NADRA ki digar services ke liye bhi istemal hota hai. Agar card muddat guzarne ke baad bhi na mile to NADRA helpline **051-111-786-100** ya **1777** par tracking ID ke sath rabta karein.
 
@@ -103,6 +103,10 @@ Reprint ki application aksar chhoti ghaltiyon ki wajah se atak jati hai. In se b
 - **Kharab tasveer ya fingerprints:** Andheri jagah ya dhundli tasveer se verification fail ho sakti hai. Saaf roshni me, samne se tasveer lein aur ungliyan saaf rakh kar fingerprints dein.
 - **Jaali app download karna:** Sirf official Pak Identity app istemal karein. Milti-julti naam wali apps se fee ya maloomat ka nuqsan ho sakta hai.
 - **Purana card milne par dono rakhna:** Agar reprint ke baad purana card mil jaye to use istemal na karein. Aik shakhs ka aik hi valid card hota hai — purana card NADRA ko wapas karna ya zaya karna behtar hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Pak ID / Digital ID portal](https://id.nadra.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

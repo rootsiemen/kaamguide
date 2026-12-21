@@ -174,6 +174,10 @@ Test wale din ye cheezain saath hon to wapas lotne ki nobat nahi aati:
 
 Test pass ho jaye to usi din permanent license ki fee ka process shuru ho jata hai. License milne ke baad is ki muddat par nazar rakhein — expiry qareeb aye to [Punjab driving license renewal guide](/guides/punjab-driving-license-renewal-ka-tareeqa) se waqt par renew karwayen, aur bahir mulk chalane ka irada ho to [international driving permit ki guide](/guides/international-driving-permit-pakistan) bhi parh lein.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Driving License Information Management System (DLIMS), Punjab Traffic Police / PITB** ka official source ye hai: [DLIMS Punjab official portal](https://dlims.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha. Ye link Punjab ke official system ka hai; doosray soobon mein apni provincial traffic police / licensing authority ka official portal istemal karein.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya learner license ke baghair gaari chala sakta hun?**

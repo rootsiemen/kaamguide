@@ -64,7 +64,7 @@ Apply shuru karne se pehle ye chaar kagzaat tayyar kar lein. Official portal ke 
 | **B-Form ya CNIC ki attested copy** | JPG, PNG ya PDF | 300 KB tak |
 | **Walid ya guardian ke CNIC ki attested copy** | JPG, PNG ya PDF | 300 KB tak |
 
-![Chromebook scheme ke liye zaroori kagzaat: tasveer, mark sheet, B-Form aur walid ka CNIC](/images/pm-youth-chromebook-scheme-apply-online-2.jpg)
+![Chromebook scheme ke liye zaroori kagzaat: tasveer, mark sheet, B-Form aur walid ka CNIC](/images/pm-youth-chromebook-scheme-apply-online-2.webp)
 
 **Tasveer** nayi honi chahiye — saamne se li hui, plain background ke sath. Purani ya group photo na lagayein. **Mark sheet** wohi ho jo aap ke Annual Examinations 2026 ke result ki hai — agar mark sheet gum ho gayi ho to [duplicate matric/inter certificate nikalwane ka tareeqa](/guides/duplicate-matric-inter-certificate) pehle dekh lein. **B-Form** ki attested copy ke liye B-Form ka hona lazmi hai — agar abhi tak B-Form nahi bana to [B-Form banane ka tareeqa](/guides/b-form-banane-ka-tareeqa) parh lein; aur agar aap ki umar 18 saal ho gayi hai to [CNIC banane ka tareeqa](/guides/nadra-cnic-banane-ka-tareeqa) bhi kaam aayega. Attestation kisi gazetted officer ya apne school ke principal se karwa lein — baghair attestation ke copy qabool nahi hoti.
 
@@ -74,7 +74,7 @@ Files ko scan karne ke baad har file ka size check karein: 300 KB se bari file u
 
 Poora process online hai aur official portal par hota hai. Neeche ke steps ko tartib se follow karein — aik step chhoot jaye to form submit nahi hoga:
 
-![Student ghar par laptop par Chromebook scheme ka online form bhar raha hai](/images/pm-youth-chromebook-scheme-apply-online-3.jpg)
+![Student ghar par laptop par Chromebook scheme ka online form bhar raha hai](/images/pm-youth-chromebook-scheme-apply-online-3.webp)
 
 **Step 1 — Official portal kholein:** Apne browser me khud type karein: **pmychromebooks.ibcc.edu.pk**. Kisi WhatsApp forward, Facebook post ya YouTube description wale link par click na karein — sirf yehi official portal hai. Portal khulne par "Find your record" ya application ka section dikhega.
 
@@ -111,6 +111,10 @@ Agar portal par aap ka record nahi mil raha to ghabrayein nahi — ye aam masla 
 - **Private school se apply karna:** Portal ke mutabiq sirf government schools ke students eligible hain. Private school ka student apply karega to us ka record list me nahi milega aur waqt zaya hoga.
 
 **Ye guides bhi dekhein:** [B-Form Banane Ka Tareeqa](/guides/b-form-banane-ka-tareeqa) — Chromebook apply ke liye B-Form lazmi kagaz hai · [NADRA CNIC Banane Ka Tareeqa](/guides/nadra-cnic-banane-ka-tareeqa) — 18 saal ke students ke liye CNIC ki maloomat · [Duplicate Matric/Inter Certificate](/guides/duplicate-matric-inter-certificate) — mark sheet gum ho to duplicate nikalwane ka tareeqa · [PM Youth Loan Scheme](/guides/pm-youth-loan-scheme-apply-online) — PM Youth Programme ki aik aur scheme, karobar ke liye loan · [Honhaar Scholarship](/guides/honhaar-scholarship-apply-online) — Punjab ke honhaar students ke liye scholarship
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Inter Boards Coordination Commission (IBCC)** ka official source ye hai: [PM Youth Chromebook official portal](https://pmychromebooks.ibcc.edu.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

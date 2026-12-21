@@ -140,6 +140,10 @@ Kabhi application portal par ruk jati hai ya document baghair attestation ke wap
 
 Wapsi ko nakami na samjhein — zyada tar surat me masla aik kagaz ya aik tasdeeq ka hota hai jo pura karne par wohi application aage barh jati hai. Case number har rabte me reference ke tor par istemal karein.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Inter Boards Coordination Commission (IBCC)** ka official source ye hai: [IBCC attestation portal](https://attest.ibcc.edu.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **IBCC attestation ki fee kitni hai?**

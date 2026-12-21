@@ -23,7 +23,7 @@ Is ke ilawa, tareeqe ke mutabiq ye cheezein kaam aati hain: SMS tareeqe ke liye 
 
 Sab se tez aur sab se aasan tareeqa SMS hai — is ke liye na internet chahiye, na app, na login. Apne mobile ke messaging app me jayen, sirf apni **10 hindson ki tracking ID** likhen (koi lafz, space ya dash nahi), aur use **8400** par bhej den. Chand lamhon me NADRA ki taraf se jawab aa jata hai jis me aap ki application ki maujooda stage likhi hoti hai, masalan "in process", "printed" ya "dispatched".
 
-![Tracking ID 8400 par SMS bhej kar CNIC application ka status maloom karte hue aik shakhs](/images/cnic-status-tracking-ka-tareeqa-2.jpg)
+![Tracking ID 8400 par SMS bhej kar CNIC application ka status maloom karte hue aik shakhs](/images/cnic-status-tracking-ka-tareeqa-2.webp)
 
 SMS tareeqe ke bare me chand zaroori batein zehen me rakhen. Pehli, SMS sirf **Pakistani mobile number** se kaam karta hai — agar aap mulk se bahar hain aur aap ke paas Pakistani SIM nahi, to ye tareeqa kaam nahi karega; us surat me Pak-ID portal ya helpline istemal karen. Dosri, SMS bhejne par aap ke mobile network ka aam SMS charge lag sakta hai, jab ke status dekhna apne aap me NADRA ki taraf se muft hai. Teesri, agar jawab na aaye to pehle ye check karen ke tracking ID receipt par darj number se bilkul mil rahi hai ya nahi — aik hindse ki ghalti bhi jawab rok sakti hai — aur dobara SMS karen.
 
@@ -61,9 +61,13 @@ Agar status lambi muddat tak "In Process" ya "Under Verification" par ruka rahe 
 
 Jab status "Ready for Collection" ya "Delivered" ho jaye to card wasool karte waqt apni original receipt aur purana CNIC (agar ho) sath le jayen. Card milte hi is par naam, walid ka naam, date of birth aur address ghor se check karen — agar koi ghalti ho to usi waqt centre par batayen, taake [CNIC me naam ya address ki tabdeeli](/guides/cnic-me-naam-address-tabdeeli-ka-tareeqa) ka amal waqt par shuru ho sake.
 
-![NADRA centre par naya CNIC wasool karte hue aik shakhs](/images/cnic-status-tracking-ka-tareeqa-3.jpg)
+![NADRA centre par naya CNIC wasool karte hue aik shakhs](/images/cnic-status-tracking-ka-tareeqa-3.webp)
 
 Aam ghaltiyon se bachen: tracking ID ki jagah CNIC number SMS karna; receipt gum kar dena; ghair sarkari websites par apna CNIC ya tracking ID dalna; aur kisi agent ko paisay de kar "tez" service lena. Ye sab na sirf waqt zaya karte hain, balkay aap ki zaati maloomat bhi khatre me dal sakte hain. Tracking ke liye sirf teen official raste istemal karen — SMS 8400, Pak-ID app/portal, aur NADRA helpline — aur card ki delivery ke baad apni receipt mehfooz rakhen.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Digital ID services](https://www.nadra.gov.pk/digitalId). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

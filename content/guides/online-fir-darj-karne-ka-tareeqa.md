@@ -40,7 +40,7 @@ Online FIR ke liye kisi bare file ki zaroorat nahi hoti, lekin ye maloomat pehle
 
 Agar koi shakhs aap ki taraf se FIR darj karwa raha hai to us ke paas aap ki taraf se ikhtiyar aur dono ke CNIC ki tafseel honi chahiye. Jhooti ya ghalat ittila dena khud aik jurm hai — is liye sirf woh likhein jo waqai hua ho.
 
-![FIR ke liye zaroori kagzaat aur maloomat ki tayyari](/images/online-fir-darj-karne-ka-tareeqa-documents.jpg)
+![FIR ke liye zaroori kagzaat aur maloomat ki tayyari](/images/online-fir-darj-karne-ka-tareeqa-documents.webp)
 
 ## Fees: Kitna Kharcha Aata Hai
 
@@ -96,7 +96,7 @@ Shikayat darj karne ke baad us ki pesh-raft jan'na bhi aap ka haq hai. **Tasdeeq
 
 Agar status lambe arse tak na badle to 8787 par call kar ke E-Tag bata kar pesh-raft poochein. Agar online copy download na ho rahi ho to Police Khidmat Markaz se madad lein — wahan se aap ko FIR ki certified copy bhi mil sakti hai. Yaad rakhein ke FIR ki copy hasil karna aap ka qanooni haq hai; thana is se inkar nahi kar sakta.
 
-![Online FIR ki status tracking aur E-Tag reference number](/images/online-fir-darj-karne-ka-tareeqa-tracking.jpg)
+![Online FIR ki status tracking aur E-Tag reference number](/images/online-fir-darj-karne-ka-tareeqa-tracking.webp)
 
 ## Doosre Soobon Me Online FIR
 
@@ -121,6 +121,10 @@ Har jagah aik usool aik jaisa hai: **online shikayat pehle aik report hoti hai, 
 - **Sangin jurm me sirf online par inhisar karna:** Chori ya hamle jaisi soorat me online form ke sath-sath thanay bhi jayein ya 15 par rabta karein, taake karwai fori shuru ho.
 - **Agent ya dalal ko paisay dena:** FIR muft hai. Jo shakhs is ke paisay mange, us ki report 8787 par karein.
 - **CNIC ya OTP share karna:** Koi official aap se OTP ya password nahi mangta. Aisi call ya message aye to foran band kar dein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Police** ka official source ye hai: [Punjab Police online complaints portal](https://complaints.punjabpolice.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha. Ye link Punjab Police ka hai; doosray soobon mein apni provincial police ka official complaint portal istemal karein.
 
 ## Aksar Poche Jane Wale Sawal
 

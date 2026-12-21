@@ -65,7 +65,7 @@ Do baatein khaas tor par yaad rakhein. Pehli: **darkhwast bilkul muft hai**. Jo 
 
 Online form bharne se pehle ye kagzaat tayyar rakh lein, taa ke form adhoora na reh jaye:
 
-![Apni Chhat Apna Ghar ke kagzaat: CNIC, plot ki malkiyat ke papers aur ghar ka plan desk par](/images/apni-chhat-apna-ghar-loan-apply-online-2.jpg)
+![Apni Chhat Apna Ghar ke kagzaat: CNIC, plot ki malkiyat ke papers aur ghar ka plan desk par](/images/apni-chhat-apna-ghar-loan-apply-online-2.webp)
 
 **1. Valid CNIC:** Apna aur khandaan ke sarbarah ka valid [CNIC](/guides/nadra-cnic-banane-ka-tareeqa) — yehi aap ki pehchan aur Punjab ki rehaish ka saboot hai. Expired CNIC pehle renew karwa lein.
 
@@ -105,7 +105,7 @@ Agar online apply karna mushkil lage to aap apne zila ke **Deputy Commissioner (
 
 Darkhwast manzoor hone ke baad kaam yun chalta hai:
 
-![Online apply ke baad laptop par ghar ke loan ki manzoori aur confirmation](/images/apni-chhat-apna-ghar-loan-apply-online-3.jpg)
+![Online apply ke baad laptop par ghar ke loan ki manzoori aur confirmation](/images/apni-chhat-apna-ghar-loan-apply-online-3.webp)
 
 **1. Selection:** Eligible darkhwaston ki selection **transparent tareeqe** se hoti hai — har zila ka quota tay hai, is liye jald apply karna faida deta hai. Selection ki khabar aap ko SMS aur portal dashboard par milegi.
 
@@ -136,6 +136,10 @@ Ye ghaltiyan roz hoti hain aur darkhwastein inhi ki wajah se rukti hain — in s
 **6. Aik se zyada darkhwastein:** Aik shakhs ya aik khandaan ki taraf se aik hi darkhwast di jati hai. Dobara form bharna aap ki pehli darkhwast ko bhi kharab kar sakta hai.
 
 **7. Ghalat category chunna:** Sirf washroom banana hai aur 15 lakh ki category chun li — aisi ghalti se darkhwast ki jaanch me waqt zaya hota hai. Apni asal zaroorat wali category chunein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Housing and Town Planning Agency (PHATA), Government of Punjab** ka official source ye hai: [Apni Chhat Apna Ghar official portal](https://acag.punjab.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

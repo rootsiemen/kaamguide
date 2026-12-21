@@ -105,6 +105,10 @@ Is tartib ka faida ye hai ke har document agle document ki bunyad bantaa hai: bi
 
 **Shehar aur dehat me chhota sa farq:** Bare shehron me Union Council ke saath e-Khidmat Markaz ya Dastak jaisi sahulatain bhi mil jati hain, jabke dehati ilaaqon me aam tor par UC office hi wahid rasta hota hai. Dehat me jaane se pehle kagzaat ki mukammal file — hospital slip, dono walidain ke CNIC aur nikah-nama ki copy — aik saath le jayen, takay dusra chakkar na lage. Shehar ho ya dehat, raseed aur secretary ki stamp wala certificate lena dono jagah lazmi hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Local Government and Community Development Department, Punjab / Union Council** ka official source ye hai: [LGCD Punjab official FAQ](https://lgcd.punjab.gov.pk/FAQ). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya birth certificate online ban sakta hai?**

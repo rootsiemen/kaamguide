@@ -107,6 +107,10 @@ Faraz karein aap ne aik 1000cc ki istemal-shuda gaari khareedi aur wohi hafte tr
 
 Is misal ka sabak seedha hai: transfer mushkil nahi, bas **dono fard, asal kagzaat aur aik subah** chahiye. Der karna asal mehenga parta hai, transfer nahi.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Excise, Taxation and Narcotics Control Department, Government of Punjab** ka official source ye hai: [Excise Punjab vehicle registration](https://excise.punjab.gov.pk/vehicle_registration). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya bechne wala mar gaya ho to transfer ho sakta hai?**

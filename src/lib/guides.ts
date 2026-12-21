@@ -161,11 +161,11 @@ export function mdToHtml(md: string): RenderedMd {
       continue;
     }
 
-    const imgLine = line.match(/^\s*!\[([^\]]*)\]\((https?:[^)\s]+)\)\s*$/);
+    const imgLine = line.match(/^\s*!\[([^\]]*)\]\(((?:https?:|\/)[^)\s]+)\)\s*$/);
     if (imgLine) {
       closeList();
       out.push(
-        `<img src="${imgLine[2]}" alt="${escapeHtml(imgLine[1])}" loading="lazy" />`,
+        `<img src="${imgLine[2]}" alt="${escapeHtml(imgLine[1])}" loading="lazy" decoding="async" />`,
       );
       i++;
       continue;

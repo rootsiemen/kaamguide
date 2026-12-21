@@ -137,6 +137,10 @@ Is schedule ka sab se bara faida ye hai ke har qadam waqt par uthta hai: [birth 
 
 **Aik se zyada bachon wala khadan kya kare?** Agar ghar me do-teen bachon ke B-Form banna baaki hain to sab ki tayyari aik saath karein — har bache ka birth certificate, walidain ke CNIC ki copies aur tasveerein aik hi file me rakhein. NADRA center ke aik hi chakkar me sab ka kaam ho jata hai, bas har bache ki fee aur form alag hoga. Judwaan bachon ke liye bhi yehi usool hai — har bache ka alag CRC banta hai, jaisa ke neeche sawalon me bhi wazeh hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Digital ID services](https://www.nadra.gov.pk/digitalId). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal (Jari)
 
 **Kya B-Form ghar bethe ban sakta hai?**

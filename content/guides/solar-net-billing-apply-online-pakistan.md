@@ -35,7 +35,7 @@ Is farq ka matlab ye hai ke **net billing me sab se zyada faida tab hai jab aap 
 
 **Purane muahidon walon ke liye khushkhabri:** Agar aap ne **9 February 2026 se pehle** aik jaiz net metering agreement par dastakhat kiye thay to aap ka purana muahida apni muddat khatam hone tak purane rules par hi chalega — ye tahaffuz April 2026 ki tarmeem **SRO 547(I)/2026** se mila hai. Lekin agar aap apne system ki capacity barhate hain to barha hua hissa naye net billing rules ke tehet aayega.
 
-![Rooftop solar panels aur green meter — Solar Net Billing Pakistan](/images/solar-net-billing-apply-online-pakistan-2.jpg)
+![Rooftop solar panels aur green meter — Solar Net Billing Pakistan](/images/solar-net-billing-apply-online-pakistan-2.webp)
 
 ## Kaun Apply Kar Sakta Hai — Ehliyaat Ki Shartein
 
@@ -127,7 +127,11 @@ Yaad rakhein: ye muddatein **working days** hain aur ye har marhale ki hadd hain
 - **Meter lagne se pehle export on karna:** Green meter lagne se pehle inverter ko zero export par rakhein. Bina meter ke grid ko bijli bhejne se nuqsan aur jurmana dono ho sakte hain.
 - **Jaali agents ko paisay dena:** Net billing ke liye koi agent ya "speed money" nahi chahiye — forms muft hain aur darkhwast PITC portal ya DISCO centre se seedhi jama hoti hai. Jo shakhs fee ke naam par paisay maange, us se hoshiyar rahein.
 
-![Ghar par solar system se bachat — Solar Net Billing Pakistan](/images/solar-net-billing-apply-online-pakistan-3.jpg)
+![Ghar par solar system se bachat — Solar Net Billing Pakistan](/images/solar-net-billing-apply-online-pakistan-3.webp)
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Power Information Technology Company (PITC) Net Billing Portal** ka official source ye hai: [PITC Net Billing official portal](https://nmp.pitc.com.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

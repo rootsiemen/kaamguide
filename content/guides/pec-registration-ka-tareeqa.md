@@ -146,6 +146,10 @@ Agar application me koi kami ho to PEC portal par ittila deta hai — kami poori
 
 ![Construction site — PEC registered engineer ki pehchan](https://images.pexels.com/photos/34965713/pexels-photo-34965713.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Pakistan Engineering Council (PEC)** ka official source ye hai: [PEC engineers registration guidelines](https://www.pec.org.pk/engineers-registration/guidelines/guidelines-for-re/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **PEC registration ki fee kitni hai?**

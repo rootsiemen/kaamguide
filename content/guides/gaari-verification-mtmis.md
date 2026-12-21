@@ -88,6 +88,10 @@ Private bechne wale se lena aur dealer se lena — verification dono jagah zaroo
 
 Dealer se lena bura nahi — bas ye yaad rakhein ke showroom ki chamak kagzaat ki tasdeeq ka badal nahi hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Excise and Taxation Department Punjab — MTMIS** ka official source ye hai: [MTMIS official portal](https://mtmis.excise.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya gaari verification muft hai?**

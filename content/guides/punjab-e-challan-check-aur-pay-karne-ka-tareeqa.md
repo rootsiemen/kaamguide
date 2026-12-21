@@ -34,7 +34,7 @@ Ab asli tareeqa, aik aik step:
 6. Har challan ke saath aik **PSID** bhi hota hai — yehi number payment ke liye kaam aayega, isay note kar lein ya challan ki copy download kar lein.
 7. Agar koi challan nahi aata to pehle plate number aur CNIC dobara check karein. Aksar ghalat format ya aik huroof ki ghalti ki wajah se challan nahi milta. Agar sab durust hai aur phir bhi kuch nahi aata to is ka matlab hai ke is waqt koi baqaya challan mojood nahi hai.
 
-![PSCA portal par gaari ka e-challan check karte hue aik driver](/images/punjab-e-challan-check-aur-pay-karne-ka-tareeqa-2.jpg)
+![PSCA portal par gaari ka e-challan check karte hue aik driver](/images/punjab-e-challan-check-aur-pay-karne-ka-tareeqa-2.webp)
 
 PSCA ki mobile app bhi mojood hai — PSCA Public Safety app — jis me e-challan check karne ki sahulat bhi di gayi hai. Lekin website se check karna sab se seedha tareeqa hai kyunke is ke liye app install karne ya account banane ki zaroorat nahi hoti.
 
@@ -50,7 +50,7 @@ PSID ka matlab hai Payment Slip ID. Har e-challan ka apna aik unique PSID hota h
 
 Payment karne ke baad receipt zaroor sambhal kar rakhein — screenshot le lein ya PDF download kar lein. Agar baad me koi ghalat fehmi ho to yehi receipt apka saboot hogi. Payment ke baad challan ka status update hone me kuch waqt lag sakta hai, is liye foran dobara check karne par wo paid nazar na aaye to ghabrayen nahi; kuch ghanton baad dobara check karein.
 
-![Mobile wallet se PSID ke zariye e-challan ki payment karte hue aik shaks](/images/punjab-e-challan-check-aur-pay-karne-ka-tareeqa-3.jpg)
+![Mobile wallet se PSID ke zariye e-challan ki payment karte hue aik shaks](/images/punjab-e-challan-check-aur-pay-karne-ka-tareeqa-3.webp)
 
 ## Jurmane Ki Raqam: Maujooda Fine Schedule
 
@@ -91,6 +91,10 @@ Is liye behtar tareeqa ye hai ke har mahine aik dafa apni gaari ka challan check
 - **Receipt na sambhalna:** Payment ke baad receipt ka screenshot ya PDF zaroor rakhein. Yehi apka saboot hai.
 - **Purani fine schedule par yaqeen karna:** Internet par 200 ya 500 rupay wali purani rakamain abhi bhi mojood hain. Hatmi rakam sirf PSCA portal wali hai.
 - **Agent ko paisay dena:** Challan check karna muft hai aur payment bhi ap khud kar sakte hain. Kisi agent ko extra paisay dene ki zaroorat nahi hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Safe Cities Authority (PSCA)** ka official source ye hai: [PSCA e-Challan official portal](https://echallan.psca.gop.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

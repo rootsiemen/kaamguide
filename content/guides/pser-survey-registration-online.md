@@ -61,7 +61,7 @@ Form bharne se pehle ye cheezein tayyar rakh lein taake aap ka kaam adhoora na r
 
 **Aamdani ki maloomat:** Apni asal mahana aamdani likhein — na kam kar ke, na barha kar. Kam likhne se aap ka PMT score ghalat ban sakta hai aur baad me tasdeeq ke waqt masla ho sakta hai; zyada likhne se aap mustahiq hone ke bawajood scheme se bahir ho sakte hain. Tankhwah ki parchi ya aamdani ka saboot ho to behtar hai, lekin form bharne ke liye asal raqam ka pata hona hi kafi hai.
 
-![Laptop par online form bharte hue aik shakhs, mez par CNIC card aur mobile phone rakha hai](/images/pser-survey-registration-online-2.jpg)
+![Laptop par online form bharte hue aik shakhs, mez par CNIC card aur mobile phone rakha hai](/images/pser-survey-registration-online-2.webp)
 
 ## Online Registration Ka Tareeqa: Step-by-Step
 
@@ -99,7 +99,7 @@ Agar aap ke paas internet nahi hai ya online form bharna mushkil lagta hai, to P
 
 **Door-to-door survey:** Official portal ke mutabiq PSER bunyadi taur par **door-to-door survey** se ban raha hai — tarbiyat-yafta teams secure digital tools ke sath ghar ghar ja kar maloomat jama karti hain. Agar survey team aap ke ghar aaye to un se taawun karein aur apne CNIC aur B-Form tayyar rakhein. Team ka koi fard aap se **koi fee nahi maang sakta** — PSER ki registration har tareeqe se muft hai. Jo bhi shakhs PSER ke naam par paisa mange, woh dhoka de raha hai — us ki shikayat qareebi Union Council ya E-Khidmat Markaz par karein.
 
-![Sarkari service centre ki imarat, help desk aur kagzaat liye khare shehri](/images/pser-survey-registration-online-3.jpg)
+![Sarkari service centre ki imarat, help desk aur kagzaat liye khare shehri](/images/pser-survey-registration-online-3.webp)
 
 ## Fees Aur Waqt: Kitna Kharcha, Kitna Time
 
@@ -129,6 +129,10 @@ Agar aap ke paas internet nahi hai ya online form bharna mushkil lagta hai, to P
 **5. Password bhool jana:** Online account ka password kisi kagaz par likh kar sambhal lein ya apne mobile me save karein. Password bhool jane par dobara account banana mushkil ho sakta hai aur aap ka purana record alag ho sakta hai. Password recovery ke liye wohi email aur mobile number chahiye hota hai jo account banate waqt diya tha.
 
 **6. Agent ko paisa dena:** PSER muft hai. Jo shakhs "jaldi registration" ya "guarantee card" ke naam par paisa mange, woh dhoka de raha hai. Kisi agent ki zaroorat nahi — online tareeqa ghar baithe ho sakta hai, aur centre par sarkari amla muft madad karta hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Social Protection Authority — Punjab Socio-Economic Registry (PSER)** ka official source ye hai: [PSER official portal](https://pser.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

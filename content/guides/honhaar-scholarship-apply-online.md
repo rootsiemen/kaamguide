@@ -74,7 +74,7 @@ Form bharne se pehle ye kagzaat scan kar ke ya un ki saaf tasaveer bana kar tayy
 - **Recent passport-size tasveer** — saaf, haliya tasveer upload karein
 - **Mobile number aur email address** — dono active hon, kyun ke verification code aur merit list ki khabar inhi par aayegi
 
-![Online scholarship form bharte hue taliba: laptop, kitabein aur graduation cap](/images/honhaar-scholarship-apply-online-2.jpg)
+![Online scholarship form bharte hue taliba: laptop, kitabein aur graduation cap](/images/honhaar-scholarship-apply-online-2.webp)
 
 **Kagzaat ki tayyari ka mashwara:** Tamam documents ki aik folder bana lein — asal kagzaat bhi aur un ki scanned copies bhi. Merit list me naam aane ke baad **asal kagzaat ke sath verification** ke liye bulaya jata hai, aur us waqt koi kagaz kam ho to selection khatam ho sakti hai. Is liye aaj hi checklist se aik aik cheez mila lein.
 
@@ -123,7 +123,7 @@ Merit list kab aayegi, is ki hatmi tareekh portal par elaan hoti hai — is liye
 
 **Aakhri tareekh: 19 November 2026.** Portal ki homepage par ye tareekh 10 November 2026 ko dikhayi gayi thi — is se pehle last date 9 November thi, phir use barha kar 19 November kar diya gaya. Is liye jo students pehle "date guzar gayi" samajh kar ruk gaye thay, un ke liye abhi bhi mauqa hai — lekin sirf 19 November tak.
 
-![Graduation cap, diploma aur kitabein — scholarship se degree mukammal karne ka safar](/images/honhaar-scholarship-apply-online-3.jpg)
+![Graduation cap, diploma aur kitabein — scholarship se degree mukammal karne ka safar](/images/honhaar-scholarship-apply-online-3.webp)
 
 **Status kaise check karein:** Application submit karne ke baad portal par apne account se login kar ke status dekhein — ke application received hui, shortlist hui, ya merit list me naam aaya. Merit list ka elaan bhi portal par hi hota hai.
 
@@ -133,6 +133,10 @@ Merit list kab aayegi, is ki hatmi tareekh portal par elaan hoti hai — is liye
 - **Portal:** honhaarscholarship.punjabhec.gov.pk
 
 Deadline aur ehliyaat ki aakhri tasdeeq hamesha portal ya helpline se karein — kyun ke dates aur categories har round me badal sakti hain.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Higher Education Commission (PHEC)** ka official source ye hai: [Honhaar Scholarship official portal](https://honhaarscholarship.punjabhec.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

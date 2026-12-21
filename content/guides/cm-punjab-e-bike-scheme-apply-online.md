@@ -34,7 +34,7 @@ Phase 2 ka safar ab kis marhale par hai, ye samajhna zaroori hai taake aap ko pa
 | 4 October 2026 | Phase 2 ki aakhri tareekh — darkhwastein band |
 | 26 November 2026 | Phase 3 ka koi sarkari elaan nahi; portal check par load nahi hua |
 
-![Electric bike charge ho rahi hai aur student helmet pakre khara hai](/images/cm-punjab-e-bike-scheme-apply-online-2.jpg)
+![Electric bike charge ho rahi hai aur student helmet pakre khara hai](/images/cm-punjab-e-bike-scheme-apply-online-2.webp)
 
 ## Kaun Apply Kar Sakta Hai: Ehliyaat
 
@@ -120,7 +120,7 @@ Darkhwast jama karne ke baad bike foran nahi milti — is ka aik shaffaf amal ha
 
 **Agar naam na aaye to kya karein:** Balloting me naam na aane ka matlab ye nahi ke aap na-ehl hain — sirf ye hai ke is marhale me aap ki bari nahi aayi. Aap ki maloomat agle marhale ke liye kaam aa sakti hain, is liye apna account aur kagzaat tayyar rakhein aur agle elaan ka intezar karein.
 
-![University ke bahar khare students electric bikes ke sath](/images/cm-punjab-e-bike-scheme-apply-online-3.jpg)
+![University ke bahar khare students electric bikes ke sath](/images/cm-punjab-e-bike-scheme-apply-online-3.webp)
 
 ## Aam Ghaltiyan
 
@@ -133,6 +133,10 @@ Ye ghaltiyan har marhale me hazaaron darkhwastein zaya karti hain — in se bach
 - **Aakhri tareekh ka intezar karna:** Aakhri dinon me portal par bojh barh jata hai aur aksar khulne me masla hota hai. Agle marhale ke elaan par pehle hafte me hi darkhwast mukammal kar lein.
 - **Guarantor ki maloomat tayyar na rakhna:** Guarantor ki aamdani ka saboot darkhwast ke waqt hi chahiye hota hai. Walid ya sarparast se ye kagaz pehle se le lein.
 - **Confirmation slip mehfooz na karna:** Submit karne ke baad slip ya tracking ID download na karna aap ko baad me status check karne se mehroom kar deta hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Transport and Masstransit Department, Government of Punjab** ka official source ye hai: [CM Punjab E-Bike Scheme official portal](https://bikes.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

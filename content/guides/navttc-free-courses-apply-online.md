@@ -34,7 +34,7 @@ Trade chunte waqt teen cheezen dekhen. Pehli, aap ki taleem aur dilchaspi — ji
 
 Ek aur ahem baat: har batch me har trade har sheher me open nahi hota. Jo program aur trade is waqt open hai, wahi NSIS portal par apply ke liye nazar aayega. Agar aap ka pasandeeda course abhi open nahi, to portal par account bana kar rakh lein aur waqfe waqfe se check karte rahen — naye batches saal bhar me aate rehte hain.
 
-![NAVTTC free course ke liye online apply karte hue talib ilm](/images/navttc-free-courses-apply-online-apply.jpg)
+![NAVTTC free course ke liye online apply karte hue talib ilm](/images/navttc-free-courses-apply-online-apply.webp)
 
 ## Zaroori Kagzaat: Apply Se Pehle Ye Tayyar Rakhen
 
@@ -88,7 +88,7 @@ Selection ho jaye to aap ke muntakhib institute me classes shuru ho jati hain. N
 
 Certificate ke baad NAVTTC job placement support aur industry linkages bhi deta hai, khaas tor par un courses me jo berun-e-mulk rozgar se jure hain. Lekin ye baat saaf samajh lein: NAVTTC khud kehta hai ke rozgar aap ki karkardagi aur market ki demand par munhasir hai. Yani certificate darwaza kholta hai, andar jana aap ki mehnat se hota hai — koi "guaranteed job" ka jhoota wada is guide me nahi milega.
 
-![NAVTTC course mukammal karke certificate lete hue graduates](/images/navttc-free-courses-apply-online-certificate.jpg)
+![NAVTTC course mukammal karke certificate lete hue graduates](/images/navttc-free-courses-apply-online-certificate.webp)
 
 ## Aam Ghaltiyan: Jin Ki Wajah Se Darkhwast Atak Jati Hai
 
@@ -99,6 +99,10 @@ Doosri ghalti **naam aur maloomat ka mismatch** hai. CNIC par kuch aur, form me 
 Chauthi ghalti **apply karke dashboard na dekhna** hai. Test miss ho gaya to us batch ka mauqa gaya. Paanchvi ghalti **door ka institute chunna** hai — pehle hafte josh hota hai, phir roz ka lamba safar hazri kha jata hai, aur hazri kam ho to assessment aur certificate dono mutasir hote hain. Aur aakhri ghalti **trade bina soche chunna** hai: sirf is liye ke dost ne wahi chuna tha. Teen se chhe mahine aap ne guzarne hain, dost ne nahi.
 
 Agar aap hunar ke saath apna kaam shuru karne ka soch rahe hain, to course ke baad ke marhalay ke liye hamari [PM Youth Loan Scheme ki guide](/guides/pm-youth-loan-scheme-apply-online) aur [Asaan Karobar Card ki guide](/guides/asaan-karobar-card-apply-online) bhi parh lein. Aur agar aap student hain aur laptop ki sahulat chahiye, to [PM Youth Laptop Scheme ki guide](/guides/pm-youth-laptop-scheme-apply-online) aur [Honhaar Scholarship ki guide](/guides/honhaar-scholarship-apply-online) aap ke kaam ki hain.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Vocational and Technical Training Commission (NAVTTC) NSIS** ka official source ye hai: [NAVTTC NSIS official portal](https://nsis.navttc.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

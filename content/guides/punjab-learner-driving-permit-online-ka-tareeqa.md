@@ -31,7 +31,7 @@ Aik baat zehen me rakhein: learner permit sirf seekhne ke liye hota hai. Is par 
 
 Online apply karne se pehle ye cheezein tayyar rakhein — in ke baghair form adhoora reh jayega:
 
-![Learner permit ke liye zaroori kagzaat: CNIC card, passport-size photo, medical certificate aur smartphone aik desk par rakhe hue](/images/punjab-learner-driving-permit-online-ka-tareeqa-2.jpg)
+![Learner permit ke liye zaroori kagzaat: CNIC card, passport-size photo, medical certificate aur smartphone aik desk par rakhe hue](/images/punjab-learner-driving-permit-online-ka-tareeqa-2.webp)
 
 - **CNIC ki saaf tasveer (front aur back)** — asal CNIC ke dono taraf ki saaf photo ya scan. Tasveer dhundli ya kati hui na ho; tamam likhai saaf parhni chahiye. DLIMS aap ki maloomat NADRA se bhi match karta hai, is liye CNIC ka number aur naam bilkul durust hona chahiye.
 - **Chehre ki live photo (safed background par)** — aik saaf, haliya tasveer jis me aap ka chehra wazeh nazar aaye. Tasveer seedhi, roshni wali aur safed background par honi chahiye — purani ya group photo istemal na karein.
@@ -62,7 +62,7 @@ Fees har category ke hisab se li jati hai — yani aik category ke Rs 500 hain a
 
 Punjab me learner permit ka online tareeqa DLIMS ki official hidayaat ke mutabiq 5 steps me hota hai: account banayein, form bharein, PSID hasil karein, payment karein aur permit print karein. Tafseel ye hai:
 
-![Dastak app se learner permit ke liye online apply karne ka tareeqa: shakhs smartphone par form bhar raha hai aur printer se permit print ho raha hai](/images/punjab-learner-driving-permit-online-ka-tareeqa-3.jpg)
+![Dastak app se learner permit ke liye online apply karne ka tareeqa: shakhs smartphone par form bhar raha hai aur printer se permit print ho raha hai](/images/punjab-learner-driving-permit-online-ka-tareeqa-3.webp)
 
 **Step 1 — Dastak par account banayein.** Dastak ki website **dastak.punjab.gov.pk** kholein ya **Dastak Citizen App** Google Play Store ya Apple App Store se download karein. "Register as Applicant" par click karein aur apna mobile number, CNIC number, email address aur password dein. OTP se verification ke baad aap ka account ban jayega. Agar aap ka pehle se DLIMS ka account tha to login ke baad usay Dastak se link kar sakte hain taake aap ki purani darkhwastein nazar aayein.
 
@@ -113,6 +113,10 @@ Learner permit banwate waqt ye ghaltiyan aam hain — in se bachein:
 - **Permit ki muddat khatam hone dena** — 6 mahine ki muddat khatam hone par permit bekar ho jata hai. Test ki tareekh muddat ke andar rakhein, warna renewal ki fees dobara deni hogi.
 
 Agar aap ka permit gum ho jaye ya kharab ho jaye to pareshan na hon — [Duplicate Driving License](/guides/punjab-duplicate-driving-license-ka-tareeqa) wali guide me us ka tareeqa bhi maujood hai. Aur agar aap ko baad me mulk se bahar driving karni ho to [International Driving Permit](/guides/international-driving-permit-pakistan) bhi isi learner-to-license safar ka agla qadam hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Government of Punjab — Dastak / DLIMS** ka official source ye hai: [Dastak Punjab official portal](https://dastak.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

@@ -13,7 +13,7 @@ Is scheme ko aksar log **Kamyab Jawan Program** ke naam se bhi jante hain, kyun 
 
 Sab se ahem baat pehle samajh lein: ye loan **muft raqam nahi** — ye aik bank loan hai jo wapas karna hota hai. Farq ye hai ke chhoti raqam par markup **0%** hai aur bari raqam par bhi markup aam bank loan se bohat kam hai. Jo shakhs karobar ka irada rakhta hai aur waqt par qistein ada kar sakta hai, us ke liye ye scheme aik behtareen mauqa hai. Jo sirf paisa lena chahta hai aur wapas karne ka koi plan nahi rakhta, us ki darkhwast bank ki jaanch me hi ruk jayegi.
 
-![PM Youth Loan Scheme ke teen tiers — chhoti raqam bila sood, bari raqam kam markup par](/images/pm-youth-loan-scheme-apply-online-2.jpg)
+![PM Youth Loan Scheme ke teen tiers — chhoti raqam bila sood, bari raqam kam markup par](/images/pm-youth-loan-scheme-apply-online-2.webp)
 
 ## Teen Tiers: Kitna Loan, Kitna Markup
 
@@ -95,7 +95,7 @@ Poora apply **sirf online** hota hai — kaghaz ka form nahi hai aur bank ki bra
 
 **Step 8 — Bank ki jaanch aur branch visit:** Online form ke baad aap ke chune hue bank ki branch aap se rabta karegi. Bank aap ke kagzaat aur business plan ki jaanch karega aur zaroorat parne par aap ko branch bula sakta hai. Sirf online form bharna loan ki guarantee nahi — **bank ki manzoori ke baad hi loan milta hai.**
 
-![PM Youth Loan ke liye online apply — laptop par form bharna aur documents upload karna](/images/pm-youth-loan-scheme-apply-online-3.jpg)
+![PM Youth Loan ke liye online apply — laptop par form bharna aur documents upload karna](/images/pm-youth-loan-scheme-apply-online-3.webp)
 
 ## Apply Ke Baad Kya Hota Hai: Time Kitna Lagta Hai
 
@@ -116,6 +116,10 @@ Kul mila kar darkhwast se raqam milne tak **aik se do mahine** lag sakte hain �
 - **Agent ko fee dena:** Koi bhi shakhs jo loan dilane ke badle fee maange, wo dhoka de raha hai. Portal muft hai aur bank bhi kisi agent ke zariye darkhwast nahi leta.
 - **Ghalat mobile number ya references:** OTP aap ke apne naam wali SIM par aata hai aur references aap ke khoon ke rishtedar nahi hone chahiye. Ghalat number likhne par verification wahin ruk jati hai.
 - **Bank ki call nazar-andaz karna:** Bank ki jaanch ke doran aap ko call aaye to foran jawab dein aur manga gaya kagaz waqt par dein — der karne se darkhwast reject bhi ho sakti hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Prime Minister Youth Programme** ka official source ye hai: [PM Youth Business and Agriculture Loan Scheme portal](https://pmybals.pmyp.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

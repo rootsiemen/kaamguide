@@ -41,7 +41,7 @@ Application rukne ki sab se bari wajah adhoore kagzaat hote hain. Neeche di gayi
 
 Aik mashwara: tamam kagzaat ki original aur photocopy dono alag file me rakh lein, aur online apply karte waqt har scan ka naam saaf rakhein (masalan "CNIC-front", "Registry") taake ghalat file upload na ho.
 
-![Naye gas connection ke liye zaroori kagzaat: CNIC, malkiyat ka kagaz, stamp paper aur utility bill](/images/sui-gas-naya-connection-ka-tareeqa-2.jpg)
+![Naye gas connection ke liye zaroori kagzaat: CNIC, malkiyat ka kagaz, stamp paper aur utility bill](/images/sui-gas-naya-connection-ka-tareeqa-2.webp)
 
 ## Fees Aur Charges: Kitna Kharcha Aayega
 
@@ -88,7 +88,7 @@ Demand notice par bataye gaye tareeqe se (bank ya batayi gayi payment channel se
 
 Payment ki tasdeeq ke baad company service line bichhayegi aur meter lagayegi. Meter lagne ke baad numainda gas chalu karne se pehle leakage check karega. Pehli dafa chulha jalane se pehle us ki hidayat zaroor sun lein aur ghar ke tamam afraad ko gas safety ke bunyadi usool bata dein.
 
-![Mobile app se sui gas connection ke liye online apply karte hue aik shakhs](/images/sui-gas-naya-connection-ka-tareeqa-3.jpg)
+![Mobile app se sui gas connection ke liye online apply karte hue aik shakhs](/images/sui-gas-naya-connection-ka-tareeqa-3.webp)
 
 ## Purani Application Walon Ke Liye Kya Hukm Hai
 
@@ -120,6 +120,10 @@ Amal ke marahil ka andaza is tarah lagayen: online application aur tasdeeq kuch 
 - **Meter ki jagah tay na karna:** Visit ke waqt meter ki jagah par ittefaq na ho to kaam ruk jata hai. Pehle se aik hawa-dar, khushk aur aasan rasai wali jagah muntakhib kar lein.
 
 Connection lagne ke baad [gas ka bill online check karne ka tareeqa](/guides/gas-ka-bill-online-check) bhi seekh lein taake har mahine bill waqt par dekh saken aur koi ghalti foran pakar saken.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Sui Northern Gas Pipelines Limited (SNGPL) aur Sui Southern Gas Company (SSGC)** ka official source ye hai: [SNGPL domestic RLNG connection procedure](https://www.sngpl.com.pk/page.jsp?pgids=861) aur [SSGC official website](https://www.ssgc.com.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

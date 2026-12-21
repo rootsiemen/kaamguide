@@ -27,7 +27,7 @@ Aik ahem baat: return hamesha **sahi tax year** ka chunein. December me baith ka
 
 IRIS par baithne se pehle agar ye kagzaat aap ke samne hon to return aik hi nishist me mukammal ho jata hai. Beech me kagaz dhoondhne nikalna hi aksar ghaltiyon ki wajah banta hai.
 
-![Income tax return file karne ke liye tayyar kagzaat: CNIC, salary certificate, bank statement aur bill aik desk par rakhe hue](/images/income-tax-return-file-karne-ka-tareeqa-2.jpg)
+![Income tax return file karne ke liye tayyar kagzaat: CNIC, salary certificate, bank statement aur bill aik desk par rakhe hue](/images/income-tax-return-file-karne-ka-tareeqa-2.webp)
 
 - **CNIC** — IRIS par login aap ke CNIC number se hota hai, is liye card samne rakhein.
 - **Salary certificate / tax deduction certificate** — aap ke daftar (employer) se milta hai; is par saal bhar ki kul salary aur us par kata hua tax dono likhe hote hain. Yahi do number return ki bunyad hain.
@@ -73,7 +73,7 @@ Ab usi ghalti ki taraf aate hain jis ka zikar is guide ke unwan me hai. FBR ki o
 
 **Pichle saal ki wealth + is saal ki aamdani − is saal ke kharche = is saal ki wealth**
 
-![Wealth statement ki reconciliation samjhata tarazu: aik taraf ghar, gaari aur bank balance, dusri taraf kharchon ki raseedein](/images/income-tax-return-file-karne-ka-tareeqa-3.jpg)
+![Wealth statement ki reconciliation samjhata tarazu: aik taraf ghar, gaari aur bank balance, dusri taraf kharchon ki raseedein](/images/income-tax-return-file-karne-ka-tareeqa-3.webp)
 
 Misaal samjhein: pichle saal aap ke pas kul 10 lakh ki wealth thi. Is saal aap ne 12 lakh kamaye aur 9 lakh kharch kiye, to is saal aap ki wealth 13 lakh honi chahiye — chahe woh bank balance ki surat me ho, gaari ki, ya kisi aur asset ki. Agar aap wealth statement me assets 13 lakh ke bajaye kuch aur likh dein aur kharche bhi andaze se daal dein, to hisab nahi milega aur IRIS submit karne se rok dega. Yahi woh lamha hai jahan aksar log phans jate hain.
 
@@ -95,6 +95,10 @@ Deadline ki baat karein to afrad ke liye return file karne ki aam qanooni tareek
 - **Kisi aur ke mobile/email par registration karna.** IRIS ka account hamesha apne naam ke mobile aur apni email par rakhein, warna password bhoolne par [IRIS Password Reset](/guides/fbr-iris-password-reset-ka-tareeqa) bhi mushkil ho jata hai.
 - **Aakhri din ka intezar karna.** Deadline ke qareeb portal par rush barh jata hai; September ke shuru me hi file kar lena aqalmandi hai.
 - **Submit ke baad copy na rakhna.** Completed Task se copy download karke mehfooz rakhein; bank ya daftar me aksar yahi mangi jati hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Federal Board of Revenue (FBR) IRIS** ka official source ye hai: [FBR IRIS official portal](https://iris.fbr.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

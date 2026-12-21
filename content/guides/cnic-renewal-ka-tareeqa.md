@@ -54,7 +54,7 @@ Overseas Pakistanion ke liye note: bahir mulk me rehne walon ka card [NICOP](/gu
 
 Online renewal ka rasta NADRA ka official Pak ID system hai — website id.nadra.gov.pk ya Pak ID mobile app (Android aur iOS dono par dastiyab, publisher NADRA hona chahiye). Steps ye hain:
 
-![Pak ID app par CNIC renewal ke liye mobile se tasveer aur fingerprint verification karte hue aik shakhs](/images/cnic-renewal-ka-tareeqa-2.jpg)
+![Pak ID app par CNIC renewal ke liye mobile se tasveer aur fingerprint verification karte hue aik shakhs](/images/cnic-renewal-ka-tareeqa-2.webp)
 
 1. **Account banayein:** Pak ID app install karein ya id.nadra.gov.pk kholein. Apna mobile number aur email de kar account banayein aur OTP se tasdeeq karein.
 2. **Renewal select karein:** Services me se "Identity Card" phir renewal ka option muntakhib karein — standard CNIC ya Smart CNIC, jo card aap chahte hain.
@@ -87,7 +87,7 @@ Status check karne ke do aasan tareeqe hain:
 - **Pak ID dashboard:** Pak ID app ya portal me login kar ke apni application ka status dekhein — processing, ready ya delivered ki halat wahan nazar aati hai.
 - **SMS se tracking:** Apni tracking ID 8400 par SMS karein, jawab me application ki maujooda halat maloom ho jayegi.
 
-![Courier ke zariye naye CNIC ki delivery ghar ke darwaze par wasool karte hue aik shakhs](/images/cnic-renewal-ka-tareeqa-3.jpg)
+![Courier ke zariye naye CNIC ki delivery ghar ke darwaze par wasool karte hue aik shakhs](/images/cnic-renewal-ka-tareeqa-3.webp)
 
 Agar card matlooba muddat ke baad bhi na mile to pehle tracking ID se status check karein, phir NADRA helpline 051-111-786-100 ya mobile se 1777 par rabta karein aur apni tracking ID batayein. Card milne par foran us par naam, number aur muddat check karein — koi ghalti ho to foran NADRA ko report karein, taake darustgi ki application waqt par ho sake.
 
@@ -104,6 +104,10 @@ Naya card milne ke baad purana expired card sambhal kar rakhein ya mehfooz taree
 - **Delivery address ghalat likhna:** Courier aap ke diye hue address par card bhejta hai. Address me ghalti ho to card wapas ja sakta hai — is liye address do dafa check karein.
 
 Agar application reject ho jaye to ghabrayein nahi — reject hone ki wajah Pak ID dashboard ya SMS me batayi jati hai. Wajah durust kar ke dobara apply karein, aur agar wajah samajh na aaye to helpline par tracking ID ke sath rabta karein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Digital ID services](https://www.nadra.gov.pk/digitalId). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

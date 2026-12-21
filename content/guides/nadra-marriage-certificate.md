@@ -92,6 +92,10 @@ Faraz karein Nikah abhi hua hai — teeno marhale is tartib se karein to koi kaa
 
 Ye schedule koi mushkil rocket science nahi — bas tartib sahi ho to shadi ke pehle mahine me hi tamam kagzaat mukammal ho jate hain.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Local Government and Community Development Department, Punjab / Union Council** ka official source ye hai: [LGCD Punjab official FAQ](https://lgcd.punjab.gov.pk/FAQ). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Nikah Nama gum ho gaya, kya karun?**

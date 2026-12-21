@@ -65,7 +65,7 @@ Registration aur verification ke liye ye kagzaat tayyar rakhein:
 
 **6. Aamdani ka saboot (agar manga jaye):** Khandaan ki aamdani ki maloomat bhi mangi ja sakti hai. Agar aap ke paas [income certificate](/guides/income-certificate-banane-ka-tareeqa) hai to wo bhi tayyar rakhein — manga gaya to foran de sakein.
 
-![Disability certificate ke liye Social Welfare office me doctor aur official se assessment](/images/himmat-card-apply-online-2.jpg)
+![Disability certificate ke liye Social Welfare office me doctor aur official se assessment](/images/himmat-card-apply-online-2.webp)
 
 ## Step-by-Step: Himmat Card Ke Liye Registration Ka Tareeqa
 
@@ -106,7 +106,7 @@ Kuch zaroori baatein:
 - **Mobile number update rakhein:** Agar aap ne mobile number badla hai to DPMIS profile me naya number lazmi update karein, warna SMS aur ittila aap tak nahi pahunchegi.
 - **Koi katoti nahi:** Ye raqam poori ki poori aap ki hai. Agar koi shakhs card se raqam nikalne ke badle "commission" mange to wo dhoka hai — foran helpline 1312 ya qareebi Social Welfare Office ko ittila dein.
 
-![Bank of Punjab ke ATM se Himmat Card par har teen mahine milne wali raqam nikalna](/images/himmat-card-apply-online-3.jpg)
+![Bank of Punjab ke ATM se Himmat Card par har teen mahine milne wali raqam nikalna](/images/himmat-card-apply-online-3.webp)
 
 ## Aam Ghaltiyan Jo Darkhwast Rukwa Deti Hain
 
@@ -123,6 +123,10 @@ Kuch zaroori baatein:
 **6. Mobile number update na karna:** Number badal gaya aur DPMIS me purana number reh gaya to raqam aur ittila ki khabar aap tak nahi pahunchegi. Number badalte hi profile update karein.
 
 **7. Koi muqarrar aakhri tareekh samajhna:** Is scheme ki koi fixed last date nahi — registration rolling hai. Koi shakhs "aakhri tareekh qareeb hai, jaldi fees dein" kahe to wo jhoot bol raha hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Social Welfare Department, Government of Punjab — DPMIS** ka official source ye hai: [DPMIS official portal](https://dpmis.punjab.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

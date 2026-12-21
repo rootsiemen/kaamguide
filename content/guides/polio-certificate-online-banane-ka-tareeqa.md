@@ -27,7 +27,7 @@ Dose ka waqt is poori guide ki sab se zyada ghalti honay wali baat hai. Qaida ye
 
 Jo log saal me kai dafa safar karte hain, un ke liye asaan usool ye hai ke har saal aik travel dose ka hisaab rakhein. Certificate ka PDF aap ke record me rehta hai, lekin dose ki muddat 12 mahine baad khatam ho jati hai.
 
-![Sarkari vaccination centre par polio dose aur certificate ka amal — District Health Office se muft dose lene ka tareeqa](/images/polio-certificate-online-banane-ka-tareeqa-2.jpg)
+![Sarkari vaccination centre par polio dose aur certificate ka amal — District Health Office se muft dose lene ka tareeqa](/images/polio-certificate-online-banane-ka-tareeqa-2.webp)
 
 ## Zaroori Kagzaat Kya Hain?
 
@@ -69,7 +69,7 @@ Poora amal do hisson me hai: pehle dose aur us ka record, phir online certificat
 
 Agar flight ka waqt qareeb hai aur dose abhi tak nahi li, to baray airports ke departure area me health counters bhi hotay hain, lekin is surat me flight se kai ghantay pehle airport pohanchna parta hai. Behtar yehi hai ke ye kaam safar se hafton pehle nipta liya jaye.
 
-![Ghar baithe laptop aur mobile par NADRA NIMS se polio certificate PDF download karne ka tareeqa](/images/polio-certificate-online-banane-ka-tareeqa-3.jpg)
+![Ghar baithe laptop aur mobile par NADRA NIMS se polio certificate PDF download karne ka tareeqa](/images/polio-certificate-online-banane-ka-tareeqa-3.webp)
 
 ## Online Download Kaise Karein Aur Certificate Verify Kaise Hoga?
 
@@ -98,6 +98,10 @@ Zyada tar masail chhoti ghaltiyon se bantay hain. Ye ghaltiyan har giz na karein
 Safar ke baqi kagzaat bhi waqt par tayyar rakhein. Passport naya banwana ho to [Pakistan me passport banane ka tareeqa](/guides/pakistan-passport-banane-ka-tareeqa) parhein, passport khatam honay wala ho to [passport renewal online ka tareeqa](/guides/passport-renewal-online-ka-tareeqa) dekhein. CNIC ka masla ho to [NADRA CNIC banane ka tareeqa](/guides/nadra-cnic-banane-ka-tareeqa) aur bachon ke liye [B-Form banane ka tareeqa](/guides/b-form-banane-ka-tareeqa) madadgar hoga. Hajj ka irada hai to [Hajj 2027 registration ka tareeqa](/guides/hajj-2027-registration-apply-online) bhi lazmi parhein.
 
 *Ye guide Pakistan Polio Eradication Programme ki official website endpolio.com.pk aur NADRA NIMS portal nims.nadra.gov.pk ki maloomat par mabni hai, jo 19 December 2026 ko check ki gayi. Fees aur airport hidayat tabdeel ho sakti hain, is liye safar se pehle official portal aur apni airline se tasdeeq lazmi karein. Record ke maslay ke liye Sehat Tahaffuz helpline 1166 toll-free hai.*
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA) NIMS** ka official source ye hai: [NADRA NIMS official portal](https://nims.nadra.gov.pk/nims/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

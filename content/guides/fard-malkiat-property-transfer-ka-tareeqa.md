@@ -108,6 +108,10 @@ Virasat (inheritance) ki surat me transfer ka tareeqa thora mukhtalif hota hai â
 
 ![Property transfer ke qanooni documents par dastakhat](https://images.pexels.com/photos/7651557/pexels-photo-7651557.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Land Records Authority (PLRA)** ka official source ye hai: [PLRA official website](https://punjab-zameen.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Fard-e-malkiat kahan se milti hai?**

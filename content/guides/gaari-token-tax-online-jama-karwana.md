@@ -91,6 +91,10 @@ Payment ke baad tasalli ke liye apni gaari ka tax status khud check kar lein —
 
 ![Gaari ki registration aur token tax ki online adaigi](https://images.pexels.com/photos/23957127/pexels-photo-23957127.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Excise and Taxation Department Punjab / ePay Punjab** ka official source ye hai: [ePay Punjab official portal](https://epay.punjab.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya token tax har saal dena lazmi hai?**

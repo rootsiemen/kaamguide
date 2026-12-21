@@ -58,7 +58,7 @@ Registration se pehle ye cheezein tayyar rakhein to kaam asaan ho jayega:
 
 Koi bhi kagaz ya paisay kisi agent ko dene se pehle yaqeen kar lein ke wo asal sarkari numainda hai. Registration **muft** hai — card banwane ke naam par paisay maangne wala fraud kar raha hai.
 
-![Employer PESSI portal par mazdoor ki registration kar raha hai — Punjab Mazdoor Card](/images/punjab-mazdoor-card-apply-online-2.jpg)
+![Employer PESSI portal par mazdoor ki registration kar raha hai — Punjab Mazdoor Card](/images/punjab-mazdoor-card-apply-online-2.webp)
 
 ## Mazdoor Card Banwane Ka Tareeqa — Step by Step
 
@@ -96,7 +96,7 @@ Card milne ke baad is ka istemal aise karein:
 3. **Status check karne ke liye:** Apni registration ya card ki status maloom karne ke teen mehfooz tareeqe hain — **PESSI ki official website pessi.punjab.gov.pk** par apna record check karein, apne **employer ke HR/accounts department** se poochein ke aap ka record PESSI me active hai ya nahi, ya apne zila ke **PESSI office** ja kar asal CNIC dikha kar maloom karein.
 4. **Pension aur mustaqbil ki sahulatain:** Mazdooron ki social security ka aik hissa retirement ke baad ki sahulatain bhi hain. EOBI pension ke bare me jan'ne ke liye hamari [EOBI pension claim guide](/guides/eobi-pension-claim-karne-ka-tareeqa) dekhein.
 
-![Mazdoor apna smart card dikha kar hospital me muft ilaaj ki sahulat le raha hai — Punjab Mazdoor Card](/images/punjab-mazdoor-card-apply-online-3.jpg)
+![Mazdoor apna smart card dikha kar hospital me muft ilaaj ki sahulat le raha hai — Punjab Mazdoor Card](/images/punjab-mazdoor-card-apply-online-3.webp)
 
 ## Card Milne Me Kitna Waqt Lagta Hai
 
@@ -118,6 +118,10 @@ Sabar is process ka hissa hai — lekin agar mahinon guzar jayein aur koi paish-
 - **Ghalat maloomat dena:** Kuch log sochte hain ke ghalat rozgar ya aamdani likhne se card jaldi milega. Ghalat maloomat verification me pakri jati hai aur record reject ho sakta hai.
 - **Employer se baat na karna:** Bohat se mazdoor saalon tak is liye card se mehroom rehte hain ke unhon ne kabhi apne employer se PESSI registration ka mutalba hi nahi kiya. Pehla qadam hamesha employer se baat hai.
 - **Jaali website par CNIC daalna:** Sirf **pessi.punjab.gov.pk** official website hai. Koi bhi doosri site, WhatsApp number ya Facebook page official nahi hai — wahan apna CNIC kabhi na daalein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Employees Social Security Institution (PESSI)** ka official source ye hai: [PESSI official website](https://pessi.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

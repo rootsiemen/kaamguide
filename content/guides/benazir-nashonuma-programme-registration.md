@@ -54,7 +54,7 @@ Centre par aik hi visit me enrolment mukammal karne ke liye ye kagzaat pehle se 
 - **Bachay ka teekon wala card (immunisation card):** EPI (Expanded Programme on Immunization) ka card, jis par bachay ke lage hue teekon ka record ho. Ye card wazife ki sharton me bhi kaam aata hai.
 - **Mobile number:** Apne naam par registered mobile number, jis par BISP ki taraf se paighamat aur wazife ki ittila aaye. Number band ya kisi aur ke naam par na ho.
 
-![Nashonuma registration ke zaroori kagzaat: CNIC card, bachay ka B-Form aur teekon wala card aik desk par rakhe hue](/images/benazir-nashonuma-programme-registration-2.jpg)
+![Nashonuma registration ke zaroori kagzaat: CNIC card, bachay ka B-Form aur teekon wala card aik desk par rakhe hue](/images/benazir-nashonuma-programme-registration-2.webp)
 
 Aik mashwara: centre janay se pehle apna **Kafaalat status** check kar lein. Apna 13 hindson wala CNIC number baghair dash ke **8171** par SMS karein ya 8171.bisp.gov.pk par online check karein. Agar 8171 ke mutabiq aap Kafaalat ke mustahiq hain to Nashonuma enrolment me koi rukawat nahi aani chahiye.
 
@@ -85,7 +85,7 @@ Nashonuma ka wazifa aik dafa enrolment ke baad khud ba khud nahi milta — woh *
 - **Bachay ke teekay:** Bachay ki routine immunisation waqt par honi chahiye — teekon wala card har visit par check hota hai.
 - **Wazan aur nashonuma ki monitoring:** Bachay ka wazan aur qadd har quarter me napa jata hai taake nashonuma par nazar rakhi ja sake.
 
-![Nashonuma centre par sehat ki worker bachay ka wazan aur nashonuma check karte hue, maa qareeb khari dekh rahi hai](/images/benazir-nashonuma-programme-registration-3.jpg)
+![Nashonuma centre par sehat ki worker bachay ka wazan aur nashonuma check karte hue, maa qareeb khari dekh rahi hai](/images/benazir-nashonuma-programme-registration-3.webp)
 
 Wazifa aam tor par Kafaalat ki payment ke zariye hi milta hai, is liye apna mobile number aur bank ya payment ka record durust rakhein. Pehla wazifa enrolment ke baad pehli sharton ki takmeel par milta hai — is me aik quarter tak ka waqt lag sakta hai. Koi bhi shakhs jo "fori wazifa" ya "pehle qist jaldi dilane" ke badle paise mange, woh fraud kar raha hai; BISP ki kisi bhi payment ke liye kisi ko paise na dein.
 
@@ -116,6 +116,10 @@ Ye ghaltiyan aam hain aur in se enrolment atak jati hai ya wazifa ruk jata hai �
 - **Centre ke aglay visit ki tareekh bhool jana:** Har quarter ki hazri lazmi hai. Tareekh bhoolne se wazifa ruk jata hai — visit ki tareekh apne mobile par note kar lein.
 
 Agar aap ke ghar me school janay wala bacha bhi hai to [Benazir Taleemi Wazaif](/guides/benazir-taleemi-wazaif-registration-check) bhi check karein — woh Kafaalat khandanon ke bachon ke taleemi wazaif deta hai. Sehat ki sahulat ke liye [Sehat Sahulat Card](/guides/sehat-sahulat-card-banane-ka-tareeqa) ki guide bhi dekhein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Benazir Income Support Programme (BISP)** ka official source ye hai: [BISP 8171 official portal](https://8171.bisp.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

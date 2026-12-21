@@ -42,7 +42,7 @@ Online registration shuru karne se pehle ye tamam kagzaat aur maloomat tayyar ra
 - **Bank account aur IBAN ki tafseel** — dues ki adayegi aur zaroorat parne par refund ke liye bank ki maloomat mangi jati hai.
 - **Group ki maloomat** — agar aap family ya group ke sath jana chahte hain to group ke tamam afrad ki tafseel aik sath deni hoti hai, taa ke sab ki baari aik hi sath aaye.
 
-![Pakistani passport, CNIC card aur safar ke kagzaat — Hajj 2027 registration ke liye zaroori documents](/images/hajj-2027-registration-apply-online-2.jpg)
+![Pakistani passport, CNIC card aur safar ke kagzaat — Hajj 2027 registration ke liye zaroori documents](/images/hajj-2027-registration-apply-online-2.webp)
 
 Sab kagzaat ki **saaf scan copies ya tasveerein (JPG ya PNG)** bana lein, kyun ke online form me yehi upload hongi. Tasveer dhundli ho ya CNIC number parh na raha ho to application ruk sakti hai. Aik mashwara: form bharne se pehle har kagaz ka number aur tareekh apne paas aik kagaz par likh lein taa ke form bharte waqt ghalti na ho.
 
@@ -75,7 +75,7 @@ Official portal **hajj.mora.gov.pk** par registration ka tareeqa ye hai:
 9. **Form jama kar dein (Submit).** Sab kuch dobara parh kar submit karein. Jama hote hi aap ko **17 hindson ka PSID** milega, jo SMS aur email par bhi bhej diya jayega. Is number ko mehfooz rakh lein — ye aap ki registration ki pehchan hai.
 10. **Status check karte rahein.** Portal par "Check Status" ya "Application Inquiry" se apni application ki haalat waqtan fawaqtan check karte rahein.
 
-![Laptop par online Hajj registration form bharte hue shakhs — hajj.mora.gov.pk portal aur Pak Hajj App se apply karne ka tareeqa](/images/hajj-2027-registration-apply-online-3.jpg)
+![Laptop par online Hajj registration form bharte hue shakhs — hajj.mora.gov.pk portal aur Pak Hajj App se apply karne ka tareeqa](/images/hajj-2027-registration-apply-online-3.webp)
 
 ## Pak Hajj App Se Registration Ka Tareeqa
 
@@ -111,6 +111,10 @@ Hajj registration me ye ghaltiyan sab se zyada hoti hain — in se bachein:
 - **Dues ki tareekh bhool jana.** Registration ke baad dues ki adayegi ki tareekh par nazar na rakhna. Portal aur Pak Hajj App ki notifications on rakhein aur Ministry ke elanat dekhte rahein.
 - **Ghair-sarkari app ya website par maloomat dena.** Sirf hajj.mora.gov.pk aur official Pak Hajj App istemal karein. Kisi aur link par CNIC ya passport ki tafseel kabhi na dein.
 - **Group alag-alag bharna.** Family ke afrad alag-alag apply kar dein to un ki baari alag aa sakti hai. Family ko aik hi group me register karein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Ministry of Religious Affairs and Interfaith Harmony, Government of Pakistan** ka official source ye hai: [Hajj official portal](https://hajj.mora.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

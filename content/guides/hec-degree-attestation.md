@@ -106,6 +106,10 @@ Ab main raasta **online DAS** hi hai — nayi application online hi karein.
 4. **Non-HEC-recognized university:** Degree jis university ki hai wo HEC se recognized hona lazmi hai — pehle hec.gov.pk se check kar lein.
 5. **Deadline ki ghalti:** University verification me waqt lagta hai — aakhri dinon me apply karna visa miss karwa sakta hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Commission (HEC)** ka official source ye hai: [HEC Degree Attestation System](https://www.hec.gov.pk/english/services/students/DAS/Pages/Degree-Attestation.aspx). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya ab HEC office jana hi nahi parta?**

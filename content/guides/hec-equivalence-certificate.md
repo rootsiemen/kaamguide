@@ -136,6 +136,10 @@ Letter download karna aakhri qadam nahi — us ke baad ye cheezen kar lein:
 
 Yun samjhein ke equivalence letter aap ki foreign degree ka **Pakistani shanakhti card** hai — aik dafa ban jaye to degree har sarkari aur taleemi maqsad ke liye system me darj ho jati hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Commission (HEC)** ka official source ye hai: [HEC e-Services portal](https://eservices.hec.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **HEC equivalence ki fee kitni hai?**

@@ -39,7 +39,7 @@ Ye sab se tafseeli tareeqa hai — portal par aap ko sirf "eligible" ya "not eli
 
 Portal **Urdu** me hai aur mobile browser par bhi theek chalta hai. Is ke liye koi account ya password banane ki zaroorat nahi — sirf CNIC aur captcha kaafi hai. Agar portal kabhi khul na raha ho to ghabrayein nahi: BISP waqtan-fawaqtan portal ko upgrade karta rehta hai, aur aise me SMS wala tareeqa istemal karein.
 
-![BISP 8171 payment SMS se check karne ka tareeqa — mobile par CNIC bhej kar status maloom karein](https://igaf.me/images/bisp-8171-payment-check-sms.jpg)
+![BISP 8171 payment SMS se check karne ka tareeqa — mobile par CNIC bhej kar status maloom karein](/images/bisp-8171-payment-check-sms.webp)
 
 ## Tareeqa 2: SMS Se Payment Check (8171 Par CNIC Bhejein)
 
@@ -75,7 +75,7 @@ Naye digital wallet system ke tehet qist in **6 partner banks** ke authorised ag
 
 Kuch ilaqon me **BISP campsites** bhi lagaye jate hain jahan se raqam bilkul muft milti hai. Kisi bhi surat me agent ko **koi fee ya katouti nahi deni** — agar koi agent raqam me se paise kaatne ki koshish kare to foran helpline **0800-26477** par shikayat karein aur raseed sambhal kar rakhein.
 
-![BISP qist lene ka tareeqa — bank counter par biometric verification ke baad raqam lena](https://igaf.me/images/bisp-8171-payment-check-collection.jpg)
+![BISP qist lene ka tareeqa — bank counter par biometric verification ke baad raqam lena](/images/bisp-8171-payment-check-collection.webp)
 
 ## Aap Ka Status Ka Matlab Kya Hai
 
@@ -114,6 +114,10 @@ Agar status check karne ya qist lene me koi masla ho to ye 3 sarkari raste hain:
 3. **8171 portal par shikayat:** Portal par shikayat darj karne ka hissa bhi mojood hai — wahan apna CNIC aur masle ki tafseel likh kar shikayat bhej sakte hain.
 
 Aik ahem deadline yaad rakhein: **digital wallet aur muft SIM ki deadline 31 December 2026 hai.** Agar aap ko wallet activate karane ya SIM lene ka paigham mila hai to ye kaam waqt par karwa lein, warna agle cycle ki qist me rukawat aa sakti hai. Aur agar aap ke ghar me kisi bachay ka taleemi wazifa bhi milta hai to [Benazir Taleemi Wazaif registration check](/guides/benazir-taleemi-wazaif-registration-check) wali guide bhi dekh lein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Benazir Income Support Programme (BISP)** ka official source ye hai: [BISP 8171 official portal](https://8171.bisp.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

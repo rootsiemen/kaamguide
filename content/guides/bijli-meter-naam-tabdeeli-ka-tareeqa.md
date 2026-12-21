@@ -25,7 +25,7 @@ NEPRA manual ke mutabiq naam tabdeeli teen sooraton me hoti hai, aur teeno me ap
 
 Note karein ke kirayedaar (tenant) ke liye ye sahulat nahi hai — connection malik ke naam hi rehta hai, kirayedaar sirf bill ada karta hai. Agar aap ne ghar khareeda hai ya wirasat me mila hai, to ye kaam jitni jaldi ho jaye utna behtar hai, kyun ke purane naam par rehne se security deposit ki wapsi aur mustaqbil ke har kaam me rukawat aati hai.
 
-![Ghar ke malik ke haath me malkiat ke kagzaat aur deewar par laga bijli meter](https://igaf.me/images/bijli-meter-naam-tabdeeli-ka-tareeqa-2.jpg)
+![Ghar ke malik ke haath me malkiat ke kagzaat aur deewar par laga bijli meter](/images/bijli-meter-naam-tabdeeli-ka-tareeqa-2.webp)
 
 ## Naam Tabdeeli Ke Liye Kaun Se Kagzaat Chahiyein?
 
@@ -73,7 +73,7 @@ Seedha jawab: kai bijli companies naye connection wala online system naam tabdee
 
 Pakistan me naye bijli connections ke liye ENC (Electricity New Connection) portal istemal hota hai, aur kai distribution companies isi system par change of name ki darkhwast bhi leti hain, jahan bill ka reference number daal kar connection ki tafseel aa jati hai aur kagzaat scan kar ke upload karne parte hain. Agar aap ki company ke portal par ye option nazar na aye, to sub-division office wala tareeqa hi bharosay wala hai — wahan file jama karwana aur receiving lena dono kaam ek hi chakkar me ho jate hain. Naya connection lagwana ho to us ka tareeqa alag hai; woh hamari [bijli naya connection meter lagwane ki guide](https://igaf.me/guides/bijli-naya-connection-meter-lagwana) me diya gaya hai.
 
-![Khandaan ko apne naam ka naya bijli bill milte hue ki illustration](https://igaf.me/images/bijli-meter-naam-tabdeeli-ka-tareeqa-3.jpg)
+![Khandaan ko apne naam ka naya bijli bill milte hue ki illustration](/images/bijli-meter-naam-tabdeeli-ka-tareeqa-3.webp)
 
 ## Kitna Time Lagta Hai Aur Der Ho To Kya Karein?
 
@@ -92,6 +92,10 @@ Zyada tar files kagzaat ki chhoti ghaltiyon par rukti hain — ye paanch ghaltiy
 - **Waris ho kar succession certificate na lagana:** adalat ka succession certificate lazmi hai; sirf death certificate se naam tabdeel nahi hota.
 - **Naam ki spelling CNIC se mukhtalif likhna:** form par naam bilkul waisa likhein jaisa CNIC par hai, warna bill par ghalat naam chhap jayega.
 - **Demand notice ke baghair naqad paisay dena:** sarkari raqam sirf demand notice aur bank challan se dein; naqad dene ka koi saboot nahi rehta.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Electricity New Connection (ENC) portal, PITC / DISCOs** ka official source ye hai: [ENC official portal](https://enc.com.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

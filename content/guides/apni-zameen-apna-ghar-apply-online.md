@@ -51,7 +51,7 @@ Agar aap in sharaait par poora utarte hain to aap agle marhale ke liye ehl hain.
 
 Official portal ke notice ke mutabiq scrutiny committee ko ye kagzaat darkhwast ki bandish ki tareekh (16 July 2025) ke baad **30 din ke andar** mutalliqa District Deputy Commissioner Office ya PHATA Field Office me jama karwane hain. Jo log pehle apply kar chuke hain, un ke liye ye kagzaat abhi bhi ahem hain:
 
-![Apni Zameen Apna Ghar ke kagzaat: CNIC, domicile certificate aur stamp paper desk par](/images/apni-zameen-apna-ghar-apply-online-2.jpg)
+![Apni Zameen Apna Ghar ke kagzaat: CNIC, domicile certificate aur stamp paper desk par](/images/apni-zameen-apna-ghar-apply-online-2.webp)
 
 - **CNIC:** Darkhwast guzaar aur shohar/biwi (agar shadi shuda hon) ka asal CNIC aur us ki copy.
 - **Domicile certificate:** Punjab ka domicile jo aap ke zila ki rehaish sabit kare. Domicile banane ka tareeqa [domicile certificate guide](/guides/domicile-certificate-banane-ka-tareeqa) me dekh lein.
@@ -91,7 +91,7 @@ Jab registration khuli thi to online apply ka tareeqa ye tha — agle marhale me
 
 ## Balloting Aur Allotment Ka Tareeqa
 
-![Apni Zameen Apna Ghar ki balloting aur plot ki allotment ka manzar](/images/apni-zameen-apna-ghar-apply-online-3.jpg)
+![Apni Zameen Apna Ghar ki balloting aur plot ki allotment ka manzar](/images/apni-zameen-apna-ghar-apply-online-3.webp)
 
 Darkhwast jama karwane ke baad ye marhale hote hain:
 
@@ -112,6 +112,10 @@ Balloting ki tareekh aur nateeja official portal par ilan kiya jata hai — apni
 - **Agent ko paisa dena:** Registration muft hai; agent ko paisa dena na sirf nuqsan hai, balkay aap ki darkhwast bhi khatre me par sakti hai.
 - **Fake portal par apply karna:** Sirf azag.punjab.gov.pk asal hai — milti julti naam wali websites se bachein.
 - **Police character certificate na lagana:** Saaf criminal record ka saboot na dena darkhwast radd karwa sakta hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Housing and Town Planning Agency (PHATA), Government of Punjab** ka official source ye hai: [Apni Zameen Apna Ghar official portal](https://azag.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

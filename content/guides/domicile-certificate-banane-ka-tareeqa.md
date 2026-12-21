@@ -108,6 +108,10 @@ Samajh lein aik talib-ilm ko university admission ke liye domicile chahiye aur u
 
 **Zila chunne ki checklist:** Domicile ka faisla karne se pehle ye teen sawal khud se pochein — (1) walid ka permanent zila kaunsa hai? (2) Main kis quota par admission ya nokri lena chahta hoon? (3) Kya mera residence proof isi zila ka hai? Teenon ke jawab aik zila ki taraf ishara karein to file objection ke baghair nikalti hai. Admission ke saath aksar [police character certificate](/guides/police-character-certificate) bhi manga jata hai — dono documents ki tayyari aik saath kar lein to daftar ke chakkar aadhe ho jate hain.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **e-Khidmat Markaz (PITB) / Assistant Commissioner, Government of Punjab** ka official source ye hai: [e-Khidmat domicile certificate service](https://ekhidmat.punjab.gov.pk/services/e-khidmat-marakaz/domicile-certificate). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya larki shadi ke baad shohar ke zila ka domicile bana sakti hai?**

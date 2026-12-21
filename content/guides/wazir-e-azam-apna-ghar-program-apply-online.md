@@ -70,7 +70,7 @@ Portal par darkhwast shuru karne ke liye bunyadi maloomat chahiye hoti hain, aur
 
 Har bank ki document list me thoda farq ho sakta hai, is liye jo bank aap chunein us ki branch se final list zaroor confirm karein. Agar aap tax filer hain to aap ka record mazboot hota hai — [FBR filer banne ka tareeqa](/guides/fbr-filer-banne-ka-tareeqa) is silsile me madadgar ho sakta hai. CNIC me koi ghalti ho to pehle [CNIC me naam/address ki tabdeeli](/guides/cnic-me-naam-address-tabdeeli-ka-tareeqa) karwa lein, warna darkhwast atak sakti hai.
 
-![Apna Ghar loan ke kagzaat: CNIC, property documents, ghar ka plan aur calculator desk par](/images/wazir-e-azam-apna-ghar-program-apply-online-2.jpg)
+![Apna Ghar loan ke kagzaat: CNIC, property documents, ghar ka plan aur calculator desk par](/images/wazir-e-azam-apna-ghar-program-apply-online-2.webp)
 
 ## Online Apply Kaise Karein? Step-by-Step Tareeqa
 
@@ -98,7 +98,7 @@ Sab se achi baat ye hai ke official portal ke mutabiq is program me **koi proces
 
 Lekin aik hoshiyari lazmi hai: agar koi shakhs ya agent aap se "file lagwane", "manzoori karwane" ya "processing" ke naam par paise maange to wo fraud ho sakta hai. Darkhwast sirf official portal ya bank branch se dein, aur kisi ko naqad raqam na dein. Property ki registration aur transfer ke sarkaari kharchay is se alag hote hain, un ki tafseel bank aur mutaliqa daftar se confirm karein.
 
-![Ghar baithe laptop par Apna Ghar loan ki online darkhwast aur manzoori ka intizaar](/images/wazir-e-azam-apna-ghar-program-apply-online-3.jpg)
+![Ghar baithe laptop par Apna Ghar loan ki online darkhwast aur manzoori ka intizaar](/images/wazir-e-azam-apna-ghar-program-apply-online-3.webp)
 
 ## Manzoori Me Kitna Time Lagta Hai?
 
@@ -119,6 +119,10 @@ Bohat si darkhwastein chhoti ghaltiyon ki wajah se atak jati hain. Ye ghaltiyan 
 - **10 saal baad ke market rate ko bhool jana** — lambi muddat ka loan lete waqt ye zehen me rakhein ke 10 saal baad qist barh sakti hai
 
 Karobar ke liye loan chahiye ho to ye scheme us ke liye nahi hai — us ke liye [PM Youth Loan Scheme](/guides/pm-youth-loan-scheme-apply-online) dekh lein, aur naya CNIC banwana ho to [NADRA CNIC banane ka tareeqa](/guides/nadra-cnic-banane-ka-tareeqa) parh lein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Pakistan Housing Authority Foundation / Ministry of Housing and Works** ka official source ye hai: [Wazir-e-Azam Apna Ghar official portal](https://apnaghar.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

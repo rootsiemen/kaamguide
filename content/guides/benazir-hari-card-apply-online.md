@@ -42,7 +42,7 @@ Form shuru karne se pehle ye cheezein apne phone ya computer me tayyar rakh lein
 
 Tasaveer saaf aur roshan honi chahiyein — dhundli tasveer par form wapas aa sakta hai ya verification ruk sakti hai. Form me jo upload manga jaye, sirf wahi dein aur kisi ghair-official website ya WhatsApp number par apne CNIC ki tasaveer hargiz na bhejein.
 
-![Mobile par online registration form bharte hue Sindh ka kisan, saath CNIC aur zameen ke kagzaat rakhe hain](/images/benazir-hari-card-apply-online-2.jpg)
+![Mobile par online registration form bharte hue Sindh ka kisan, saath CNIC aur zameen ke kagzaat rakhe hain](/images/benazir-hari-card-apply-online-2.webp)
 
 ## Fees Kitni Hai Aur Subsidy Me Kya Milta Hai?
 
@@ -86,7 +86,7 @@ Yani agar aap ke paas smartphone ya internet nahi, ya form bharne me mushkil ho 
 
 Shikayat ke liye bhi official website par online complaint ka raasta mojood hai, jahan CNIC aur district ki tafseel de kar shikayat darj ki ja sakti hai. Shikayat hamesha official raaste se hi karein taa ke us ka record bane.
 
-![Kisan zarai dukaan se khaad aur beej lete hue card se adayegi kar raha hai](/images/benazir-hari-card-apply-online-3.jpg)
+![Kisan zarai dukaan se khaad aur beej lete hue card se adayegi kar raha hai](/images/benazir-hari-card-apply-online-3.webp)
 
 ## Apply Ke Baad Kitna Time Lagta Hai?
 
@@ -106,6 +106,10 @@ Jaldi ke naam par kisi agent ko paisay dene se process tez nahi hota — ulta aa
 - **Agent ko paisay dena** — official portal par registration ki koi fee darj nahi
 - **Expire CNIC ke sath apply karna** — pehle CNIC renew karwayein, [CNIC renewal ka tareeqa](/guides/cnic-renewal-ka-tareeqa) yahan parhein
 - **Form adhoora chor dena** — lazmi khane reh jayein to form submit hi nahi hota
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Agriculture Department, Government of Sindh** ka official source ye hai: [Benazir Hari Card official portal](https://benazirharicard.gos.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

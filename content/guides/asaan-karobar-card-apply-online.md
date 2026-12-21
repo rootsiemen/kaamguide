@@ -57,7 +57,7 @@ In ke ilawa do ghair-tehreeri lekin lazmi jaanchein hoti hain: aap ki **credit h
 
 ## Zaroori Kagzaat
 
-![Asaan Karobar Card ke kagzaat: CNIC, mobile phone aur karobari documents desk par](/images/asaan-karobar-card-apply-online-2.jpg)
+![Asaan Karobar Card ke kagzaat: CNIC, mobile phone aur karobari documents desk par](/images/asaan-karobar-card-apply-online-2.webp)
 
 Apply karne se pehle ye cheezein tayyar kar lein taa ke form beech me na ruke:
 
@@ -98,7 +98,7 @@ Card milna manzil nahi, shuruaat hai. In usoolo ki khilaf warzi card band karwa 
 - **Qistein waqt par:** 33 qistein grace period ke baad shuru hoti hain. Der se adaigi aap ki credit history kharab karegi, jis ka asar mustaqbil ke har bank loan par parega.
 - **PRA/FBR registration:** Card milne ke **6 mahine ke andar** PRA ya FBR registration lazmi hai. Agar aap ko apni karobari aamdani ka saboot chahiye to [income certificate guide](/guides/income-certificate-banane-ka-tareeqa) bhi kaam ayegi.
 
-![Chhote karobar me card se supplier ko payment aur badhta hua karobar](/images/asaan-karobar-card-apply-online-3.jpg)
+![Chhote karobar me card se supplier ko payment aur badhta hua karobar](/images/asaan-karobar-card-apply-online-3.webp)
 
 ## Aam Ghaltiyan Jo Darkhwast Rukwa Deti Hain
 
@@ -113,6 +113,10 @@ Card milna manzil nahi, shuruaat hai. In usoolo ki khilaf warzi card band karwa 
 **Do darkhwastein:** Aik shakhs ya karobar ke liye sirf aik darkhwast — duplicate darkhwast dono ko rukwa sakti hai.
 
 Ghareeb aur mustahiq gharano ke liye ye loan wala raasta hai, jab ke naqad imdad ke liye [BISP 8171 guide](/guides/bisp-8171-registration-check) dekhein, aur retirement ke baad ki pension ke liye [EOBI pension guide](/guides/eobi-pension-claim-karne-ka-tareeqa) aap ke kaam ki hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Small Industries Corporation (PSIC), Government of Punjab** ka official source ye hai: [Asaan Karobar Card official portal](https://akc.punjab.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

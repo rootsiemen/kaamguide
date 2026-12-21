@@ -104,6 +104,10 @@ Aik aur zaroori baat: demand notice ki muddat ka khayal rakhein. Agar demand not
 
 ![Bijli connection ki darkhwast aur documents ki tayyari](https://images.pexels.com/photos/11837451/pexels-photo-11837451.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Electricity New Connection (ENC) portal, PITC / DISCOs** ka official source ye hai: [ENC official portal](https://enc.com.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Naya bijli connection lene ke liye kahan apply karein?**

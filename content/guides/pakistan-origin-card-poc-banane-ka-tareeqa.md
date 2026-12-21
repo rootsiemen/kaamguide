@@ -35,7 +35,7 @@ Dono cards ke fawaid milte-julte hain — visa-free entry, Pakistan me bank acco
 
 NADRA ki POC page par kagzaat ki alag se checklist nahi di gayi — page sirf ye kehta hai ke "Fresh / New Registration" ke liye NADRA Registration Policy ke POC section se ruju karein. PakID app apply ke doran aap ki category ke mutabiq exact kagzaat ki list dikhata hai. Phir bhi, eligibility ki sharaet aur aam amal ki roshni me aam tor par ye kagzaat darkar hote hain:
 
-![Foreign passport, family registration certificate aur marriage certificate jaise kagzaat desk par rakhe hue, upar magnifying glass ke sath](/images/pakistan-origin-card-poc-banane-ka-tareeqa-2.jpg)
+![Foreign passport, family registration certificate aur marriage certificate jaise kagzaat desk par rakhe hue, upar magnifying glass ke sath](/images/pakistan-origin-card-poc-banane-ka-tareeqa-2.webp)
 
 - **Valid foreign passport** — aap ki maujooda nationality ka passport, jis ki muddat khatam na hui ho.
 - **Pakistani origin ka saboot** — apna purana Pakistani passport ya CNIC (agar kabhi Pakistani shehri thay), ya walidain/dada-dadi ka CNIC ya NICOP. [Family Registration Certificate (FRC)](/guides/nadra-frc-banane-ka-tareeqa) bhi family talluq sabit karne me madadgar hota hai.
@@ -68,7 +68,7 @@ Fee bharne se pehle ye zaroor dekh lein ke aap ko kitni jaldi card chahiye. Aam 
 
 POC ke liye online apply NADRA ki official **PakID** mobile application se hota hai. PakID NADRA ki identity registration aur tracking ke liye official app hai. Tareeqa ye hai:
 
-![Smartphone par PakID app se identity card ke liye apply karte hue shakhs, fingerprint verification aur courier delivery ke sath](/images/pakistan-origin-card-poc-banane-ka-tareeqa-3.jpg)
+![Smartphone par PakID app se identity card ke liye apply karte hue shakhs, fingerprint verification aur courier delivery ke sath](/images/pakistan-origin-card-poc-banane-ka-tareeqa-3.webp)
 
 1. **PakID app download karein** — Google Play Store ya Apple App Store se NADRA ki official PakID app install karein.
 2. **Account banayein ya sign in karein** — apna mobile number aur email se account banayein. Agar pehle se account hai to sign in karein.
@@ -98,6 +98,10 @@ Delivery ke liye NADRA card aap ke diye gaye pate par bhejta hai. Pakistan ke an
 - **Fee ki category ghalat chunna** — Normal fee bhar kar Executive jaisi jaldi ki umeed na rakhein; timeline fee ke sath bandhi hui hai.
 - **Biometric visit ko nazar-andaz karna** — agar app NADRA centre jane ka kahe to waqt par jayein, warna application aage nahi barhegi.
 - **Origin ka saboot na dena** — sirf ye kehna kafi nahi ke walidain Pakistani thay; CNIC, NICOP, FRC ya purana passport jaisa saboot lazmi hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Digital ID services](https://www.nadra.gov.pk/digitalId). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

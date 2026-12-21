@@ -110,6 +110,10 @@ Shift hone par yehi tareeqa bijli par bhi lagoo hota hai — naya ghar lete hi [
 
 Aakhri mashwara: purane ghar ka aakhri bill ada karke raseed rakhein — final settlement me yehi kagaz kaam aata hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Sui Northern Gas Pipelines Limited (SNGPL) aur Sui Southern Gas Company (SSGC)** ka official source ye hai: [SNGPL official website](https://www.sngpl.com.pk) aur [SSGC official website](https://www.ssgc.com.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya gas bill online check karna muft hai?**

@@ -108,6 +108,10 @@ Shikayat ke liye BISP Complaint Cell aur toll-free helpline **0800-26477** avail
 4. **Sirf official portal 8171.bisp.gov.pk** par apna CNIC darj karein. Naam se milti-julti domains (jaise 8171ehsaas..., bisp8171...) se bachein.
 5. **"Aap ki qist double ho gayi hai" ya "Rs 25,000 ka inaam"** jaise messages sab fraud hain — BISP aisi koi offer nahi deta.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Benazir Income Support Programme (BISP)** ka official source ye hai: [BISP 8171 official portal](https://8171.bisp.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **BISP 8171 ki ehliyaat SMS se kaise check karun?**

@@ -81,7 +81,7 @@ Punjab me renewal ab DLIMS portal (dlims.punjab.gov.pk) aur Dastak service ke za
 7. **Fee ada karein** — PSID ke zariye **ePay Punjab, JazzCash, Easypaisa, mobile banking, ATM ya bank branch** se payment karein.
 8. **Raseed sambhaal kar rakhein** — payment confirm hone par tracking number mil jayega; SMS bhi aa jayega.
 
-![Mobile se PSID ke zariye driving license renewal fee ki online payment karte hue aik shaks](/images/punjab-driving-license-renewal-ka-tareeqa-2.jpg)
+![Mobile se PSID ke zariye driving license renewal fee ki online payment karte hue aik shaks](/images/punjab-driving-license-renewal-ka-tareeqa-2.webp)
 
 **Doorstep option:** Maryam Ki Dastak ke zariye ghar par bhi renewal ki sahulat mil sakti hai, lekin is par aik alag service charge lag sakta hai. Agar aap ko center jane me dikkat hai to ye option pooch lein, warna online tareeqa sab se sasta hai.
 
@@ -107,7 +107,7 @@ Payment ke baad naya card banne aur courier se pohanchne me aam tor par **kuch h
 
 Traffic police ne khud tasdeeq ki hai ke e-license qanooni tor par valid hai jab tak printed card na aa jaye. Card aane tak purana (expired) card bhi saath rakhein taake record milan me asani ho. Agar card 4 hafte se zyada late ho to DLIMS tracking se status check karein ya licensing center se rabta karein.
 
-![Courier ke zariye ghar par naya driving license card deliver hote hue](/images/punjab-driving-license-renewal-ka-tareeqa-3.jpg)
+![Courier ke zariye ghar par naya driving license card deliver hote hue](/images/punjab-driving-license-renewal-ka-tareeqa-3.webp)
 
 **Valid license ki aik aur zaroorat:** Agar aap bahar ke mulk me gaari chalana chahte hain to [international driving permit](/guides/international-driving-permit-pakistan) sirf valid Pakistani license par hi banta hai — expired license par IDP nahi milega, is liye pehle renewal karwayen.
 
@@ -120,6 +120,10 @@ Traffic police ne khud tasdeeq ki hai ke e-license qanooni tor par valid hai jab
 5. **PSID ki rakam na milana:** Payment se pehle PSID par fee, jurmana aur courier alag-alag dekh lein — ghalat payment wapas lena mushkil kaam hai.
 6. **E-license na rakhna:** Card ke intezar me phone me e-license na ho to checking par pareshani ho sakti hai.
 7. **Expired license par gaari chalana:** Ye sirf challan nahi, hadse ki soorat me qanooni aur insurance dono masle paida karta hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Government of Punjab — Dastak / DLIMS** ka official source ye hai: [Dastak Punjab official portal](https://dastak.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

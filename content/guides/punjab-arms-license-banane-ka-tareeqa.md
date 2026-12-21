@@ -39,7 +39,7 @@ Apply karne se pehle ye kagzaat tayyar rakh lein. Koi kagaz kam ho to applicatio
 - **Peshawar ya karobar ka saboot** — agar aap karobari hain to karobar ka saboot, aur agar mulazim hain to mulazimat ya department ka certificate.
 - **Police ya department ki sifarish** — purani checklist ke mutabiq police ya mutaliqa department ki recommendation bhi mangi jati thi. Portal par maujooda form me jo sifarish darkaar ho, woh wahin likhi hoti hai.
 
-![CNIC, domicile certificate, passport-size tasveerein aur application form — Punjab arms license ke liye zaroori kagzaat](/images/punjab-arms-license-banane-ka-tareeqa-2.jpg)
+![CNIC, domicile certificate, passport-size tasveerein aur application form — Punjab arms license ke liye zaroori kagzaat](/images/punjab-arms-license-banane-ka-tareeqa-2.webp)
 
 Sab kagzaat ki **saaf scan copies (JPG ya PNG)** bana lein, kyun ke online form me yehi upload honge. Tasveer dhundli ho ya CNIC number parh na raha ho to application wapas bhej di jati hai. Aik mashwara: form bharne se pehle har kagaz ka naam aur number apne paas likh lein taa ke form bharte waqt ghalti na ho.
 
@@ -85,7 +85,7 @@ Naya digital system April 2026 se chal raha hai. Is ke steps ye hain:
 
 **Step 9 — Manzoori aur smart card:** Verification aur Home Department ki manzoori ke baad aap ka license **secure smart card** ki shakal me jari hota hai. License ki status aap portal par apne tracking number ya CNIC se check kar sakte hain.
 
-![Pak ID app par fingerprint biometric verification — Punjab arms license ki online pehchan ki tasdeeq](/images/punjab-arms-license-banane-ka-tareeqa-3.jpg)
+![Pak ID app par fingerprint biometric verification — Punjab arms license ki online pehchan ki tasdeeq](/images/punjab-arms-license-banane-ka-tareeqa-3.webp)
 
 Agar portal kisi marhale par koi kagaz dobara mange ya koi maloomat ghalat ho to portal par notification aata hai — apna mobile number aur email theek rakhein taa ke koi message miss na ho.
 
@@ -119,6 +119,10 @@ Kul mila kar **chand hafton se chand mahine** lag sakte hain. Agar aap ke kagzaa
 - **Muddat khatam license par hathyar rakhna:** License ki muddat guzar jaye to foran renewal karwayein. Expired license par hathyar rakhna sangeen jurm hai.
 - **Public me hathyar le jana:** License ka matlab ye nahi ke aap hathyar har jagah le ja sakte hain. Public jagah, ijtima ya taleemi idare me hathyar le jana sakhti se mana hai — hathyar sirf apne ghar/karobar ya shooting range jate waqt le jaya ja sakta hai.
 - **Hathyar aur goliyan aik jagah rakhna:** Home Department ke mutabiq hathyar aur ammunition alag alag, locked steel almari ya safe me rakhne hain. Chabiyan apne paas rakhein — khaas tor par bachon ki pohanch se door.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Home Department, Government of Punjab** ka official source ye hai: [Home Department Punjab — Arms Licensing](https://www.home.gop.pk/Home/Arms). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

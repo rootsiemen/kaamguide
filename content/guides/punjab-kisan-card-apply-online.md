@@ -13,7 +13,7 @@ Card ki khaas baat ye hai ke is par milne wala qarz **mukammal tor par bila sood
 
 Is guide me aap ko Phase II (2026-2027) ki taaza maloomat milegi — kitna qarz milta hai, kaun apply kar sakta hai, 8070 par SMS se apply kaise karte hain aur card milne ke baad khareedari aur wapsi ka kya tareeqa hai. Aik baat pehle se wazeh kar dein: is scheme me apply karne ki **koi fee nahi** hai aur koi agent is kaam ke paise nahi le sakta — jo shakhs card dilane ke badle paise maange, wo dhoka de raha hai.
 
-![Punjab ke khet me khara kisan, haath me Kisan Card — bila sood zarai qarz ki scheme](/images/punjab-kisan-card-apply-online-2.jpg)
+![Punjab ke khet me khara kisan, haath me Kisan Card — bila sood zarai qarz ki scheme](/images/punjab-kisan-card-apply-online-2.webp)
 
 ## Kisan Card Se Kitna Qarz Milta Hai
 
@@ -98,7 +98,7 @@ Kisan Card ke liye apply ke do tareeqe hain — SMS aur online portal. Dono ka m
 
 **Step 6 — Card ki hifazat:** Card aur us ka PIN kisi ko na dein. Card gum ho jaye to foran Bank of Punjab ya helpline 0800-17000 par ittila dein taa ke card block kar diya jaye.
 
-![Mobile se 8070 par SMS bhej kar Kisan Card registration — khet me khara kisan](/images/punjab-kisan-card-apply-online-3.jpg)
+![Mobile se 8070 par SMS bhej kar Kisan Card registration — khet me khara kisan](/images/punjab-kisan-card-apply-online-3.webp)
 
 ## Apply Ke Baad Kya Hota Hai: Card Milna, Khareedari Aur Wapsi
 
@@ -126,6 +126,10 @@ Kul mila kar darkhwast se card milne tak **2 se 4 haftay** lag sakte hain — ye
 - **Registered dealer ke ilawa khareedari:** Card sirf manzoor-shuda dealers par chalta hai. Ghalat dukan par card istemaal karne ki koshish par transaction fail ho jayegi — pehle apne zila ke registered dealers ki fehrist dekh lein.
 - **Wapsi me der karna:** Waqt par raqam wapas na karne se agle season ka qarz ruk sakta hai aur bank ki jaanch me bhi asar parta hai. Wapsi ki tareekh yaad rakhein aur waqt par Bank of Punjab me jama karwayein.
 - **Ek se zyada dafa apply karna:** Aik CNIC par aik hi card banta hai. Baar baar SMS bhejne se darkhwast tez nahi hoti — aik dafa apply kar ke tasdeeqi SMS ka intezar karein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Agriculture Department, Government of Punjab** ka official source ye hai: [Punjab Kissan Card official page](https://agripunjab.gov.pk/kissan-card). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

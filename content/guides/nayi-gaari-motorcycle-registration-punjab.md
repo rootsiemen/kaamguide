@@ -36,7 +36,7 @@ Registration se pehle ye kagzaat tayyar rakhein — aik bhi kagaz ghaib ho to fi
 
 Agar gaari aap ke naam par nahi, ya invoice kisi aur ke naam par hai, to pehle ye masla hal karwayein — ghalat naam par registration nahi hoti. Aur agar aap purani gaari khareed rahe hain to registration nahi, **transfer** hota hai — us ka tareeqa [gaari transfer karne ki guide](/guides/gaari-transfer-karne-ka-tareeqa) me hai.
 
-![Nayi gaari ki registration ke kagzaat — Form F, CNIC aur sale invoice — Punjab Excise](/images/nayi-gaari-motorcycle-registration-punjab-2.jpg)
+![Nayi gaari ki registration ke kagzaat — Form F, CNIC aur sale invoice — Punjab Excise](/images/nayi-gaari-motorcycle-registration-punjab-2.webp)
 
 ## Fees — Registration Fee, Token Tax, Smart Card Aur Advance Tax
 
@@ -125,7 +125,7 @@ Dastak app ya dastak.punjab.gov.pk par account banayein, Services me **DLIMS/Exc
 
 Agar smart card aik mahine se zyada na aaye to apne Excise office se rabta karein ya Excise helpline **1035** par call karein — address sticker par ghalat pata is ki sab se aam wajah hota hai.
 
-![Nayi gaari ka number plate aur smart card — Punjab Excise registration](/images/nayi-gaari-motorcycle-registration-punjab-3.jpg)
+![Nayi gaari ka number plate aur smart card — Punjab Excise registration](/images/nayi-gaari-motorcycle-registration-punjab-3.webp)
 
 ## Aam Ghaltiyan Jo Log Karte Hain
 
@@ -137,6 +137,10 @@ Agar smart card aik mahine se zyada na aaye to apne Excise office se rabta karei
 - **Fake agent ko paise dena:** Registration ka kaam sirf dealer, Excise office ya Dastak se karwayein — bahar khare agents zyada paise le kar bhi kaam kharab kar dete hain.
 - **Smart card ka address ghalat likhna:** Address sticker par purana ya ghalat pata likhne se smart card wapas chala jata hai — naya pata likhne se pehle do dafa check karein.
 - **Token tax bhool jana:** Car ka token tax har saal ada karna hota hai — is ka online tareeqa [gaari token tax guide](/guides/gaari-token-tax-online-jama-karwana) me hai. Aur gaari chalane se pehle [driving license](/guides/driving-license-banane-ka-tareeqa) bhi lazmi hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Excise, Taxation and Narcotics Control Department, Government of Punjab** ka official source ye hai: [Excise Punjab vehicle registration](https://excise.punjab.gov.pk/vehicle_registration). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

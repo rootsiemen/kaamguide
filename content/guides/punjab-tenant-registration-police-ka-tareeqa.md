@@ -26,7 +26,7 @@ Registration mukammal hone par front desk officer aap ko **certificate** de deta
 
 Ek ahem nuqta ye hai ke registration ki zimmedari sirf malik par nahi hai. Qanoon malik, kirayedar aur property dealer teeno ka zikr karta hai, is liye agar malik susti kare to kirayedar khud bhi ja kar apni registration karwa sakta hai. Isi tarah agar deal kisi property dealer ke zariye hui hai to dealer bhi ye tafseel darj karwa sakta hai. Matlab ye ke "dusra kar de ga" keh kar kaam taalna theek nahi — jo bhi pehle farigh ho, wo karwa le.
 
-![Punjab me kirayedar ko ghar ki chabi dete hue makaan malik aur police registration ki illustration](/images/punjab-tenant-registration-police-ka-tareeqa-documents.jpg)
+![Punjab me kirayedar ko ghar ki chabi dete hue makaan malik aur police registration ki illustration](/images/punjab-tenant-registration-police-ka-tareeqa-documents.webp)
 
 ## Zaroori Kagzaat: Jaane Se Pehle Ye File Tayyar Rakhein
 
@@ -74,7 +74,7 @@ Poora process bohat seedha hai. In steps par amal karein:
 
 **Step 6: Certificate sambhal kar rakhein.** Certificate ki ek copy kirayedar ko dein aur asal ya copy rent agreement ke sath malik apne paas rakhe. Jab kirayedar badle ya agreement renew ho, to nayi registration karwana na bhoolein.
 
-![Police Khidmat Markaz ke front desk se tenant registration certificate milne ki illustration](/images/punjab-tenant-registration-police-ka-tareeqa-certificate.jpg)
+![Police Khidmat Markaz ke front desk se tenant registration certificate milne ki illustration](/images/punjab-tenant-registration-police-ka-tareeqa-certificate.webp)
 
 ## Online Ya Ghar Baithe Registration: Kya Raasta Hai
 
@@ -104,6 +104,10 @@ Haan, ye waqt us surat me hai jab aap ke kagzaat mukammal hon. Agar rent agreeme
 8. **Hostel ya portion ko is qanoon se bahir samajhna.** Official maloomat me ghar ke sath hostel ke kamre ka bhi wazeh zikr hai. Chhoti jagah ho ya bari, kiraye par di hai to registration karwayein.
 
 Agar aap ko is ke ilawa police se mutaliqa koi aur certificate chahiye — masalan bahir mulk jane ya nokri ke liye character certificate — to us ka tareeqa humari [police character certificate guide](/guides/police-character-certificate) me maujood hai. Aur agar kabhi online FIR darj karwani pare to [online FIR darj karne ki guide](/guides/online-fir-darj-karne-ka-tareeqa) bhi parh sakte hain.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Police — Police Khidmat Markaz** ka official source ye hai: [Police Khidmat Markaz services](https://pkm.punjab.gov.pk/public/home/services?id=a). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

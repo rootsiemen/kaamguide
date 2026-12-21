@@ -130,6 +130,10 @@ Certificate milna akhri qadam nahi — us ke baad har asset ki **asal transfer**
 
 Har jagah certificate ki **copies** darkar hoti hain, is liye milte hi chand attested copies bana lein aur original mehfooz rakhein. Har transfer ke baad us idare ki raseed ya updated record ki copy bhi isi file me rakhein. Koi idara certificate qabool karne se inkar kare to pehle us ki wajah tehriri me lein — NADRA ka jari karda certificate qanoni tor par adalat ke certificate ke barabar hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Succession official portal](https://succession.nadra.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya Succession Certificate ke liye adalat jana lazmi hai?**

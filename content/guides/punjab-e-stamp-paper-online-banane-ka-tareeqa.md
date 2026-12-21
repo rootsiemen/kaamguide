@@ -60,7 +60,7 @@ Rs 300 wala affidavit stamp sab se aam fixed-value e-stamp hai. Domicile ke liye
 
 E-stamp paper banane ka asal tareeqa ye hai:
 
-![Laptop par online challan form bharte hue shakhs, sath bank ki imarat aur payment receipt](/images/punjab-e-stamp-paper-online-banane-ka-tareeqa-2.jpg)
+![Laptop par online challan form bharte hue shakhs, sath bank ki imarat aur payment receipt](/images/punjab-e-stamp-paper-online-banane-ka-tareeqa-2.webp)
 
 1. **E-stamping portal kholein:** Punjab ka official e-stamping portal **es.punjab.gov.pk** hai. Is par "Generate Challan 32-A" ka option chunein.
 2. **Zila aur tehsil chunein:** Jis zila aur tehsil se aap ka kaam mutalliq hai, woh chunein.
@@ -87,7 +87,7 @@ Challan banne ke baad payment ka tareeqa ye hai:
 
 E-stamp paper ki sab se bari khasiyat is ki online tasdeeq hai. Koi bhi shakhs — bank, sub-registrar ya housing society — paper par likhi hui unique ID ya QR code se is ki asliat check kar sakta hai.
 
-![Magnifying glass se official stamp paper aur QR code ki tasdeeq karte hue, sath green checkmark](/images/punjab-e-stamp-paper-online-banane-ka-tareeqa-3.jpg)
+![Magnifying glass se official stamp paper aur QR code ki tasdeeq karte hue, sath green checkmark](/images/punjab-e-stamp-paper-online-banane-ka-tareeqa-3.webp)
 
 Tasdeeq ka tareeqa ye hai:
 
@@ -108,6 +108,10 @@ Agar verification me koi farq nazar aaye — maslan naam, value ya tareekh me gh
 - **Portal na khulne par agent ko paisay dena:** Portal ki kharabi aam baat hai. Is ka hal designated bank branch ya e-Khidmat Markaz hai, agent nahi.
 - **Paper ki tasdeeq kiye baghair soda karna:** Kisi bhi bare muahide se pehle stamp paper ki online tasdeeq lazmi karwayein.
 - **Challan ki receipt gum karna:** Payment ki receipt aur challan ki copy sambhal kar rakhein — registry ya kisi bhi dispute ki surat me yehi aap ka saboot hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Board of Revenue Punjab / Punjab Land Records Authority (PLRA)** ka official source ye hai: [Punjab e-Stamping official portal](https://es.punjab-zameen.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

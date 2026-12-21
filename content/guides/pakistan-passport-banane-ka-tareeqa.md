@@ -157,6 +157,10 @@ Fees aur rules ki sab se bharose-wali jagah hamesha official websites hain. Is g
 
 ![Passport office ke documents — apply karne se pehle tayyari](https://images.pexels.com/photos/1550334/pexels-photo-1550334.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Directorate General of Immigration and Passports, Government of Pakistan** ka official source ye hai: [Online MRP official portal](https://onlinemrp.dgip.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya me baghair CNIC ke passport banwa sakta hun?**

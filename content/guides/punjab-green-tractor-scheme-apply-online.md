@@ -63,7 +63,7 @@ Online form bharne se pehle ye cheezein tayyar rakhein taake form adhoora na reh
 - **Tractor ka faisla** — kaunsi company, kaunsa model aur kitne horsepower ka tractor lena hai, ye pehle se tay kar lein, kyun ke submit karne ke baad model badla nahi ja sakta.
 - **Email address (agar manga jaye)** — active email tayyar rakhein.
 
-![CNIC aur zameen ke fard ke sath darkhwast ki tayyari — Green Tractor Scheme](/images/punjab-green-tractor-scheme-apply-online-2.jpg)
+![CNIC aur zameen ke fard ke sath darkhwast ki tayyari — Green Tractor Scheme](/images/punjab-green-tractor-scheme-apply-online-2.webp)
 
 Aik ahem tayyari zameen se mutaliq hai: agar aap ki zameen ke record me koi ghalti hai — naam ki spelling, raqba kam likha ho ya hissa transfer na hua ho — to use **apply karne se pehle** durust karwa lein. Verification ke waqt PLRA record hi dekha jata hai, aur record ki ghalti ki wajah se achi darkhwast bhi reject ho sakti hai.
 
@@ -101,7 +101,7 @@ Phase 5 ki qurra andazi ki tareekh abhi elaan nahi hui. Jab elaan aaye ga to wo 
 
 **Phase 4 ka result** is waqt portal par **provisional** tor par live hai. Provisional ka matlab hai ke jeetne walon ki zameen ki dobara tasdeeq **Punjab Land Records Authority** se ki jati hai aur winners ki screening **Schedule-IV** (Anti-Terrorism Act 1997 ki Fourth Schedule — security ki buniyad par nazar rakhe jane walon ki list) ke khilaf bhi hoti hai. Tasdeeq ke baad hi hatmi (final) list banti hai.
 
-![Qurra andazi ka intezar karte kisan — Green Tractor Scheme balloting](/images/punjab-green-tractor-scheme-apply-online-3.jpg)
+![Qurra andazi ka intezar karte kisan — Green Tractor Scheme balloting](/images/punjab-green-tractor-scheme-apply-online-3.webp)
 
 Agar aap ka naam qurra andazi me nikal aaye to aap ko **allotment letter** apne zila ke **Deputy Director Agriculture (Extension)** ke daftar se lena hota hai. Letter milne ke baad tay shuda waqt ke andar apne hisse ki raqam aur fees jama karwani hoti hai — der karne par allotment khatam bhi ho sakti hai.
 
@@ -134,6 +134,10 @@ Green Tractor jaisi bari scheme me fraud aur ghaltiyan aam hain. In se bachein:
 **6. Kissan Card ki qist miss karna:** Kissan Card defaulter Phase 5 se bahar ho jata hai. Apni repayments waqt par clear rakhein, warna darkhwast khud ba khud reject ho jaye gi.
 
 **7. Fake websites:** Sirf **gts.punjab.gov.pk** aur Agriculture Department ki official website par bharosa karein. Milti-julti naam wali kisi aur site par form na bharein aur na fee jama karwayein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Agriculture Department, Government of Punjab** ka official source ye hai: [Green Tractor Scheme official portal](https://gts.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

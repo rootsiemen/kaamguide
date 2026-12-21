@@ -72,7 +72,7 @@ Form bharne se pehle ye cheezein tayyar rakh lein taake aap ka kaam adhoora na r
 
 **Email aur mobile number:** Woh email aur mobile number dein jo aap ke paas rehta ho aur band na ho. Merit list, verification aur laptop milne ki khabar isi par aaye gi. Kisi dosre ka number ya band email dena aap ka nuqsan hai.
 
-![Laptop par online form bharte hue aik student, mez par CNIC card aur taleemi kagzaat rakhe hain](/images/pm-youth-laptop-scheme-apply-online-2.jpg)
+![Laptop par online form bharte hue aik student, mez par CNIC card aur taleemi kagzaat rakhe hain](/images/pm-youth-laptop-scheme-apply-online-2.webp)
 
 ## Online Apply Ka Tareeqa: Step-by-Step
 
@@ -113,7 +113,7 @@ Poora tareeqa online hai aur aam taur par 20–30 minute me mukammal ho jata hai
 
 **Aakhri tareekh:** Is waqt ki hatmi aakhri tareekh hamari taraf se portal se verify nahi ho saki (portal 27 November 2026 ko load nahi hua). Kisi bhi website par likhi tareekh par bharosa karne se pehle **laptop.pmyp.gov.pk** par taaza haalat zaroor check kar lein — portal par jo tareekh likhi ho, wahi hatmi hai. Aam mashwara ye hai ke form aakhri din ka wait kiye baghair jald bhar dein, kyun ke aakhri dinon me portal par rash ki wajah se slow ho jata hai.
 
-![Laptops ka stack aur graduation cap, kamyabi ki khushi ka manzar](/images/pm-youth-laptop-scheme-apply-online-3.jpg)
+![Laptops ka stack aur graduation cap, kamyabi ki khushi ka manzar](/images/pm-youth-laptop-scheme-apply-online-3.webp)
 
 ## Aam Ghaltiyan Jo Log Karte Hain
 
@@ -130,6 +130,10 @@ Poora tareeqa online hai aur aam taur par 20–30 minute me mukammal ho jata hai
 **6. Tracking number na sambhalna:** Form submit kar ke tracking number bhool jana aam ghalti hai. Is number ke baghair aap apna status check nahi kar sakte — is ko foran save karein.
 
 **7. Ghalat ya purani maloomat dena:** Purani semester ya purani CGPA likhna, ya university ka naam ghalat likhna, tasdeeq me masla paida karta hai. Form bharne se pehle apni transcript aur university record se maloomat mila lein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Commission (HEC) / Prime Minister Youth Programme** ka official source ye hai: [HEC PM Youth Laptop Scheme page](https://www.hec.gov.pk/english/services/students/pmnls/Pages/default.aspx). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

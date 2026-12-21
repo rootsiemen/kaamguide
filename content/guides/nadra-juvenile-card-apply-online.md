@@ -55,7 +55,7 @@ Juvenile Card ke liye kagzaat ki list chhoti hai — NADRA sirf aik hi asal kaga
 
 **Biometrics umar ke hisab se:** NADRA Juvenile Card aur CRC ke liye umar ke hisab se alag biometric rules rakhta hai — chhote bachon ki sirf tasveer li jati hai, jab ke bare bachon ki ungliyon ke nishan aur dastakhat bhi liye jate hain. Centre par operator aap ko bata de ga ke aap ke bachay ki umar ke liye kya chahiye — aap ko pehle se kuch tayyar karne ki zaroorat nahi.
 
-![NADRA centre par walid apne bachay ke sath khara hai, bachay ka Juvenile Card ban raha hai, counter par tasveer aur fingerprint ka manzar hai](/images/nadra-juvenile-card-apply-online-2.jpg)
+![NADRA centre par walid apne bachay ke sath khara hai, bachay ka Juvenile Card ban raha hai, counter par tasveer aur fingerprint ka manzar hai](/images/nadra-juvenile-card-apply-online-2.webp)
 
 ## Fees Aur Waqt: Jo NADRA Kehta Hai
 
@@ -109,7 +109,7 @@ Agar aap app istemal nahi karna chahte to poora kaam centre par bhi ho sakta hai
 
 **Step 6: Card wasool karein.** Card tayyar hone par SMS aaye ga. Card aap ke diye hue pate par bhej diya jata hai ya usi centre se milta hai — receipt par likhi hidayat par amal karein.
 
-![Mobile phone par PakID app khuli hai, bachay ka Juvenile Card form aur birth certificate upload ka manzar hai](/images/nadra-juvenile-card-apply-online-3.jpg)
+![Mobile phone par PakID app khuli hai, bachay ka Juvenile Card form aur birth certificate upload ka manzar hai](/images/nadra-juvenile-card-apply-online-3.webp)
 
 ## Aam Ghaltiyan Jo Log Karte Hain
 
@@ -126,6 +126,10 @@ Agar aap app istemal nahi karna chahte to poora kaam centre par bhi ho sakta hai
 **6. Card ki expiry bhool jana:** Juvenile Card 10 saal aur phir 18 saal ki umar par expire hota hai. Agar aap ka bacha 10 saal ka hone wala hai to card renew karwayein, warna school ya safar ke kaam me card reject ho sakta hai. 18 saal poore hone par adult [CNIC](/guides/nadra-cnic-banane-ka-tareeqa) ke liye apply karein.
 
 **7. Kisi agent ko paisa dena:** Juvenile Card ke liye koi agent nahi chahiye. Jo shakhs "jaldi card" ya "bina bachay ke card" banane ke naam par paisa mange, woh dhoka de raha hai — bacha hazir hue baghair card nahi banta. Sirf official fee dein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Digital ID services](https://www.nadra.gov.pk/digitalId). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

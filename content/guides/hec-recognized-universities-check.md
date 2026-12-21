@@ -89,6 +89,10 @@ University ki recognition ke ilawa kuch professions me **programme ki alag accre
 
 Jo students bahir ja kar parhne ka plan bana rahe hain, un ke liye usool ye hai: jis mulk me parhna hai, wahan ki university **us mulk ke apne system me recognized/accredited** honi chahiye. Wapas aane par HEC usi surat me [equivalence certificate](/guides/hec-equivalence-certificate) deta hai jab foreign university apne mulk me recognized ho aur degree ki tasdeeq university khud HEC ko kare. Admission se pehle us mulk ki official accreditation body ki list se university check karna aap ki apni zimmedari hai — HEC bahir ki har university ki list pehle se publish nahi karta, equivalence application ke waqt case-to-case tasdeeq hoti hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Commission (HEC)** ka official source ye hai: [HEC recognized campuses list](https://www.hec.gov.pk/english/universities/Pages/DAIs/HEC-recognized-Campuses.aspx). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **University HEC recognized hai ya nahi, sab se tez check kya hai?**

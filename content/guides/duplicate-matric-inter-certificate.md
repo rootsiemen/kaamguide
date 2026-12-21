@@ -117,6 +117,10 @@ Agar muqarrar waqt guzar jaye aur sanad na mile to apni raseed ya diary number l
 
 ![Imtihan dete hue students — board exams ki sanad hi asal certificate ki buniyad hai](https://images.pexels.com/photos/31155018/pexels-photo-31155018.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Board of Intermediate and Secondary Education (BISE) Lahore** ka official source ye hai: [BISE Lahore e-services portal](https://eportal.biselahore.com). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha. Ye link BISE Lahore ki misaal hai; duplicate certificate sirf wahi board jari karta hai jis ne asal certificate jari kiya tha, is liye apnay board ka official portal istemal karein.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya duplicate sanad asal sanad jitni hi qabil-e-qabool hoti hai?**

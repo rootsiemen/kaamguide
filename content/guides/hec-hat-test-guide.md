@@ -148,6 +148,10 @@ Tayyari ke liye HEC ki taraf se sample material aur purane papers ETC portal aur
 
 ![University campus — HAT test graduate admissions ke liye hota hai](https://images.pexels.com/photos/39289023/pexels-photo-39289023.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Commission (HEC) Education Testing Council** ka official source ye hai: [HEC ETC official portal](https://etc.hec.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **HAT kis ke liye lazmi hai?**

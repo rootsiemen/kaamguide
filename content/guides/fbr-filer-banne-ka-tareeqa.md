@@ -101,6 +101,10 @@ Return submit karna adha kaam hai — us ke **saboot sambhalna** doosra adha:
 
 Kal ko FBR ka notice aye ya filer hone ka saboot manga jaye to yehi file kaam ayegi — ATL check ka tareeqa upar Step 3 me diya hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Federal Board of Revenue (FBR) IRIS** ka official source ye hai: [FBR IRIS official portal](https://iris.fbr.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya NTN registration ki koi fee hai?**

@@ -13,7 +13,7 @@ Card ki khaas baat ye hai ke is par milne wala qarz **mukammal tor par bila sood
 
 **Sab se ahem taaza khabar:** official portal [plc.punjab.gov.pk](https://plc.punjab.gov.pk) par aaj, **17 November 2026** ko check karne par likha hai ke **"Current Application Season is Closed"** — maujooda season ki darkhwastein band ho chuki hain. Is ka matlab ye nahi ke scheme khatam ho gayi — scheme phases me chalti hai aur agla season jald elan hoga. Is guide me aap ko poora tareeqa milega taa ke agla season khulte hi aap ki darkhwast pehle din tayyar ho: kitna qarz milta hai, kaun apply kar sakta hai, janwaron ki tagging kaise karwate hain aur 8070 par SMS se apply kaise karte hain.
 
-![Punjab ke khet me khara livestock farmer, haath me Livestock Card — bila sood qarz ki scheme](/images/cm-punjab-livestock-card-apply-online-2.jpg)
+![Punjab ke khet me khara livestock farmer, haath me Livestock Card — bila sood qarz ki scheme](/images/cm-punjab-livestock-card-apply-online-2.webp)
 
 ## Livestock Card Se Kitna Qarz Milta Hai
 
@@ -100,7 +100,7 @@ Jab agla season khulega to apply karne ke **chaar official tareeqe** honge. Kisi
 2. Apni eligibility aur registration ke bare me poochein.
 3. Helpline aap ko qareebi registration point ka pata bhi bata sakti hai.
 
-![Livestock Card ke liye mobile par SMS se registration — PLC likh kar 8070 par bhejein](/images/cm-punjab-livestock-card-apply-online-3.jpg)
+![Livestock Card ke liye mobile par SMS se registration — PLC likh kar 8070 par bhejein](/images/cm-punjab-livestock-card-apply-online-3.webp)
 
 Darkhwast jama karne ke baad **verification** hoti hai: veterinary officer aap ke janwaron ki malkiat aur tagging ki tasdeeq karta hai, aur Bank of Punjab aap ki credit history check karta hai. Verification mukammal hone par card jari hota hai aur aap ko SMS se ittila milti hai.
 
@@ -151,6 +151,10 @@ Ye ghaltiyan har saal hazaron darkhwastein reject karwati hain — in se bachein
 **6. Unofficial websites par form bharna:** Sirf **plc.punjab.gov.pk** official portal hai. Social media par chalne wale "registration" links aur fake websites se bachein — un par apna CNIC kabhi na dein.
 
 **7. Season band hone par bhi agent ke peeche bhagna:** Jab season band ho to koi agent aap ki darkhwast jama nahi karwa sakta. Agle season ka intezar karein aur tayyari mukammal rakhein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Livestock and Dairy Development Department, Government of Punjab** ka official source ye hai: [Punjab Livestock Card official portal](https://plc.punjab.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

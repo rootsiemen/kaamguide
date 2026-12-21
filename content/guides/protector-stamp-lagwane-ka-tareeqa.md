@@ -27,7 +27,7 @@ Agar aap ne nokri khud dhoondi hai — kisi rishtedar, dost ya internet ke zariy
 
 Agar nokri kisi **licensed Overseas Employment Promoter (OEP)** — yani sarkari licence wale agent — ne dilwayi hai, to registration usi agent ke zariye hoti hai. Is me agent ki **service charges** bhi shamil hote hain, is liye total **Rs 22,200** banta hai. Yaad rakhein: sirf wahi agent istemal karein jis ke paas BEOE ka valid licence ho. Baghair licence wale agent ko paise dena sab se bara fraud risk hai — licence number BEOE ki website par verify kiya ja sakta hai.
 
-![Protector stamp ke liye passport aur documents jama karwane ki illustration](https://igaf.me/images/protector-stamp-lagwane-ka-tareeqa-documents.jpg)
+![Protector stamp ke liye passport aur documents jama karwane ki illustration](/images/protector-stamp-lagwane-ka-tareeqa-documents.webp)
 
 ## Zaroori Kagzaat (Documents Checklist)
 
@@ -86,7 +86,7 @@ BEOE ke official process flow ke mutabiq protector lagne ke **chaar steps** hain
 
 Passport par stamp lagne ke baad ghar aa kar sticker par apna naam, passport number aur registration number lazmi check karein — koi ghalti ho to foran office se durust karwayein, airport par masla ban sakta hai.
 
-![Bahir mulk nokri ke liye rawangi se pehle briefing aur passport wapsi ki illustration](https://igaf.me/images/protector-stamp-lagwane-ka-tareeqa-briefing.jpg)
+![Bahir mulk nokri ke liye rawangi se pehle briefing aur passport wapsi ki illustration](/images/protector-stamp-lagwane-ka-tareeqa-briefing.webp)
 
 ## Online Tareeqa Aur Office Kahan Milega
 
@@ -112,6 +112,10 @@ Is liye mashwara ye hai: visa aate hi protector ke liye apply kar dein aur **tic
 - **Ticket pehle, protector baad me:** Hamesha protector pehle lagwayein, phir ticket confirm karein.
 - **Stamp check na karna:** Sticker par naam/passport number ki ghalti airport par rukawat ban sakti hai — office se nikalne se pehle check karein.
 - **Nayi nokri par purana protector:** Protector ek nokri/visa ke liye hota hai; nayi nokri aur naye work visa par dobara registration karwana hota hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Bureau of Emigration and Overseas Employment, Government of Pakistan** ka official source ye hai: [BEOE emigrants protection guide](https://beoe.gov.pk/how-to-get-emigrants-protection). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

@@ -57,7 +57,7 @@ PSER registration ke waqt ye cheezein tayyar rakhein to form bharna asaan ho jay
 
 Koi bhi kagaz jama nahi karwana hota — PSER survey me maloomat darj hoti hain, aur baad me agar kisi cheez ki tasdeeq darkar ho to mutaliqa idara khud rabta karta hai. Kisi bhi shakhs ko apne CNIC ki copy ya paisay dene se pehle yaqeen kar lein ke wo asal sarkari numainda hai.
 
-![PSER survey team ghar par survey kar rahi hai — Punjab Rashan Card](/images/punjab-rashan-card-apply-online-2.jpg)
+![PSER survey team ghar par survey kar rahi hai — Punjab Rashan Card](/images/punjab-rashan-card-apply-online-2.webp)
 
 ## PSER Survey Aur Registration Ka Tareeqa
 
@@ -93,7 +93,7 @@ Jab aap select ho jayein aur card mil jaye to is ka istemal aise karein:
 4. **Mahana raqam waqt par istemal karein:** Mahana Rs 3,000 usi mahine me istemal kar lena behtar hai — bacha hua balance agle mahine transfer hone ki koi tasdeeq-shuda guarantee nahi hai, is liye mahine ke aakhir se pehle grocery le lena aqalmandi hai.
 5. **Card sambhal kar rakhein:** Card gum ho jaye ya kharab ho jaye to foran PSER portal ya e-Khidmat Markaz se rabta karein — naya card jaari karwane ka tareeqa wahi se maloom hoga.
 
-![Rashan Card se karyana store par grocery lena](/images/punjab-rashan-card-apply-online-3.jpg)
+![Rashan Card se karyana store par grocery lena](/images/punjab-rashan-card-apply-online-3.webp)
 
 ## Status Check Kaise Karein
 
@@ -113,6 +113,10 @@ Apni registration ya selection ki status maloom karne ke liye sab se mehfooz tar
 - **PSER survey ko nazar-andaz karna:** Bohat se log seedha "Rashan Card form" dhoondte rehte hain jab ke asal kaam PSER survey hai. Jab tak aap ka gharana PSER me darj nahi, card ka sawal hi paida nahi hota.
 - **Aik se zyada applications dena:** Aik family se aik se zyada apply karne se selection tez nahi hoti — is se record me garbar hoti hai aur verification atak sakti hai.
 - **BISP aur Rashan Card dono ki umeed rakhna:** Jo family BISP se faida utha rahi hai, wo Rashan Card ke liye eligible nahi hai. Dono me se aik ka intekhab karna hota hai. BISP ke taleemi wazaif ke bare me jan'ne ke liye hamari [Benazir Taleemi Wazaif guide](/guides/benazir-taleemi-wazaif-registration-check) dekhein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Employees Social Security Institution (PESSI)** ka official source ye hai: [PESSI official website](https://pessi.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

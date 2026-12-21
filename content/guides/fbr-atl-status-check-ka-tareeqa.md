@@ -37,7 +37,7 @@ Company ya AOP ka status check karne ke liye yehi tareeqa hai, bas CNIC ki jagah
 
 SMS wale tareeqe ki ek hadd ye hai ke jawab mukhtasar hota hai — sirf status aur tax year. Tafseel dekhni ho, masalan aap ka poora naam aur registration ki tafseel, to agla online tareeqa behtar hai.
 
-![Mobile se SMS ke zariye FBR ATL status check karne ki illustration](/images/fbr-atl-status-check-sms.jpg)
+![Mobile se SMS ke zariye FBR ATL status check karne ki illustration](/images/fbr-atl-status-check-sms.webp)
 
 ## Tareeqa 2: IRIS Portal Par Online Check (Baghair Login)
 
@@ -54,7 +54,7 @@ Natija foran screen par aa jaye ga: aap ka naam, registration number, status (ac
 
 FBR ki e-portal **e.fbr.gov.pk** par bhi Online Verification ke zariye yehi ATL lookup mojood hai. Dono portals FBR ke official hain — jo aap ko aasan lage, wohi istemal karen.
 
-![Laptop par FBR IRIS portal se online ATL verification ki illustration](/images/fbr-atl-status-check-online.jpg)
+![Laptop par FBR IRIS portal se online ATL verification ki illustration](/images/fbr-atl-status-check-online.webp)
 
 ## Tareeqa 3: Tax Asaan App Se Check
 
@@ -98,6 +98,10 @@ Ye bhi zehen me rakhen ke income tax wali ATL aur sales tax wali ATL **do alag f
 - **Status check ko filer banna samajhna:** Status check sirf maloomat hai — filer banne ke liye return file karna lazmi hai. Agar aap inactive hain to sirf check karne se kuch nahi badle ga.
 
 Is ke ilawa, apne CNIC ki hifazat ke liye [CNIC status tracking ka tareeqa](/guides/cnic-status-tracking-ka-tareeqa) bhi kaam aa sakta hai, aur agar aap gaari ke maamle me filer faide dekhna chahte hain to [gaari token tax online jama karwana](/guides/gaari-token-tax-online-jama-karwana) aur [gaari transfer karne ka tareeqa](/guides/gaari-transfer-karne-ka-tareeqa) guides parh lein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Federal Board of Revenue (FBR) IRIS** ka official source ye hai: [FBR IRIS official portal](https://iris.fbr.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

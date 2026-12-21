@@ -54,7 +54,7 @@ Claim form jama karwane se pehle tamam kagzaat ki aik file bana lein. EOBI ke cl
 - **12 mahine ki salary statement** — rozgar khatam hone se pehle ke aakhri 12 mahine ki (1983 se pehle ki service ke liye aakhri 6 mahine ki)
 - **No-claim certificate** — employer ki taraf se ke aap ke liye pehle koi pension, grant, survivor ya invalidity claim jama nahi hua
 
-![Pension claim ke kagzaat: CNIC card, claim form aur pen aik desk par rakhe hue](/images/eobi-pension-claim-karne-ka-tareeqa-2.jpg)
+![Pension claim ke kagzaat: CNIC card, claim form aur pen aik desk par rakhe hue](/images/eobi-pension-claim-karne-ka-tareeqa-2.webp)
 
 **Survivor pension (bewa/bewah) ke liye izafi kagzaat:** Mulazim ka [death certificate](/guides/death-certificate-banane-ka-tareeqa), Nikah Nama, NADRA ka [Family Registration Certificate (FRC)](/guides/nadra-frc-banane-ka-tareeqa), aur 18 saal se kam umar ke bachon ke B-Form. Survivor pension ka form alag hota hai — regional office se "Survivor Pension Form" lein, aam old-age form se kaam nahi chalega.
 
@@ -71,7 +71,7 @@ Claim form jama karwane se pehle tamam kagzaat ki aik file bana lein. EOBI ke cl
 
 Kam az kam pension Rs 11,500 mahana hai — ye raqam wafaqi cabinet ne 1 January 2025 se barha kar Rs 10,000 se Rs 11,500 ki thi, aur usi ke sath formula ke tehet banti hui pensionon me 15% izafa bhi kiya gaya tha. Aap ki asal pension is se zyada bhi ho sakti hai, kyun ke woh aap ki tankhwah aur kul service ke saalon se EOBI ke formula ke mutabiq banti hai. Is liye do mulazmeen ki pension aik jaisi nahi hoti — jis ki tankhwah aur service zyada, us ki pension zyada.
 
-![Mahana pension bank account me jama hone ki alamat: calendar aur bank card](/images/eobi-pension-claim-karne-ka-tareeqa-3.jpg)
+![Mahana pension bank account me jama hone ki alamat: calendar aur bank card](/images/eobi-pension-claim-karne-ka-tareeqa-3.webp)
 
 Aik baat zehen me rakhein: August 2026 me EOBI ne bataya tha ke aane wale izafe ka faisla fund ki maliyati halat aur actuarial review par munhasir hai, jo qanoon ke tehet lazmi hai. Is liye Rs 11,500 se upar ki koi nayi raqam tab tak hatmi na samjhein jab tak EOBI ki website ya helpline se us ki tasdeeq na ho jaye. Pension har mahine aap ke bank account me aati hai — is liye form me wohi bank account likhein jo aap ke naam par active ho.
 
@@ -113,6 +113,10 @@ Agar online status samajh na aaye ya website na khule to EOBI ki muft helpline *
 - **Ghair-sarkari websites par CNIC dalna:** Sirf eobi.gov.pk istemal karein. "EOBI pension check" ke naam par bani hui kai websites sirf aap ka data chori karti hain.
 
 **Ye guides bhi dekhein:** [NADRA CNIC Banane Ka Tareeqa](/guides/nadra-cnic-banane-ka-tareeqa) — valid CNIC pension verification ke liye lazmi hai · [NADRA FRC Banane Ka Tareeqa](/guides/nadra-frc-banane-ka-tareeqa) — survivor pension ke liye family record chahiye hota hai · [Death Certificate Banane Ka Tareeqa](/guides/death-certificate-banane-ka-tareeqa) — bewa ki survivor pension ke liye · [BISP 8171 Registration Check](/guides/bisp-8171-registration-check) — aik aur hukoomati imdadi program, ehliyaat check karne ke liye
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Employees Old-Age Benefits Institution (EOBI)** ka official source ye hai: [EOBI official website](https://www.eobi.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

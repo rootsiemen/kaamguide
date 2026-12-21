@@ -105,6 +105,10 @@ Is masle se bachne ke liye:
 
 Apne CNIC par kul kitni SIMs chal rahi hain, ye jan'ne ke liye [apne naam par kitni SIMs check karne ki guide](/guides/apne-naam-par-kitni-sim-hain-check-karne-ka-tareeqa) bhi parh lein.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Pakistan Telecommunication Authority (PTA) DIRBS** ka official source ye hai: [PTA DIRBS official portal](https://dirbs.pta.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **PTA helpline kya hai?**

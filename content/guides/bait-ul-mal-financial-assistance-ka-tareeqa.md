@@ -51,7 +51,7 @@ Aik ahem baat: Bait-ul-Mal ki madad **sifarish se nahi, jaanch se** milti hai. Z
 
 Darkhwast jama karane se pehle ye kagzaat tayyar rakhna darkhwast ko hafton ki takheer se bacha sakta hai:
 
-![Bait-ul-Mal ki darkhwast ke zaroori kagzaat: CNIC card, bhara hua form, doctor ki medical report aur taleemi sanad aik desk par rakhe hue](/images/bait-ul-mal-financial-assistance-ka-tareeqa-2.jpg)
+![Bait-ul-Mal ki darkhwast ke zaroori kagzaat: CNIC card, bhara hua form, doctor ki medical report aur taleemi sanad aik desk par rakhe hue](/images/bait-ul-mal-financial-assistance-ka-tareeqa-2.webp)
 
 - **Darkhwast guzar ka CNIC** — asal aur photocopy. Talib-e-ilm ya mareez 18 saal se kam ho to us ka **B-Form** bhi chahiye hoga.
 - **Darkhwast form** — apni madad ki qisam ke mutabiq form. Form **pbm.gov.pk/Forms.html** se muft download hota hai ya daftar se mil jata hai. Kul 13 form hain — taleem, ilaj, Special Friends, thalassemia, cancer, dil, samaat waghera ke liye alag alag.
@@ -67,7 +67,7 @@ Tamam kagzaat ki **photocopies** tayyar rakhein aur asal kagzaat sirf dikhane ke
 
 Bait-ul-Mal se madad lene ka tareeqa bilkul kagzi hai — is me koi online portal ya mobile app shamil nahi. Steps ye hain:
 
-![Bait-ul-Mal ke daftar me darkhwast jama karane ka tareeqa: aik khatoon counter par form de rahi hain aur clerk muskurate hue wasool kar raha hai](/images/bait-ul-mal-financial-assistance-ka-tareeqa-3.jpg)
+![Bait-ul-Mal ke daftar me darkhwast jama karane ka tareeqa: aik khatoon counter par form de rahi hain aur clerk muskurate hue wasool kar raha hai](/images/bait-ul-mal-financial-assistance-ka-tareeqa-3.webp)
 
 **Step 1 — Apni madad ki qisam tay karein.** Pehle faisla karein ke aap ko kis cheez ki madad chahiye: taleemi fees, ilaj, aam mali madad ya mazoor afrad ke aalat. Har qisam ka form alag hai, is liye ghalat form bharne se waqt zaya hoga.
 
@@ -123,6 +123,10 @@ Yaad rakhein: koi bhi shakhs ya agent aap ko "itne din me madad dila doon ga" ka
 - **Punjab Bait-ul-Maal se ulajhna** — Punjab ka Bait-ul-Maal (bm.punjab.gov.pk) aik **alag subai programme** hai jis ke apne rules hain. Wifaqi Pakistan Bait-ul-Mal ke liye pbm.gov.pk aur us ke zila dafatir hi sahi rasta hain.
 
 Agar aap ke ghar me school janay wala bacha bhi hai to [Benazir Taleemi Wazaif](/guides/benazir-taleemi-wazaif-registration-check) bhi check karein — woh BISP ki taraf se bachon ke taleemi wazife ki scheme hai aur is se Bait-ul-Mal ki madad alag se mil sakti hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Pakistan Bait-ul-Mal** ka official source ye hai: [Pakistan Bait-ul-Mal official forms](https://www.pbm.gov.pk/Forms.html). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

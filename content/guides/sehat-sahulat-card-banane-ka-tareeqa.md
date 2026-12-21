@@ -122,6 +122,10 @@ Samajh lein aik khadan ko achanak ilaj ki zaroorat parti hai — ghar ke buzurg 
 
 Ye hi tartib maternity, surgery ya emergency — har indoor ilaj me kaam aati hai. Aur jo khadan sehat ke saath maashi sahulat ke dosre programs bhi check karna chahe, woh [BISP 8171 registration guide](/guides/bisp-8171-registration-check) bhi dekh sakta hai — aksar mustahiq khadan dono programs ke liye ehliyaat rakhte hain.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Health Initiative Management Company (PHIMC)** ka official source ye hai: [PHIMC official website](https://phimc.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Sehat Card ke liye apply kaise karun? Koi form hai?**

@@ -27,7 +27,7 @@ Agar aap ke paas licence card maujood hai aur aap us ki tasdeeq karna chahte hai
 
 Ek aur ahem baat: DLIMS website par wazeh likha hai ke tamam DLIMS services **Dastak** ke zariye powered hain, jo Punjab hukumat ki one-window service hai. Naye licence ke liye online apply karne ka raasta Dastak app ki taraf diya gaya hai, lekin verification, tracking aur e-License ke tools ab bhi DLIMS website par hi maujood aur istemal ke qabil hain. Yani check karne ke liye app download karna lazmi nahi hai.
 
-![Punjab driving licence ki online verification laptop par check karte hue shakhs ki illustration](https://igaf.me/images/punjab-driving-licence-verification-online-check-2.jpg)
+![Punjab driving licence ki online verification laptop par check karte hue shakhs ki illustration](/images/punjab-driving-licence-verification-online-check-2.webp)
 
 ## Zaroori Maloomat: Check Se Pehle Ye Tayyar Rakhein
 
@@ -69,7 +69,7 @@ Verification ke ilawa DLIMS website ke ye do tools bhi har licence holder ke kaa
 
 **e-License — digital copy generate karna:** Agar aap apne licence ki digital copy banana chahte hain to **dlims.punjab.gov.pk/elicense** par jayein. Wahan licence ki qisam chunein (Regular, International ya Juvenile Permit), CNIC ya passport number likhein, apni tareekh-e-paidaish saal-mahina-din ki format me dalen, hisaab wala sawal hal karein aur "Generate e-License" button dabayein. Digital copy ko mobile me mehfooz kar lein taake asal card ghar par reh jane ki surat me bhi aap ke paas licence ki copy maujood ho.
 
-![Mobile phone par digital driving licence ki copy dikhati illustration](https://igaf.me/images/punjab-driving-licence-verification-online-check-3.jpg)
+![Mobile phone par digital driving licence ki copy dikhati illustration](/images/punjab-driving-licence-verification-online-check-3.webp)
 
 Naya licence banane ka pura tareeqa janne ke liye hamari [driving licence banane ki guide](https://igaf.me/guides/driving-license-banane-ka-tareeqa) parhein, aur agar aap abhi seekhne ke marhale me hain to [Punjab learner driving permit online guide](https://igaf.me/guides/punjab-learner-driving-permit-online-ka-tareeqa) aap ke kaam aye gi. Bahir mulk gaari chalane ka irada hai to [international driving permit guide](https://igaf.me/guides/international-driving-permit-pakistan) bhi dekh lein.
 
@@ -95,6 +95,10 @@ Har roz bohat se log ye chhoti chhoti ghaltiyan karke samajhte hain ke un ka lic
 - **Hisaab wale sawal ka ghalat jawab:** Jaldi me jama ka jawab ghalat likh dene se form aage nahi barhta. Ek lamha ruk kar hisaab check kar lein.
 - **Ghair sarkari websites par CNIC dalna:** Search me aane wali har website sarkari nahi hoti. CNIC number sirf **dlims.punjab.gov.pk** par hi dalen, kyun ke yehi official website hai.
 - **Kisi aur soobay ka licence Punjab me dhundna:** Sindh, Khyber Pakhtunkhwa, Balochistan ya Islamabad ka licence DLIMS Punjab me nahi mile ga. Har soobay ka apna system hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Punjab Traffic Police / PITB DLIMS** ka official source ye hai: [DLIMS Punjab licence verification](https://dlims.punjab.gov.pk/verify). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

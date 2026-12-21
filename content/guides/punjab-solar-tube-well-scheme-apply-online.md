@@ -65,7 +65,7 @@ Agle marhale ki window khulne se pehle ye kagzaat tayyar rakhein taake aakhri wa
 
 Kagzaat ki **saaf scan ya photo** tayyar rakhein — dhundli ya kati hui copy upload karne se darkhwast atak sakti hai.
 
-![CNIC aur zameen ke fard ke sath darkhwast ki tayyari — Solar Tube Well Scheme](/images/punjab-solar-tube-well-scheme-apply-online-2.jpg)
+![CNIC aur zameen ke fard ke sath darkhwast ki tayyari — Solar Tube Well Scheme](/images/punjab-solar-tube-well-scheme-apply-online-2.webp)
 
 ## Online Apply Karne Ka Step-by-Step Tareeqa
 
@@ -97,7 +97,7 @@ Phase 1 ka safar ab kis marhale par hai, ye samajhna zaroori hai taake aap ko pa
 
 **Aap ne Phase 1 me apply kiya tha?** Agar haan, to apna result helpline ya daftar se zaroor check karwa lein — ho sakta hai aap muntakhib hue hon aur aap ko khabar na mili ho. Agar aap eligible the lekin muntakhib nahi hue, to aap ki tayyari agle marhale ke liye kaam aaye gi.
 
-![Solar panels se chalne wala tube well faslon ko pani de raha hai](/images/punjab-solar-tube-well-scheme-apply-online-3.jpg)
+![Solar panels se chalne wala tube well faslon ko pani de raha hai](/images/punjab-solar-tube-well-scheme-apply-online-3.webp)
 
 ## Agle Marhale Ki Tayyari: Abhi Kya Karein
 
@@ -132,6 +132,10 @@ Is scheme ke naam par fraud aur ghalat maloomat bohat phaili hui hai. In se bach
 **6. CNIC aur kagzaat kisi ajnabi ko dena:** Portal ya department kabhi SMS ya WhatsApp par aap se CNIC ki copy ya bank ki tafseel nahi mangta. Aisi koi call ya message aaye to kabhi apne kagzaat na bhejein.
 
 **7. Green Tractor se confusion:** [Green Tractor Scheme](/guides/punjab-green-tractor-scheme-apply-online) tractor ke liye hai, tube well ke liye nahi — dono ki subsidy, portal aur shartein alag hain. Aik scheme ki shartein doosri par lagu na karein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Agriculture Department, Government of Punjab** ka official source ye hai: [CM Solarization of Agriculture Tubewells portal](https://cmstp.punjab.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

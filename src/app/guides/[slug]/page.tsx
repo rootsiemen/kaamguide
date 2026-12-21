@@ -66,7 +66,7 @@ export default async function GuidePage({
     inLanguage: "ur-PK",
     author: {
       "@type": "Person",
-      name: "Muhamad Raza Haider",
+      name: "Muhammad Raza Haider",
       url: `${SITE_URL}/about`,
     },
     publisher: {
@@ -142,14 +142,15 @@ export default async function GuidePage({
             month: "long",
             year: "numeric",
           })}{" "}
-          · {guide.readingMinutes} min padhai · Tehreer o tehqeeq: KaamGuide Team · Editor: Muhamad Raza Haider
+          · {guide.readingMinutes} min padhai · Tehreer o tehqeeq: KaamGuide Team · Editor: Muhammad Raza Haider
         </p>
         <img
-          src={`/images/${guide.slug}.jpg`}
+          src={`/images/${guide.slug}.webp`}
           alt={`${guide.title} — KaamGuide ki mukammal guide: fees, zaroori kagzaat aur step-by-step process`}
           className="mt-6 w-full rounded-2xl border border-zinc-200"
-          width={1200}
-          height={675}
+          width={960}
+          height={540}
+          fetchPriority="high"
         />
         {guide.headings.length >= 3 && (
           <nav className="mt-8 rounded-2xl border border-zinc-200 bg-zinc-50 p-5">

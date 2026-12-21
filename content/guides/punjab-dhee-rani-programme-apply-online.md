@@ -13,7 +13,7 @@ Programme ke tehet shadi **sarkari ijtimai taqreeb** me hoti hai — matlab aik 
 
 **Sab se ahem taaza khabar:** Social Welfare Department ke mutabiq ijtimai shadiyon ki taqreebat **12 November 2026** se dobara shuru ho gayi hain aur mali saal **2026-27** me mazeed **5,000 mustahiq joron** ki shadiyan karwane ka hadaf hai. Is ka matlab ye hai ke registrations is waqt **khuli hui** hain — official portal [cmp.punjab.gov.pk](https://cmp.punjab.gov.pk) par Register ka button maujood hai aur form bhara ja sakta hai. Agar aap ki beti, behn ya koi qareebi mustahiq dulhan is programme ki shartein poori karti hai to ye apply karne ka behtareen waqt hai, kyun ke taqreebat ka schedule pehle se tay hai aur har taqreeb me mehdood jode shamil kiye jate hain.
 
-![Ijtimai shadi ki taqreeb me dulhanein — Punjab Dhee Rani Programme](/images/punjab-dhee-rani-programme-apply-online-2.jpg)
+![Ijtimai shadi ki taqreeb me dulhanein — Punjab Dhee Rani Programme](/images/punjab-dhee-rani-programme-apply-online-2.webp)
 
 ## Dulhan Ko Kya Kuch Milta Hai
 
@@ -103,7 +103,7 @@ Aap ki darkhwast ki **scrutiny aur verification** hoti hai — NADRA record chec
 - Apne zila ke **District Deputy (DD) office** ya Social Welfare Department ke help desk par ja kar bhi darkhwast ke bare me madad li ja sakti hai.
 - Kuch zilon me call center ke zariye bhi registration me madad milti hai — tafseel helpline 1312 par maloom karein.
 
-![Online form bharna — CNIC aur kagzaat tayyar rakh kar portal par apply karein](/images/punjab-dhee-rani-programme-apply-online-3.jpg)
+![Online form bharna — CNIC aur kagzaat tayyar rakh kar portal par apply karein](/images/punjab-dhee-rani-programme-apply-online-3.webp)
 
 ## Time Kitna Lagta Hai Aur Status Kaise Check Karein
 
@@ -138,6 +138,10 @@ Ye ghaltiyan har saal hazaron darkhwastein reject karwati hain — in se bachein
 **6. Dhundli ya ghalat kagzaat upload karna:** Upload ki hui tasveer saaf aur mukammal honi chahiye. Aadhi, kati hui ya dhundli copy verification me reject ho jati hai — dobara upload karne ka mauqa shayad na mile.
 
 **7. Umar ya tabqe ki ghalat maloomat:** Umar CNIC se match karni chahiye aur mustahiq tabqe ka dawa saboot ke baghair na karein. Ghalat dawa pakre jane par darkhwast hamesha ke liye reject ho sakti hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Social Welfare and Bait-ul-Maal Department, Government of Punjab** ka official source ye hai: [CM Punjab Dhee Rani Programme portal](https://cmp.punjab.gov.pk/). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

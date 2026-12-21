@@ -23,7 +23,7 @@ Divorce certificate tak pohanchne ke do mukhtalif raste hain, aur ye farq samajh
 
 Dono suraton me aakhri manzil aik hi hai: Union Council ka computerized Divorce Certificate. Farq sirf shuruaat ka hai — talaq me notice se kaam shuru hota hai, khula me adalat ke faislay se.
 
-![Union Council ke daftar me clerk aik shehri ko mohar laga hua certificate de raha hai](/images/divorce-certificate-banane-ka-tareeqa-3.jpg)
+![Union Council ke daftar me clerk aik shehri ko mohar laga hua certificate de raha hai](/images/divorce-certificate-banane-ka-tareeqa-3.webp)
 
 ## Zaroori Kagzaat: File Banane Se Pehle Ye Sab Jama Kar Lein
 
@@ -92,7 +92,7 @@ Pak-ID se apply karne ke steps:
 
 Ye sahulat is waqt **Punjab ke tamam azla**, Sindh ke muntakhab azla (Karachi East, Karachi Central, Naushahro Feroze, Mirpurkhas, Shaheed Benazirabad, Larkana, Jamshoro, Tando Allahyar aur Tando Muhammad Khan) aur Balochistan me **Quetta** zila me mojood hai. NADRA ke mutabiq isay jald poore mulk me phailaya ja raha hai — agar aap ka zila abhi list me nahi to Union Council ka brah-e-raast rasta apnayen.
 
-![Pak-ID app se ghar baithe certificate ke liye apply karte hue aik shakhs](/images/divorce-certificate-banane-ka-tareeqa-2.jpg)
+![Pak-ID app se ghar baithe certificate ke liye apply karte hue aik shakhs](/images/divorce-certificate-banane-ka-tareeqa-2.webp)
 
 ## Time Kitna Lagta Hai
 
@@ -109,6 +109,10 @@ Doosra hissa Pak-ID ka computerized certificate hai: aik dafa manual certificate
 - **Pak-ID par baghair manual certificate apply karna:** App ki sahulat sirf un ke liye hai jin ke paas pehle se manual certificate hai — is ke baghair application aage nahi barhegi.
 - **Ghalat Union Council jana:** Darkhwast usi Union Council me dein jahan nikah darj tha ya jahan divorce ki karwai hui hai. Ghalat UC me file dene se waqt zaya hota hai.
 - **Fake agents aur websites se bachna:** Divorce certificate ke naam par online "fori certificate" bechne wali websites aur agents se door rahein. Asli rasta sirf Union Council aur NADRA ki Pak-ID app hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Local Government and Community Development Department, Punjab / Union Council** ka official source ye hai: [LGCD Punjab official FAQ](https://lgcd.punjab.gov.pk/FAQ). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

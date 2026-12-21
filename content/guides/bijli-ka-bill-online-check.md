@@ -133,6 +133,10 @@ Bijli ka bill hamesha **malik-e-makan ke naam** par ata hai, lekin check aur ada
 
 Ghar me connection hi mojood na ho to pehle [bijli ka naya connection lagwana](/guides/bijli-naya-connection-meter-lagwana) hoga. Aur yaad rahe, isi tareeqe se [gas ka bill bhi online check](/guides/gas-ka-bill-online-check) ho jata hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Power Information Technology Company (PITC)** ka official source ye hai: [PITC duplicate bill portal](https://bill.pitc.com.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya online bill check karna muft hai?**

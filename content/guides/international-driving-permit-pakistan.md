@@ -123,6 +123,10 @@ Permit ya to aap ko counter se mil jayega, ya courier ke zariye aap ke CNIC par 
 
 ![Driving license ki checking — IDP ke liye Pakistani license lazmi hai](https://images.pexels.com/photos/28336659/pexels-photo-28336659.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **ICT Administration, Islamabad** ka official source ye hai: [ICT Administration International Driving Permit](https://ictadministration.gov.pk/international-driving-permit). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha. Ye link Islamabad ki official misaal hai; International Driving Permit wahi licensing authority jari karti hai jis ne aap ka asal driving license jari kiya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya Pakistan ka IDP har mulk me chal sakta hai?**

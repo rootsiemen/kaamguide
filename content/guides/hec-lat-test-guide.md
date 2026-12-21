@@ -112,6 +112,10 @@ HEC/ETC ke published content weightages ke mutabiq LAT do hison me hota hai:
 5. **Deadline ka intezar karna:** Closing date ke aakhri ghanton me portal par rush hota hai — kam az kam 2-3 din pehle registration mukammal kar lein.
 6. **LAT ke baghair college me fee bhar dena:** Jo college "LAT baad me de dena" kahe, pehle us ki [HEC recognition check](/guides/hec-recognized-universities-check) karein — LAT pass kiye baghair diya gaya admission ghair-qanooni hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Commission (HEC) Education Testing Council** ka official source ye hai: [HEC ETC official portal](https://etc.hec.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **LAT ki fee kitni hai aur kaise pay hoti hai?**

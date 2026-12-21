@@ -116,6 +116,10 @@ Kabhi verification Pakistan ke employer ke liye nahi, **bahir ke idaray** ke liy
 
 Seedha usool ye hai: **Pakistan ke andar** QR/portal verification kafi hai; **bahir ke idaray** ke liye usi ki manga hua sealed ya seedha rasta ikhtiyar karein. Dono ka bunyadi record aik hi hai — HEC ka attestation system — sirf pohchane ka tareeqa mukhtalif hai.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Commission (HEC)** ka official source ye hai: [HEC e-Services portal](https://eservices.hec.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **HEC degree verification online kaise hoti hai?**

@@ -27,7 +27,7 @@ Is ke ilawa Islamabad Police ki website par **Driving License Verification** ki 
 
 Yahan ek confusion bhi door kar dein. Islamabad Police ki website ke contact page par kuch Police Khidmat Markaz ke saath abhi bhi purani services ki list nazar aa sakti hai. Lekin taaza official elaan wazeh hai: learner, renewal aur duplicate ab online hain aur daftar par available nahi. Taaza elaan ko hi final samjhein, purani list par bharosa karke daftar ka chakkar na lagayein. Agar phir bhi shak ho to nikalne se pehle ITP helpline **1915** par call karke confirm kar lein — ek call aap ka pura din bacha sakti hai.
 
-![Islamabad me ghar baithe laptop par driving license renewal apply karte hue shakhs ki illustration](https://igaf.me/images/islamabad-driving-license-renewal-online-ka-tareeqa-2.jpg)
+![Islamabad me ghar baithe laptop par driving license renewal apply karte hue shakhs ki illustration](/images/islamabad-driving-license-renewal-online-ka-tareeqa-2.webp)
 
 ## Apply Karne Se Pehle Kya Tayyar Rakhein?
 
@@ -68,7 +68,7 @@ Delivery me kitne din lagein ge, is ki koi muddat official elaan me nahi di gayi
 
 Ek aur aham baat: jab tak naya card na aa jaye, purana license aur application ka saboot apne paas rakhein. Agar raste me checking ho to aap ke paas ye batane ko kuch hoga ke renewal apply ho chuka hai.
 
-![Courier ke zariye ghar par naya driving license card milne ki illustration](https://igaf.me/images/islamabad-driving-license-renewal-online-ka-tareeqa-3.jpg)
+![Courier ke zariye ghar par naya driving license card milne ki illustration](/images/islamabad-driving-license-renewal-online-ka-tareeqa-3.webp)
 
 ## Aam Ghaltiyan Jo Card Late Kar Deti Hain
 
@@ -86,6 +86,10 @@ Online system asaan hai, lekin chand ghaltiyan aisi hain jo log bar bar karte ha
 Agar aap ka Islamabad license gum ho gaya hai to ghabrane ki zaroorat nahi — duplicate license bhi ab usi online portal se apply hota hai aur card TCS courier se ghar aata hai. Aur agar aap ne abhi gaari chalana seekhna shuru kiya hai to learner permit bhi online apply ho raha hai. Punjab me learner ka tareeqa mukhtalif hai, us ke liye hamari [Punjab learner driving permit online guide](https://igaf.me/guides/punjab-learner-driving-permit-online-ka-tareeqa) parhein.
 
 Agar aap ka license Punjab ka hai aur card gum ho gaya hai to [duplicate driving license guide](https://igaf.me/guides/punjab-duplicate-driving-license-ka-tareeqa) aap ke kaam aye gi. License ki tasdeeq yani asli ya nakli check karne ke liye [Punjab driving licence verification guide](https://igaf.me/guides/punjab-driving-licence-verification-online-check) dekhein, aur aam tor par license banane ka pura tareeqa janne ke liye hamari [driving license banane ki guide](https://igaf.me/guides/driving-license-banane-ka-tareeqa) maujood hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Islamabad Traffic Police (ITP) DLIMS** ka official source ye hai: [ITP DLIMS official portal](https://dlims.islamabadpolice.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

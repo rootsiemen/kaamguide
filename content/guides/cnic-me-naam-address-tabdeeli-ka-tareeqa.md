@@ -27,7 +27,7 @@ Har tabdeeli ka apna saboot hota hai, aur wohi saboot application ki bunyad hai.
 
 In ke ilawa har application me ye cheezein lazmi hain: aap ka maujooda CNIC (asl ya us ki tasveer), aik active mobile number aur email address (Pak ID account aur OTP ke liye), biometrics (fingerprints ya facial verification) aur fee ki adayegi ka zariya (debit/credit card, JazzCash, Easypaisa ya Raast QR). Agar aap kisi khooni rishtedar ke liye apply kar rahe hain to woh shakhs tasdeeq ke liye aap ke sath maujood hona chahiye.
 
-![Naam aur address ki tabdeeli ke liye kagzaat — CNIC, utility bill, Nikahnama aur school certificate aik mez par](/images/cnic-me-naam-address-tabdeeli-ka-tareeqa-2.jpg)
+![Naam aur address ki tabdeeli ke liye kagzaat — CNIC, utility bill, Nikahnama aur school certificate aik mez par](/images/cnic-me-naam-address-tabdeeli-ka-tareeqa-2.webp)
 
 Aik baat pehle se zehen me rakhein: jo kagaz aap pesh karein woh saaf, mukammal aur asal ho. Dhundli tasveer, kata hua bill ya naam se mutabiqat na rakhne wala dastavez application ko fori rok deta hai. Agar kagaz par naam ki spelling CNIC se mukhtalif hai to pehle woh farq samajh lein ke aap kis spelling ko durust qarar de rahe hain — warna aik ghalti durust karte hue dosri darj ho jayegi.
 
@@ -83,7 +83,7 @@ Modification ke baad naye card ki delivery ka waqt card ki qism aur chuni hui ca
 
 Ye muddat fee ki adayegi ke baad shuru hoti hai, application jama karne ke din se nahi. Is liye fee waqt par ada karna zaroori hai — warna application ruki rehti hai aur card ki tayyari shuru nahi hoti. Agar tabdeeli ke liye mazeed tasdeeq darkar ho (masalan court order ya akhbar ke ishtihar ki tasdeeq) to muddat is se zyada bhi ho sakti hai. Delivery courier ke zariye muntakhib shuda address par hoti hai, is liye address durust likhna aur delivery ke din kisi ka ghar par maujood hona zaroori hai.
 
-![Courier ke zariye naya CNIC ghar ke darwaze par wasool karte hue aik shakhs](/images/cnic-me-naam-address-tabdeeli-ka-tareeqa-3.jpg)
+![Courier ke zariye naya CNIC ghar ke darwaze par wasool karte hue aik shakhs](/images/cnic-me-naam-address-tabdeeli-ka-tareeqa-3.webp)
 
 Status check karne ke do aasan tareeqe hain. Pehla, Pak ID app ya portal (id.nadra.gov.pk) par apni tracking ID se application ka status dekhein. Dosra, apni tracking ID SMS ke zariye **8400** par bhej kar status maloom karein — ye wohi number hai jo NADRA ki digar services ke liye bhi istemal hota hai. Agar card muddat guzarne ke baad bhi na mile to NADRA helpline **051-111-786-100** ya **1777** par tracking ID ke sath rabta karein.
 
@@ -101,6 +101,10 @@ Modification ki application aksar chhoti ghaltiyon ki wajah se atak jati hai. In
 - **Ghalat delivery address:** Card usi address par jata hai jo application me likha ho. Naya address tabdeel kar rahe hain to delivery ke liye wohi address muntakhib karein jahan courier aasani se pahuncha sake.
 - **Jaali app download karna:** Sirf official Pak Identity app istemal karein. Milti-julti naam wali apps se fee ya maloomat ka nuqsan ho sakta hai.
 - **Purana card istemal karte rehna:** Naya card milne ke baad purana card valid nahi rehta. Aik shakhs ka aik hi valid card hota hai — purana card NADRA ko wapas karna ya zaya karna behtar hai.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **National Database and Registration Authority (NADRA)** ka official source ye hai: [NADRA Digital ID services](https://www.nadra.gov.pk/digitalId). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

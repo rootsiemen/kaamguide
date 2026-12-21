@@ -102,6 +102,10 @@ DGIP ke official waqt (production fee confirm hone ke baad shuru hote hain):
 
 ![Mobile phone par passport status ki checking — SMS aur online dono tareeqe](https://images.pexels.com/photos/3756879/pexels-photo-3756879.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Directorate General of Immigration and Passports, Government of Pakistan** ka official source ye hai: [Online MRP official portal](https://onlinemrp.dgip.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **Kya me website par token number dal kar passport ka status dekh sakta hun?**

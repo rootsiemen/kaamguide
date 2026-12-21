@@ -55,7 +55,7 @@ Bache ko bhi sath le jana zaroori hai, kyun ke enrollment ke waqt us ki mojoodgi
 
 Taleemi Wazaif ki registration **online nahi hoti** — ye kaam BISP ke enrollment camp ya Tehsil office ja kar hi hota hai. Poora process ye hai:
 
-![Tehsil office me Taleemi Wazaif ke liye registration karwati maan aur bacha](/images/benazir-taleemi-wazaif-registration-check-2.jpg)
+![Tehsil office me Taleemi Wazaif ke liye registration karwati maan aur bacha](/images/benazir-taleemi-wazaif-registration-check-2.webp)
 
 **Step 1 — Pehle Kafaalat ki status confirm karein.** Apna CNIC 8171 par SMS karein ya 8171 portal par check karein ke walida active Kafaalat beneficiary hain ya nahi. Agar status active nahi hai, to pehle us ka masla hal karein.
 
@@ -73,7 +73,7 @@ Yaad rakhein: **registration bilkul muft hai.** Koi bhi shakhs — agent, dukaan
 
 Registration ke baad wazifa ki status ghar baithe do tareeqon se check ki ja sakti hai:
 
-![8171 par mobile se Benazir Taleemi Wazaif check karna](/images/benazir-taleemi-wazaif-registration-check-3.jpg)
+![8171 par mobile se Benazir Taleemi Wazaif check karna](/images/benazir-taleemi-wazaif-registration-check-3.webp)
 
 **Tareeqa 1 — SMS se check karein.** Apne mobile se walida ka 13-hindson wala CNIC number (baghair dash ke) likh kar **8171** par SMS karein. Jawabi SMS me Kafaalat aur Taleemi Wazaif ki status aa jayegi. Ye SMS tamam networks se muft hai.
 
@@ -98,6 +98,10 @@ Agar kisi quarter ki payment ruk jaye to sab se pehle ye check karein: kya us qu
 5. **Agent ko paisa dena:** Registration muft hai. Jo paisa mange, wo fraud hai — us se na sirf paisa zaya hota hai, balke aap ka CNIC aur data bhi ghalat hathon me ja sakta hai.
 6. **Ghalat mobile number dena:** 8171 ke tamam paighamat usi number par ate hain jo registration ke waqt diya gaya ho. Number badal jaye to foran BISP office me update karwayein.
 7. **Nakli website ya app se check karna:** Sirf official portal **8171.bisp.gov.pk** aur SMS number **8171** istemal karein. Koi bhi aur website ya app jo "Taleemi Wazaif check" ka dawa kare, us par apna CNIC kabhi na darj karein.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Benazir Income Support Programme (BISP)** ka official source ye hai: [BISP 8171 official portal](https://8171.bisp.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 

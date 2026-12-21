@@ -87,6 +87,10 @@ Official ETC FAQ ke mutabiq:
 6. **Deadline ka intezar karna:** Closing date ke aakhri ghanton me portal par rush hota hai — 2-3 din pehle mukammal kar lein. Consumer numbers registration deadline par **expire** ho jate hain.
 7. **Sample paper dekhe baghair jana:** HEC ka official sample paper paper ka asal andaz batata hai — tayyari usi se shuru karein.
 
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Higher Education Commission (HEC) Education Testing Council** ka official source ye hai: [HEC ETC official portal](https://etc.hec.gov.pk). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
+
 ## Aksar Poche Jane Wale Sawal
 
 **USAT ki fee kitni hai aur kaise pay hoti hai?**

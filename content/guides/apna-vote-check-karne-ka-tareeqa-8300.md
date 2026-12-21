@@ -54,7 +54,7 @@ Yahan aik wazahat zaroori hai: ECP ke "8300 SMS Service" page par SMS ki mojooda
 
 Ghar ke baqi baligh afrad ka vote bhi isi tareeqay se check kar lein — har shakhs ka CNIC number alag message me bhejein. Aksar ghar me aik do afrad ka vote purane pate par hota hai aur baqion ka naye pate par, is liye sab ka check karna hi behtar hai. Agar kisi ke paas CNIC hi nahi hai to pehle wo banwana hoga; is ke liye [NADRA CNIC banane ki guide](/guides/nadra-cnic-banane-ka-tareeqa) dekhein.
 
-![Mobile phone se 8300 par CNIC number SMS karke apna vote check karna](/images/apna-vote-check-karne-ka-tareeqa-8300-2.jpg)
+![Mobile phone se 8300 par CNIC number SMS karke apna vote check karna](/images/apna-vote-check-karne-ka-tareeqa-8300-2.webp)
 
 ## Jawab Samajhna: Electoral Area, Block Code Aur Serial Number Kya Hai?
 
@@ -86,7 +86,7 @@ Tareeqa ye hai:
 
 Aik aur surat bhi samajh lein: agar aap ka CNIC par darj pata hi purana hai, to pehle CNIC me pata tabdeel karwana behtar rehta hai, warna vote bhi purane pate ke hisab se hi darj hoga. Is ke liye hamari [CNIC me naam aur address ki tabdeeli wali guide](/guides/cnic-me-naam-address-tabdeeli-ka-tareeqa) parh lein. Aur agar CNIC gum ho gaya ho to [gumshuda CNIC dobara banane ki guide](/guides/gumshuda-cnic-dobara-banane-ka-tareeqa) aap ke kaam aayegi.
 
-![Election office me voter registration form jama karwana](/images/apna-vote-check-karne-ka-tareeqa-8300-3.jpg)
+![Election office me voter registration form jama karwana](/images/apna-vote-check-karne-ka-tareeqa-8300-3.webp)
 
 ## Kaun Vote Darj Karwa Sakta Hai? Ehliyaat Ki Sharaet
 
@@ -116,6 +116,10 @@ Sab se ahem mashwara ye hai: **ye check election ke elaan ka intezar kiye baghai
 - **CNIC number kisi ghair-mutaliqa website ya number par bhejna** — official check sirf 8300 par hai aur official website ecp.gov.pk hai.
 - **Form ke naam par kisi ko paisay dena** — form muft hai, ECP website aur daftaron se milta hai.
 - **CNIC ka pata purana rakhna** — pata tabdeel ho to CNIC update karwayein, warna vote bhi purani jagah par hi rahega. CNIC ki status maloom karne ke liye [CNIC status tracking ki guide](/guides/cnic-status-tracking-ka-tareeqa) bhi parh sakte hain.
+
+## Sarkari Source (Official Source)
+
+Is guide ke mutaliqa idaray **Election Commission of Pakistan (ECP)** ka official source ye hai: [ECP — Check your vote through SMS 8300](https://ecp.gov.pk/check-your-vote-through-sms-8300). Fees, dates aur rules tabdeel ho sakte hain, is liye apply ya payment se pehle official source par taza maloomat zaroor check kar lein. Source link 21 December 2026 ko check kiya gaya tha.
 
 ## Aksar Poche Jane Wale Sawal
 
